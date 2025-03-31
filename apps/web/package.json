@@ -37,15 +37,16 @@
     "framer-motion": "^12.4.2",
     "jszip": "^3.10.1",
     "lucide-react": "^0.475.0",
-    "next": "^15.1.6",
+    "next": "^15.2.4",
     "next-themes": "^0.4.4",
     "postcss": "^8.5.2",
-    "react": "^19.0.0",
-    "react-dom": "^19.0.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
     "react-hot-toast": "^2.5.1",
     "tailwind-merge": "^3.0.1",
     "tailwindcss": "^4.0.6",
-    "tailwindcss-animate": "^1.0.7"
+    "tailwindcss-animate": "^1.0.7",
+    "zustand": "^5.0.3"
   },
   "devDependencies": {
     "@repo/eslint-config": "*",
