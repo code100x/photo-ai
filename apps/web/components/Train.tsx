@@ -38,6 +38,9 @@ import {
   CarouselPrevious,
 } from "@/components/ui/carousel";
 import JSZip from "jszip";
+import { useSelector, useDispatch } from "react-redux";
+import { setModelIdStore, setModelTrainingStore } from "../store/trainModelSlice";
+import { RootState } from "../store/store";
 
 interface UploadedFile {
   name: string;
@@ -64,6 +67,18 @@ export function Train() {
   const [uploadProgress, setUploadProgress] = useState(0);
   const [modelId, setModelId] = useState<string | null>(null);
   const [trainingStatus, setTrainingStatus] = useState<string | null>(null);
+    const modelIdStore = useSelector( (state: RootState) => state.trainModelReducer.modelIdStore );
+  const modelTrainingStore = useSelector( (state: RootState) => state.trainModelReducer.modelTrainingStore );
+  const dispatch = useDispatch();
+
+    // Check upon the component mount if any model is already training
+  useEffect( () => {
+    console.log("inside useEffect 1")
+    if(modelTrainingStore && modelIdStore){
+      setModelId(modelIdStore);
+      setModelTraining(modelTrainingStore);
+    }
+  }, [] )
 
   // Check training status periodically if we have a modelId
   useEffect(() => {
@@ -94,7 +109,9 @@ export function Train() {
               toast.error("Model training failed. Please try again.");
             }
             setModelId(null);
+            dispatch(setModelIdStore(null));
             setModelTraining(false);
+            dispatch(setModelTrainingStore(false));
           }
         }
       } catch (error) {
@@ -143,6 +160,7 @@ export function Train() {
     try {
       const token = await getToken();
       setModelTraining(true);
+       dispatch(setModelTrainingStore(true));
 
       const response = await axios.post(`${BACKEND_URL}/ai/training`, input, {
         headers: { Authorization: `Bearer ${token}` },
@@ -150,12 +168,14 @@ export function Train() {
 
       if (response.data.modelId) {
         setModelId(response.data.modelId);
+        dispatch(setModelIdStore(response.data.modelId));
         toast.success(
           "Model training started! This will take approximately 20 minutes."
         );
       } else {
         toast.error("Failed to start model training");
         setModelTraining(false);
+        dispatch(setModelTrainingStore(false));
       }
     } catch (error) {
       console.error("Training error:", error);
@@ -164,6 +184,7 @@ export function Train() {
           "Failed to start model training"
       );
       setModelTraining(false);
+      dispatch(setModelTrainingStore(false));
     }
   }
 
