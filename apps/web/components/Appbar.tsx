@@ -6,6 +6,9 @@ import { Credits } from "./navbar/Credits";
 import Link from "next/link";
 import { motion } from "framer-motion";
 import { ThemeToggle } from "./ThemeToggle";
+import { ChevronDown, Menu } from "lucide-react";
+import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuTrigger, DropdownMenuSeparator } from "./ui/dropdown-menu";
+import { Sheet, SheetContent, SheetTrigger } from "./ui/sheet";
 
 export function Appbar() {
   return (
@@ -50,22 +53,87 @@ export function Appbar() {
             {/* Auth & Pricing */}
             <div className="flex items-center md:gap-4 gap-2">
               <SignedIn>
-                <Button
-                  variant="ghost"
-                  size="sm"
-                  className="dark:text-neutral-300 hover:bg-neutral-200 dark:hover:bg-neutral-800 transition"
-                  asChild
-                >
-                  <Link href="/dashboard">Dashboard</Link>
-                </Button>
-                <Button
-                  variant="ghost"
-                  size="sm"
-                  className="dark:text-neutral-300 hover:bg-neutral-200 dark:hover:bg-neutral-800 transition"
-                  asChild
-                >
-                  <Link href="/purchases">My Purchases</Link>
-                </Button>
+                {/* Desktop Navigation */}
+                <div className="hidden lg:flex items-center gap-2">
+                  <Button
+                    variant="ghost"
+                    size="sm"
+                    className="dark:text-neutral-300 hover:bg-neutral-200 dark:hover:bg-neutral-800 transition"
+                    asChild
+                  >
+                    <Link href="/dashboard">Dashboard</Link>
+                  </Button>
+                  
+                  <DropdownMenu>
+                    <DropdownMenuTrigger asChild>
+                      <Button
+                        variant="ghost"
+                        size="sm"
+                        className="dark:text-neutral-300 hover:bg-neutral-200 dark:hover:bg-neutral-800 transition"
+                      >
+                        Features <ChevronDown className="h-4 w-4 ml-1" />
+                      </Button>
+                    </DropdownMenuTrigger>
+                    <DropdownMenuContent align="end" className="w-48">
+                      <DropdownMenuItem asChild>
+                        <Link href="/editor">Photo Editor</Link>
+                      </DropdownMenuItem>
+                      <DropdownMenuItem asChild>
+                        <Link href="/video">Video Generator</Link>
+                      </DropdownMenuItem>
+                      <DropdownMenuItem asChild>
+                        <Link href="/files">File Manager</Link>
+                      </DropdownMenuItem>
+                      <DropdownMenuItem asChild>
+                        <Link href="/gallery">Gallery</Link>
+                      </DropdownMenuItem>
+                      <DropdownMenuSeparator />
+                      <DropdownMenuItem asChild>
+                        <Link href="/analytics">Analytics</Link>
+                      </DropdownMenuItem>
+                      <DropdownMenuItem asChild>
+                        <Link href="/billing">Billing</Link>
+                      </DropdownMenuItem>
+                      <DropdownMenuItem asChild>
+                        <Link href="/admin">Admin</Link>
+                      </DropdownMenuItem>
+                    </DropdownMenuContent>
+                  </DropdownMenu>
+                  
+                  <Button
+                    variant="ghost"
+                    size="sm"
+                    className="dark:text-neutral-300 hover:bg-neutral-200 dark:hover:bg-neutral-800 transition"
+                    asChild
+                  >
+                    <Link href="/purchases">My Purchases</Link>
+                  </Button>
+                </div>
+                
+                {/* Mobile Navigation */}
+                <div className="lg:hidden">
+                  <Sheet>
+                    <SheetTrigger asChild>
+                      <Button variant="ghost" size="sm">
+                        <Menu className="h-4 w-4" />
+                      </Button>
+                    </SheetTrigger>
+                    <SheetContent side="right" className="w-64">
+                      <div className="flex flex-col gap-4 mt-8">
+                        <Link href="/dashboard" className="text-lg font-medium">Dashboard</Link>
+                        <Link href="/editor" className="text-sm text-muted-foreground hover:text-foreground">Photo Editor</Link>
+                        <Link href="/video" className="text-sm text-muted-foreground hover:text-foreground">Video Generator</Link>
+                        <Link href="/files" className="text-sm text-muted-foreground hover:text-foreground">File Manager</Link>
+                        <Link href="/gallery" className="text-sm text-muted-foreground hover:text-foreground">Gallery</Link>
+                        <Link href="/analytics" className="text-sm text-muted-foreground hover:text-foreground">Analytics</Link>
+                        <Link href="/billing" className="text-sm text-muted-foreground hover:text-foreground">Billing</Link>
+                        <Link href="/admin" className="text-sm text-muted-foreground hover:text-foreground">Admin</Link>
+                        <Link href="/purchases" className="text-sm text-muted-foreground hover:text-foreground">My Purchases</Link>
+                      </div>
+                    </SheetContent>
+                  </Sheet>
+                </div>
+                
                 <Credits />
                 <UserButton
                   afterSignOutUrl="/"
