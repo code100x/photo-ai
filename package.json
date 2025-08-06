@@ -12,7 +12,7 @@
   },
   "devDependencies": {
     "prettier": "^3.5.0",
-    "turbo": "^2.4.1",
+    "turbo": "^2.5.5",
     "typescript": "5.7.3"
   },
   "engines": {
@@ -22,5 +22,10 @@
   "workspaces": [
     "apps/*",
     "packages/*"
-  ]
+  ],
+  "dependencies": {
+    "@supabase/supabase-js": "^2.53.0",
+    "@types/fabric": "^5.3.10",
+    "fabric": "^6.7.1"
+  }
 }
