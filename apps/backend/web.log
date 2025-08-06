@@ -1,0 +1,26 @@
+turbo 2.4.1
+
+ WARNING  Issues occurred when constructing package graph. Turbo will function, but some features may not be available:
+   x Could not resolve workspaces.
+  `-> Lockfile not found at /Users/ahmed/Documents/photoai-loveable/photo-ai/
+      bun.lock
+
+• Packages in scope: web
+• Running dev in 1 packages
+• Remote caching disabled
+web:dev: cache bypass, force executing e0df0be5cb6f6447
+web:dev: $ next dev --turbopack --port 3000
+web:dev:    ▲ Next.js 15.1.7 (Turbopack)
+web:dev:    - Local:        http://localhost:3000
+web:dev:    - Network:      http://192.168.1.196:3000
+web:dev:    - Environments: .env.local, .env
+web:dev: 
+web:dev:  ✓ Starting...
+web:dev:  ✓ Compiled in 375ms
+web:dev:  ✓ Ready in 1149ms
+web:dev: [?25h
+
+ Tasks:    1 successful, 1 total
+Cached:    0 cached, 1 total
+  Time:    32.078s 
+
