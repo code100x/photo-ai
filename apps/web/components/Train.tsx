@@ -159,10 +159,25 @@ export function Train() {
       }
     } catch (error) {
       console.error("Training error:", error);
-      toast.error(
-        (error as any).response?.data?.message ||
-          "Failed to start model training"
-      );
+      const errorResponse = (error as any).response;
+
+      if (errorResponse?.status === 402) {
+        // Insufficient credits
+        const { required, available } = errorResponse.data;
+        toast.error(
+          `Not enough credits. Required: ${required}, Available: ${available}. Please purchase more credits.`
+        );
+        router.push("/pricing");
+      } else if (errorResponse?.status === 411) {
+        // Validation error
+        toast.error("Please check all required fields are filled correctly");
+      } else {
+        // General error
+        toast.error(
+          errorResponse?.data?.message ||
+          "Failed to start model training. Please try again."
+        );
+      }
       setModelTraining(false);
     }
   }
@@ -189,8 +204,7 @@ export function Train() {
     setPreviewFiles(files);
 
     try {
-      const res = await axios.get(`${BACKEND_URL}/pre-signed-url`);
-      const { url, key } = res.data;
+      const token = await getToken();
 
       const zip = new JSZip();
       const fileNames: string[] = [];
@@ -198,25 +212,32 @@ export function Train() {
       for (const file of files) {
         zip.file(file.name, await file.arrayBuffer());
         fileNames.push(file.name);
-        setUploadProgress((prev) => Math.min(prev + 50 / files.length, 50));
+        setUploadProgress((prev) => Math.min(prev + 30 / files.length, 30));
       }
 
       const content = await zip.generateAsync({ type: "blob" });
+      setUploadProgress(40);
 
-      await axios.put(url, content, {
-        headers: {
-          "Content-Type": "application/zip",
+      // Upload through backend to avoid CORS issues
+      const response = await axios.post(`${BACKEND_URL}/upload-zip`, content, {
+        headers: { 
+          Authorization: `Bearer ${token}`,
+          'Content-Type': 'application/zip',
         },
         onUploadProgress: (progressEvent) => {
           setUploadProgress(
-            50 + Math.round((progressEvent.loaded * 50) / progressEvent.total!)
+            40 + Math.round((progressEvent.loaded * 60) / progressEvent.total!)
           );
         },
       });
 
-      const fullZipUrl = `${CLOUDFLARE_URL}/${key}`;
-      setZipUrl(fullZipUrl);
-      setZipKey(key);
+      if (response.data.success) {
+        const { url, key } = response.data;
+        setZipUrl(url);
+        setZipKey(key);
+      } else {
+        throw new Error(response.data.error || 'Upload failed');
+      }
 
       setUploadedFiles((prev) => [
         ...prev,

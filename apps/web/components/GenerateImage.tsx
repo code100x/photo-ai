@@ -14,6 +14,7 @@ import { useCredits } from "@/hooks/use-credits";
 import { useRouter } from "next/navigation";
 import CustomLabel from "./ui/customLabel";
 import { GlowEffect } from "./GlowEffect";
+import { ImageGallery } from "./ImageGallery";
 
 export function GenerateImage() {
   const [prompt, setPrompt] = useState("");
@@ -56,11 +57,12 @@ export function GenerateImage() {
 
   return (
     <motion.div
-      className="space-y-6"
+      className="space-y-8"
       initial={{ opacity: 0, y: 20 }}
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.5 }}
     >
+      {/* Generation Form */}
       <div className="space-y-4">
         <SelectModel
           selectedModel={selectedModel}
@@ -102,6 +104,9 @@ export function GenerateImage() {
           </div>
         </div>
       </div>
+
+      {/* Gallery */}
+      <ImageGallery />
     </motion.div>
   );
 }

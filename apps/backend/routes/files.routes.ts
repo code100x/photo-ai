@@ -12,6 +12,7 @@ const s3Client = new S3Client({
     secretAccessKey: process.env.S3_SECRET_KEY || '',
   },
   endpoint: process.env.ENDPOINT,
+  forcePathStyle: true,
 });
 
 const BUCKET_NAME = process.env.BUCKET_NAME || '';

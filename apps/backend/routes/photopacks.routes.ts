@@ -43,7 +43,7 @@ router.get("/", async (req, res) => {
       skip: parseInt(offset as string),
       include: {
         _count: {
-          select: { generations: true }
+          select: { PhotoPackGeneration: true }
         }
       }
     });
@@ -179,7 +179,7 @@ router.get("/generations", authMiddleware, async (req, res) => {
     const generations = await prismaClient.photoPackGeneration.findMany({
       where,
       include: {
-        photoPack: {
+        PhotoPack: {
           select: {
             id: true,
             name: true,

@@ -458,6 +458,7 @@ router.post("/verify", async (req, res) => {
 
 router.get("/transactions", authMiddleware, async (req, res) => {
   try {
+    console.log("Fetching transactions for user:", req.userId);
     const transactions = await prismaClient.transaction.findMany({
       where: {
         userId: req.userId!,
@@ -466,6 +467,7 @@ router.get("/transactions", authMiddleware, async (req, res) => {
         createdAt: "desc",
       },
     });
+    console.log("Found transactions:", transactions);
 
     res.status(200).json({
       transactions,

@@ -2,7 +2,7 @@ import { fal } from "@fal-ai/client";
 import { BaseModel } from "./BaseModel";
 
 export class FalAIModel {
-  constructor() {}
+  constructor() { }
 
   public async generateImage(prompt: string, tensorPath: string) {
     const { request_id, response_url } = await fal.queue.submit(

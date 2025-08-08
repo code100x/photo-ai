@@ -1,0 +1,23 @@
+Server is running on port 8080
+Received token: eyJhbGciOiJSUzI1NiIsImNhdCI6ImNsX0I3ZDRQRDExMUFBQSIsImtpZCI6Imluc18zMGJ1czdVSHRwZFdUQ1FaSUs4Q0hTN2FBOEciLCJ0eXAiOiJKV1QifQ.eyJhenAiOiJodHRwOi8vbG9jYWxob3N0OjMwMDAiLCJleHAiOjE3NTQ2MDk4NzYsImZ2YSI6WzE3MzMsLTFdLCJpYXQiOjE3NTQ2MDk4MTYsImlzcyI6Imh0dHBzOi8vaGVhbHRoeS1zaGVwaGVyZC03NC5jbGVyay5hY2NvdW50cy5kZXYiLCJuYmYiOjE3NTQ2MDk4MDYsInNpZCI6InNlc3NfMzB2UXY1MFJaS1pYMEppWUJqMWxiSEF1dFU5Iiwic3ViIjoidXNlcl8zMGJ2MjRSR1JUMWFESGZoMHpoem5BSk5mM00iLCJ2IjoyfQ.rCfiJl8YEzkCoykcQ7mUFuKSGT7T2yCvXyJvqqKyd2dVdvN6FvD0DWvVAEW6_R2m3tvTUPwUPvvqfAUmZhsQrzJt8WD9bTPW1weN3fMT4S6HM92tkFl1rXuMmJk32O19YvZpN6Usx4HmM7X7chSPKY9bHbVxZoHJknyzRk83eKqBNly7hx7LLWJCFl5nRUEmPQYsF_i-mQV-C786S_boJ-4i5r2Zj7g9LMzbXDoQP3GDyYgJgFch_tZKbhTTFsTkA7WRWk_Zalppil3cZ3s5RHMsAc_rgDiEyF5h2xr5mAdoVTH-azx6MLZDVPxmw4KF44DPZEzOFTKQm8FOFILWpg
+Decoded token: {
+  header: {
+    alg: "RS256",
+    cat: "cl_B7d4PD111AAA",
+    kid: "ins_30bus7UHtpdWTCQZIK8CHS7aA8G",
+    typ: "JWT",
+  },
+  payload: {
+    azp: "http://localhost:3000",
+    exp: 1754609876,
+    fva: [ 1733, -1 ],
+    iat: 1754609816,
+    iss: "https://healthy-shepherd-74.clerk.accounts.dev",
+    nbf: 1754609806,
+    sid: "sess_30vQv50RZKZX0JiYBj1lbHAutU9",
+    sub: "user_30bv24RGRT1aDHfh0zhznAJNf3M",
+    v: 2,
+  },
+  signature: "rCfiJl8YEzkCoykcQ7mUFuKSGT7T2yCvXyJvqqKyd2dVdvN6FvD0DWvVAEW6_R2m3tvTUPwUPvvqfAUmZhsQrzJt8WD9bTPW1weN3fMT4S6HM92tkFl1rXuMmJk32O19YvZpN6Usx4HmM7X7chSPKY9bHbVxZoHJknyzRk83eKqBNly7hx7LLWJCFl5nRUEmPQYsF_i-mQV-C786S_boJ-4i5r2Zj7g9LMzbXDoQP3GDyYgJgFch_tZKbhTTFsTkA7WRWk_Zalppil3cZ3s5RHMsAc_rgDiEyF5h2xr5mAdoVTH-azx6MLZDVPxmw4KF44DPZEzOFTKQm8FOFILWpg",
+}
+Successfully authenticated user: user_30bv24RGRT1aDHfh0zhznAJNf3M

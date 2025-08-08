@@ -1,0 +1,86 @@
+Server is running on port 8080
+Received token: fake-token-for-test
+Auth error: JsonWebTokenError {
+  originalLine: 49,
+  originalColumn: 40,
+  stack: "Error\n    at <anonymous> (/Users/ahmed/Documents/photoai-loveable/photo-ai/node_modules/jsonwebtoken/verify.js:70:21)\n    at authMiddleware (/Users/ahmed/Documents/photoai-loveable/photo-ai/apps/backend/middleware.ts:45:25)\n    at authMiddleware (/Users/ahmed/Documents/photoai-loveable/photo-ai/apps/backend/middleware.ts:17:3)\n    at handle (/Users/ahmed/Documents/photoai-loveable/photo-ai/node_modules/express/lib/router/layer.js:95:5)\n    at next (/Users/ahmed/Documents/photoai-loveable/photo-ai/node_modules/express/lib/router/route.js:149:13)\n    at dispatch (/Users/ahmed/Documents/photoai-loveable/photo-ai/node_modules/express/lib/router/route.js:119:3)\n    at handle (/Users/ahmed/Documents/photoai-loveable/photo-ai/node_modules/express/lib/router/layer.js:95:5)\n    at <anonymous> (/Users/ahmed/Documents/photoai-loveable/photo-ai/node_modules/express/lib/router/index.js:284:15)\n    at process_params (/Users/ahmed/Documents/photoai-loveable/photo-ai/node_modules/express/lib/router/index.js:421:3)\n    at next (/Users/ahmed/Documents/photoai-loveable/photo-ai/node_modules/express/lib/router/index.js:280:10)\n    at jsonParser (/Users/ahmed/Documents/photoai-loveable/photo-ai/node_modules/body-parser/lib/types/json.js:113:7)\n    at handle (/Users/ahmed/Documents/photoai-loveable/photo-ai/node_modules/express/lib/router/layer.js:95:5)\n    at trim_prefix (/Users/ahmed/Documents/photoai-loveable/photo-ai/node_modules/express/lib/router/index.js:328:13)\n    at <anonymous> (/Users/ahmed/Documents/photoai-loveable/photo-ai/node_modules/express/lib/router/index.js:286:9)\n    at next (/Users/ahmed/Documents/photoai-loveable/photo-ai/node_modules/express/lib/router/index.js:280:10)\n    at cors (/Users/ahmed/Documents/photoai-loveable/photo-ai/node_modules/cors/lib/index.js:188:7)\n    at <anonymous> (/Users/ahmed/Documents/photoai-loveable/photo-ai/node_modules/cors/lib/index.js:224:17)\n    at originCallback (/Users/ahmed/Documents/photoai-loveable/photo-ai/node_modules/cors/lib/index.js:214:15)\n    at <anonymous> (/Users/ahmed/Documents/photoai-loveable/photo-ai/node_modules/cors/lib/index.js:219:13)\n    at optionsCallback (/Users/ahmed/Documents/photoai-loveable/photo-ai/node_modules/cors/lib/index.js:199:9)\n    at corsMiddleware (/Users/ahmed/Documents/photoai-loveable/photo-ai/node_modules/cors/lib/index.js:204:7)\n    at handle (/Users/ahmed/Documents/photoai-loveable/photo-ai/node_modules/express/lib/router/layer.js:95:5)\n    at trim_prefix (/Users/ahmed/Documents/photoai-loveable/photo-ai/node_modules/express/lib/router/index.js:328:13)\n    at <anonymous> (/Users/ahmed/Documents/photoai-loveable/photo-ai/node_modules/express/lib/router/index.js:286:9)\n    at next (/Users/ahmed/Documents/photoai-loveable/photo-ai/node_modules/express/lib/router/index.js:280:10)\n    at expressInit (/Users/ahmed/Documents/photoai-loveable/photo-ai/node_modules/express/lib/middleware/init.js:40:5)\n    at handle (/Users/ahmed/Documents/photoai-loveable/photo-ai/node_modules/express/lib/router/layer.js:95:5)\n    at trim_prefix (/Users/ahmed/Documents/photoai-loveable/photo-ai/node_modules/express/lib/router/index.js:328:13)\n    at <anonymous> (/Users/ahmed/Documents/photoai-loveable/photo-ai/node_modules/express/lib/router/index.js:286:9)\n    at next (/Users/ahmed/Documents/photoai-loveable/photo-ai/node_modules/express/lib/router/index.js:280:10)\n    at query (/Users/ahmed/Documents/photoai-loveable/photo-ai/node_modules/express/lib/middleware/query.js:45:5)\n    at handle (/Users/ahmed/Documents/photoai-loveable/photo-ai/node_modules/express/lib/router/layer.js:95:5)\n    at trim_prefix (/Users/ahmed/Documents/photoai-loveable/photo-ai/node_modules/express/lib/router/index.js:328:13)\n    at <anonymous> (/Users/ahmed/Documents/photoai-loveable/photo-ai/node_modules/express/lib/router/index.js:286:9)\n    at next (/Users/ahmed/Documents/photoai-loveable/photo-ai/node_modules/express/lib/router/index.js:280:10)\n    at handle (/Users/ahmed/Documents/photoai-loveable/photo-ai/node_modules/express/lib/router/index.js:175:3)\n    at handle (/Users/ahmed/Documents/photoai-loveable/photo-ai/node_modules/express/lib/application.js:181:10)\n    at app (/Users/ahmed/Documents/photoai-loveable/photo-ai/node_modules/express/lib/express.js:39:9)\n    at emit (node:events:98:22)\n    at onNodeHTTPRequest (node:_http_server:633:24)",
+  name: "JsonWebTokenError",
+  message: "jwt malformed",
+  toString: [Function: toString],
+}
+Received token: eyJhbGciOiJSUzI1NiIsImNhdCI6ImNsX0I3ZDRQRDExMUFBQSIsImtpZCI6Imluc18zMGJ1czdVSHRwZFdUQ1FaSUs4Q0hTN2FBOEciLCJ0eXAiOiJKV1QifQ.eyJhenAiOiJodHRwOi8vbG9jYWxob3N0OjMwMDAiLCJleHAiOjE3NTQ2MTAxNTksImZ2YSI6WzE3MzgsLTFdLCJpYXQiOjE3NTQ2MTAwOTksImlzcyI6Imh0dHBzOi8vaGVhbHRoeS1zaGVwaGVyZC03NC5jbGVyay5hY2NvdW50cy5kZXYiLCJuYmYiOjE3NTQ2MTAwODksInNpZCI6InNlc3NfMzB2UXY1MFJaS1pYMEppWUJqMWxiSEF1dFU5Iiwic3ViIjoidXNlcl8zMGJ2MjRSR1JUMWFESGZoMHpoem5BSk5mM00iLCJ2IjoyfQ.oaQX-0Fdg7cUL6Kk0_MJPmz9tTKrLNe-OvQCzxJFc-I3z0uhtVkFzgKD7teFq1LZ7VvatotctAwD27H4QdP0R2HtFcdUk1KHhjrZxpfyqdr8mIUsTZhacRZ9udvmVaRkcQKl1Pcfg5IfjhVOLXPU7ctlqWshr95HgsZVIv4OpJ2FQhsVawMwxK6n7RFt_CeyNBCpajXKWYtuxzdJKu4bAvRijIS4NFyDgH3yhx1hbeeixfiTrgRXEhIKRmFft-EP8fD8DtQSL3tnOY3o17elH5o_y0ba6QH4AWt7pUIwW34vWSU4O5_gKMC-v1CojBsT3eZNTRfUjmTmmRKohrCSKQ
+Decoded token: {
+  header: {
+    alg: "RS256",
+    cat: "cl_B7d4PD111AAA",
+    kid: "ins_30bus7UHtpdWTCQZIK8CHS7aA8G",
+    typ: "JWT",
+  },
+  payload: {
+    azp: "http://localhost:3000",
+    exp: 1754610159,
+    fva: [ 1738, -1 ],
+    iat: 1754610099,
+    iss: "https://healthy-shepherd-74.clerk.accounts.dev",
+    nbf: 1754610089,
+    sid: "sess_30vQv50RZKZX0JiYBj1lbHAutU9",
+    sub: "user_30bv24RGRT1aDHfh0zhznAJNf3M",
+    v: 2,
+  },
+  signature: "oaQX-0Fdg7cUL6Kk0_MJPmz9tTKrLNe-OvQCzxJFc-I3z0uhtVkFzgKD7teFq1LZ7VvatotctAwD27H4QdP0R2HtFcdUk1KHhjrZxpfyqdr8mIUsTZhacRZ9udvmVaRkcQKl1Pcfg5IfjhVOLXPU7ctlqWshr95HgsZVIv4OpJ2FQhsVawMwxK6n7RFt_CeyNBCpajXKWYtuxzdJKu4bAvRijIS4NFyDgH3yhx1hbeeixfiTrgRXEhIKRmFft-EP8fD8DtQSL3tnOY3o17elH5o_y0ba6QH4AWt7pUIwW34vWSU4O5_gKMC-v1CojBsT3eZNTRfUjmTmmRKohrCSKQ",
+}
+Successfully authenticated user: user_30bv24RGRT1aDHfh0zhznAJNf3M
+Received token: eyJhbGciOiJSUzI1NiIsImNhdCI6ImNsX0I3ZDRQRDExMUFBQSIsImtpZCI6Imluc18zMGJ1czdVSHRwZFdUQ1FaSUs4Q0hTN2FBOEciLCJ0eXAiOiJKV1QifQ.eyJhenAiOiJodHRwOi8vbG9jYWxob3N0OjMwMDAiLCJleHAiOjE3NTQ2MTAyNTEsImZ2YSI6WzE3MzksLTFdLCJpYXQiOjE3NTQ2MTAxOTEsImlzcyI6Imh0dHBzOi8vaGVhbHRoeS1zaGVwaGVyZC03NC5jbGVyay5hY2NvdW50cy5kZXYiLCJuYmYiOjE3NTQ2MTAxODEsInNpZCI6InNlc3NfMzB2UXY1MFJaS1pYMEppWUJqMWxiSEF1dFU5Iiwic3ViIjoidXNlcl8zMGJ2MjRSR1JUMWFESGZoMHpoem5BSk5mM00iLCJ2IjoyfQ.JZxtTGoppKKsFzM48_J9Z2GTsn2CTE14tfNOy3sdaOMrcSOymrF_jxJV6qfeVos0Js36GDSv6nSgwUuVtw3KE2abigaqGZFbKlmaHyQ_o7n5YkocybDa3A5XQcoUEMVs_FKR7__Z0xgK7Qufz4T7vINgK3ENXCN49a4hYL-LOefzcntA3cfBnmJHlRU6aI2ioBsI3kqHAR_XrEF1ysozBXsOVCYTHzK8FgFFjelC4zh8mjHrzyUEPKQfUwWYgImdNEO2xg_ANVW17CtUAchiJfE3PKiHlTe0IpfEZpepgWhRbSsyhC3DpX8Pyzhnx9XV7VKOHTy3O0JUIKpo5Yathg
+Decoded token: {
+  header: {
+    alg: "RS256",
+    cat: "cl_B7d4PD111AAA",
+    kid: "ins_30bus7UHtpdWTCQZIK8CHS7aA8G",
+    typ: "JWT",
+  },
+  payload: {
+    azp: "http://localhost:3000",
+    exp: 1754610251,
+    fva: [ 1739, -1 ],
+    iat: 1754610191,
+    iss: "https://healthy-shepherd-74.clerk.accounts.dev",
+    nbf: 1754610181,
+    sid: "sess_30vQv50RZKZX0JiYBj1lbHAutU9",
+    sub: "user_30bv24RGRT1aDHfh0zhznAJNf3M",
+    v: 2,
+  },
+  signature: "JZxtTGoppKKsFzM48_J9Z2GTsn2CTE14tfNOy3sdaOMrcSOymrF_jxJV6qfeVos0Js36GDSv6nSgwUuVtw3KE2abigaqGZFbKlmaHyQ_o7n5YkocybDa3A5XQcoUEMVs_FKR7__Z0xgK7Qufz4T7vINgK3ENXCN49a4hYL-LOefzcntA3cfBnmJHlRU6aI2ioBsI3kqHAR_XrEF1ysozBXsOVCYTHzK8FgFFjelC4zh8mjHrzyUEPKQfUwWYgImdNEO2xg_ANVW17CtUAchiJfE3PKiHlTe0IpfEZpepgWhRbSsyhC3DpX8Pyzhnx9XV7VKOHTy3O0JUIKpo5Yathg",
+}
+Successfully authenticated user: user_30bv24RGRT1aDHfh0zhznAJNf3M
+Received token: eyJhbGciOiJSUzI1NiIsImNhdCI6ImNsX0I3ZDRQRDExMUFBQSIsImtpZCI6Imluc18zMGJ1czdVSHRwZFdUQ1FaSUs4Q0hTN2FBOEciLCJ0eXAiOiJKV1QifQ.eyJhenAiOiJodHRwOi8vbG9jYWxob3N0OjMwMDAiLCJleHAiOjE3NTQ2MTAyNTEsImZ2YSI6WzE3MzksLTFdLCJpYXQiOjE3NTQ2MTAxOTEsImlzcyI6Imh0dHBzOi8vaGVhbHRoeS1zaGVwaGVyZC03NC5jbGVyay5hY2NvdW50cy5kZXYiLCJuYmYiOjE3NTQ2MTAxODEsInNpZCI6InNlc3NfMzB2UXY1MFJaS1pYMEppWUJqMWxiSEF1dFU5Iiwic3ViIjoidXNlcl8zMGJ2MjRSR1JUMWFESGZoMHpoem5BSk5mM00iLCJ2IjoyfQ.JZxtTGoppKKsFzM48_J9Z2GTsn2CTE14tfNOy3sdaOMrcSOymrF_jxJV6qfeVos0Js36GDSv6nSgwUuVtw3KE2abigaqGZFbKlmaHyQ_o7n5YkocybDa3A5XQcoUEMVs_FKR7__Z0xgK7Qufz4T7vINgK3ENXCN49a4hYL-LOefzcntA3cfBnmJHlRU6aI2ioBsI3kqHAR_XrEF1ysozBXsOVCYTHzK8FgFFjelC4zh8mjHrzyUEPKQfUwWYgImdNEO2xg_ANVW17CtUAchiJfE3PKiHlTe0IpfEZpepgWhRbSsyhC3DpX8Pyzhnx9XV7VKOHTy3O0JUIKpo5Yathg
+Auth error: TokenExpiredError {
+  originalLine: 128,
+  originalColumn: 44,
+  stack: "Error\n    at <anonymous> (/Users/ahmed/Documents/photoai-loveable/photo-ai/node_modules/jsonwebtoken/verify.js:190:25)\n    at getSecret (/Users/ahmed/Documents/photoai-loveable/photo-ai/node_modules/jsonwebtoken/verify.js:97:14)\n    at <anonymous> (/Users/ahmed/Documents/photoai-loveable/photo-ai/node_modules/jsonwebtoken/verify.js:101:10)\n    at authMiddleware (/Users/ahmed/Documents/photoai-loveable/photo-ai/apps/backend/middleware.ts:45:25)\n    at authMiddleware (/Users/ahmed/Documents/photoai-loveable/photo-ai/apps/backend/middleware.ts:17:3)\n    at handle (/Users/ahmed/Documents/photoai-loveable/photo-ai/node_modules/express/lib/router/layer.js:95:5)\n    at next (/Users/ahmed/Documents/photoai-loveable/photo-ai/node_modules/express/lib/router/route.js:149:13)\n    at dispatch (/Users/ahmed/Documents/photoai-loveable/photo-ai/node_modules/express/lib/router/route.js:119:3)\n    at handle (/Users/ahmed/Documents/photoai-loveable/photo-ai/node_modules/express/lib/router/layer.js:95:5)\n    at <anonymous> (/Users/ahmed/Documents/photoai-loveable/photo-ai/node_modules/express/lib/router/index.js:284:15)\n    at process_params (/Users/ahmed/Documents/photoai-loveable/photo-ai/node_modules/express/lib/router/index.js:421:3)\n    at next (/Users/ahmed/Documents/photoai-loveable/photo-ai/node_modules/express/lib/router/index.js:280:10)\n    at jsonParser (/Users/ahmed/Documents/photoai-loveable/photo-ai/node_modules/body-parser/lib/types/json.js:113:7)\n    at handle (/Users/ahmed/Documents/photoai-loveable/photo-ai/node_modules/express/lib/router/layer.js:95:5)\n    at trim_prefix (/Users/ahmed/Documents/photoai-loveable/photo-ai/node_modules/express/lib/router/index.js:328:13)\n    at <anonymous> (/Users/ahmed/Documents/photoai-loveable/photo-ai/node_modules/express/lib/router/index.js:286:9)\n    at next (/Users/ahmed/Documents/photoai-loveable/photo-ai/node_modules/express/lib/router/index.js:280:10)\n    at cors (/Users/ahmed/Documents/photoai-loveable/photo-ai/node_modules/cors/lib/index.js:188:7)\n    at <anonymous> (/Users/ahmed/Documents/photoai-loveable/photo-ai/node_modules/cors/lib/index.js:224:17)\n    at originCallback (/Users/ahmed/Documents/photoai-loveable/photo-ai/node_modules/cors/lib/index.js:214:15)\n    at <anonymous> (/Users/ahmed/Documents/photoai-loveable/photo-ai/node_modules/cors/lib/index.js:219:13)\n    at optionsCallback (/Users/ahmed/Documents/photoai-loveable/photo-ai/node_modules/cors/lib/index.js:199:9)\n    at corsMiddleware (/Users/ahmed/Documents/photoai-loveable/photo-ai/node_modules/cors/lib/index.js:204:7)\n    at handle (/Users/ahmed/Documents/photoai-loveable/photo-ai/node_modules/express/lib/router/layer.js:95:5)\n    at trim_prefix (/Users/ahmed/Documents/photoai-loveable/photo-ai/node_modules/express/lib/router/index.js:328:13)\n    at <anonymous> (/Users/ahmed/Documents/photoai-loveable/photo-ai/node_modules/express/lib/router/index.js:286:9)\n    at next (/Users/ahmed/Documents/photoai-loveable/photo-ai/node_modules/express/lib/router/index.js:280:10)\n    at expressInit (/Users/ahmed/Documents/photoai-loveable/photo-ai/node_modules/express/lib/middleware/init.js:40:5)\n    at handle (/Users/ahmed/Documents/photoai-loveable/photo-ai/node_modules/express/lib/router/layer.js:95:5)\n    at trim_prefix (/Users/ahmed/Documents/photoai-loveable/photo-ai/node_modules/express/lib/router/index.js:328:13)\n    at <anonymous> (/Users/ahmed/Documents/photoai-loveable/photo-ai/node_modules/express/lib/router/index.js:286:9)\n    at next (/Users/ahmed/Documents/photoai-loveable/photo-ai/node_modules/express/lib/router/index.js:280:10)\n    at query (/Users/ahmed/Documents/photoai-loveable/photo-ai/node_modules/express/lib/middleware/query.js:45:5)\n    at handle (/Users/ahmed/Documents/photoai-loveable/photo-ai/node_modules/express/lib/router/layer.js:95:5)\n    at trim_prefix (/Users/ahmed/Documents/photoai-loveable/photo-ai/node_modules/express/lib/router/index.js:328:13)\n    at <anonymous> (/Users/ahmed/Documents/photoai-loveable/photo-ai/node_modules/express/lib/router/index.js:286:9)\n    at next (/Users/ahmed/Documents/photoai-loveable/photo-ai/node_modules/express/lib/router/index.js:280:10)\n    at handle (/Users/ahmed/Documents/photoai-loveable/photo-ai/node_modules/express/lib/router/index.js:175:3)\n    at handle (/Users/ahmed/Documents/photoai-loveable/photo-ai/node_modules/express/lib/application.js:181:10)\n    at app (/Users/ahmed/Documents/photoai-loveable/photo-ai/node_modules/express/lib/express.js:39:9)\n    at emit (node:events:98:22)\n    at onNodeHTTPRequest (node:_http_server:633:24)",
+  name: "TokenExpiredError",
+  message: "jwt expired",
+  expiredAt: 2025-08-07T23:44:11.000Z,
+  toString: [Function: toString],
+}
+Received token: eyJhbGciOiJSUzI1NiIsImNhdCI6ImNsX0I3ZDRQRDExMUFBQSIsImtpZCI6Imluc18zMGJ1czdVSHRwZFdUQ1FaSUs4Q0hTN2FBOEciLCJ0eXAiOiJKV1QifQ.eyJhenAiOiJodHRwOi8vbG9jYWxob3N0OjMwMDAiLCJleHAiOjE3NTQ2MTA3MTIsImZ2YSI6WzE3NDcsLTFdLCJpYXQiOjE3NTQ2MTA2NTIsImlzcyI6Imh0dHBzOi8vaGVhbHRoeS1zaGVwaGVyZC03NC5jbGVyay5hY2NvdW50cy5kZXYiLCJuYmYiOjE3NTQ2MTA2NDIsInNpZCI6InNlc3NfMzB2UXY1MFJaS1pYMEppWUJqMWxiSEF1dFU5Iiwic3ViIjoidXNlcl8zMGJ2MjRSR1JUMWFESGZoMHpoem5BSk5mM00iLCJ2IjoyfQ.Q70EqtrxgF_bEqLhFAU1KpQB0uW3lE1b1tNXk7BqYBu8BUtLNd1ANiT2HqnD0pGHRBjCW4wNhi5NEqeQ6hXbi5CWagGteuR8AWNIcsCCrC0jQ6vE754Xco70tzYRwZ1z-0uqPf2Py2xmg182ysSzK3VpvMZuyWqxHyO7wYBvtsoGwW_uL_QAdzFRjWgo7RZNqY7MEkqMj-28uduDqpr3K4gHPq89_CeqAwCPV12w1csNgOkc-JUYvrwrcAEfzmHIBB6ReDf0309S20mMEqgphBZCxR-zLbdxuOWdJCbKUzrmJ8EFsF7LdseqIieFPGUdBt58p0t7x99TTatJpy509g
+Decoded token: {
+  header: {
+    alg: "RS256",
+    cat: "cl_B7d4PD111AAA",
+    kid: "ins_30bus7UHtpdWTCQZIK8CHS7aA8G",
+    typ: "JWT",
+  },
+  payload: {
+    azp: "http://localhost:3000",
+    exp: 1754610712,
+    fva: [ 1747, -1 ],
+    iat: 1754610652,
+    iss: "https://healthy-shepherd-74.clerk.accounts.dev",
+    nbf: 1754610642,
+    sid: "sess_30vQv50RZKZX0JiYBj1lbHAutU9",
+    sub: "user_30bv24RGRT1aDHfh0zhznAJNf3M",
+    v: 2,
+  },
+  signature: "Q70EqtrxgF_bEqLhFAU1KpQB0uW3lE1b1tNXk7BqYBu8BUtLNd1ANiT2HqnD0pGHRBjCW4wNhi5NEqeQ6hXbi5CWagGteuR8AWNIcsCCrC0jQ6vE754Xco70tzYRwZ1z-0uqPf2Py2xmg182ysSzK3VpvMZuyWqxHyO7wYBvtsoGwW_uL_QAdzFRjWgo7RZNqY7MEkqMj-28uduDqpr3K4gHPq89_CeqAwCPV12w1csNgOkc-JUYvrwrcAEfzmHIBB6ReDf0309S20mMEqgphBZCxR-zLbdxuOWdJCbKUzrmJ8EFsF7LdseqIieFPGUdBt58p0t7x99TTatJpy509g",
+}
+Successfully authenticated user: user_30bv24RGRT1aDHfh0zhznAJNf3M

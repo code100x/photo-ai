@@ -1,87 +1,606 @@
-Starting October 8, 2024, the Node SDK is entering a three-month notice period. We encourage everyone to migrate to @clerk/express. For full details, please see our changelog: https://clerk.com/changelog/2024-10-08-express-sdk
 Server is running on port 8080
-Received token: eyJhbGciOiJSUzI1NiIsImNhdCI6ImNsX0I3ZDRQRDExMUFBQSIsImtpZCI6Imluc18zMGJ1czdVSHRwZFdUQ1FaSUs4Q0hTN2FBOEciLCJ0eXAiOiJKV1QifQ.eyJhenAiOiJodHRwOi8vbG9jYWxob3N0OjMwMDAiLCJleHAiOjE3NTQzMjg1NzEsImZ2YSI6WzEyNjUsLTFdLCJpYXQiOjE3NTQzMjg1MTEsImlzcyI6Imh0dHBzOi8vaGVhbHRoeS1zaGVwaGVyZC03NC5jbGVyay5hY2NvdW50cy5kZXYiLCJuYmYiOjE3NTQzMjg1MDEsInNpZCI6InNlc3NfMzBuOWhsWUdEYXJMRjJMQVRVNTVWeVBiNGEyIiwic3ViIjoidXNlcl8zMGJ2MjRSR1JUMWFESGZoMHpoem5BSk5mM00iLCJ2IjoyfQ.ERcHFz6o0UBwTjOfLZr4swofakB-qMbUAV504sniYjCJleQ-mBhLEDMMKAL5asV3tLvyPMw96Hy2bVH3LOcg8TRCeeM3sRGr6aN3TsIvIJ-vcW_eOszqYgVBCjinLdsAcrYADiJp5GElSTdZTjCsV64XS06Ir2uduMtf5ZSZYicWCYoMcifmyvWUC8Sy8UwJy75Inq9tHYTuW1gJqK2T-AaKeMJUehIPYeFJXWhhVQgw8wRy64DT3RXWiUmuaPe6dq3DEpUcVvkV53XABoQZxqs9peCcxXWeHlNtRvE69Crlwbx1IkUfAV0u0y7mNAulO077a8FtBhz-LXeh3PPK4A
-Verified token payload: {
-  azp: "http://localhost:3000",
-  exp: 1754328571,
-  fva: [ 1265, -1 ],
-  iat: 1754328511,
-  iss: "https://healthy-shepherd-74.clerk.accounts.dev",
-  nbf: 1754328501,
-  sid: "sess_30n9hlYGDarLF2LATU55VyPb4a2",
-  sub: "user_30bv24RGRT1aDHfh0zhznAJNf3M",
-  v: 2,
+Received token: eyJhbGciOiJSUzI1NiIsImNhdCI6ImNsX0I3ZDRQRDExMUFBQSIsImtpZCI6Imluc18zMGJ1czdVSHRwZFdUQ1FaSUs4Q0hTN2FBOEciLCJ0eXAiOiJKV1QifQ.eyJhenAiOiJodHRwOi8vbG9jYWxob3N0OjMwMDAiLCJleHAiOjE3NTQ2MTgwNTAsImZ2YSI6WzE4NjksLTFdLCJpYXQiOjE3NTQ2MTc5OTAsImlzcyI6Imh0dHBzOi8vaGVhbHRoeS1zaGVwaGVyZC03NC5jbGVyay5hY2NvdW50cy5kZXYiLCJuYmYiOjE3NTQ2MTc5ODAsInNpZCI6InNlc3NfMzB2UXY1MFJaS1pYMEppWUJqMWxiSEF1dFU5Iiwic3ViIjoidXNlcl8zMGJ2MjRSR1JUMWFESGZoMHpoem5BSk5mM00iLCJ2IjoyfQ.Myz9v87fRqomx-My_C4yRUePqR-hSFyLTbN2Vu6reLkhLZ_of-00bjyUGsoWgA5NPBukZgkb-PSSSYA5eE1ofyckuukA_4NnuRjzuQA2vso74KC_c_OAH-hhKS-8XcRzgw6NXZ6RtisKohSUpGRtGqxS7tpSdnAopvNS-ibV0k4IvbwfTHQ5XVTdTgcO8FyEysXlIxKozqBP6U3XnknrnMxi52c625IPecWGDfbJG8_zCCetR_n5v62laA46F8rH8e_2cuv5R5u14bAORYWKL7WOzMHKCh6D5zPSTT5YMjBO_WC5abnUi16NezJpUrxKLYnx3OHOups26HQNIRaKtA
+Decoded token: {
+  header: {
+    alg: "RS256",
+    cat: "cl_B7d4PD111AAA",
+    kid: "ins_30bus7UHtpdWTCQZIK8CHS7aA8G",
+    typ: "JWT",
+  },
+  payload: {
+    azp: "http://localhost:3000",
+    exp: 1754618050,
+    fva: [ 1869, -1 ],
+    iat: 1754617990,
+    iss: "https://healthy-shepherd-74.clerk.accounts.dev",
+    nbf: 1754617980,
+    sid: "sess_30vQv50RZKZX0JiYBj1lbHAutU9",
+    sub: "user_30bv24RGRT1aDHfh0zhznAJNf3M",
+    v: 2,
+  },
+  signature: "Myz9v87fRqomx-My_C4yRUePqR-hSFyLTbN2Vu6reLkhLZ_of-00bjyUGsoWgA5NPBukZgkb-PSSSYA5eE1ofyckuukA_4NnuRjzuQA2vso74KC_c_OAH-hhKS-8XcRzgw6NXZ6RtisKohSUpGRtGqxS7tpSdnAopvNS-ibV0k4IvbwfTHQ5XVTdTgcO8FyEysXlIxKozqBP6U3XnknrnMxi52c625IPecWGDfbJG8_zCCetR_n5v62laA46F8rH8e_2cuv5R5u14bAORYWKL7WOzMHKCh6D5zPSTT5YMjBO_WC5abnUi16NezJpUrxKLYnx3OHOups26HQNIRaKtA",
 }
-Received token: eyJhbGciOiJSUzI1NiIsImNhdCI6ImNsX0I3ZDRQRDExMUFBQSIsImtpZCI6Imluc18zMGJ1czdVSHRwZFdUQ1FaSUs4Q0hTN2FBOEciLCJ0eXAiOiJKV1QifQ.eyJhenAiOiJodHRwOi8vbG9jYWxob3N0OjMwMDAiLCJleHAiOjE3NTQzMjg1MTcsImZ2YSI6WzEyNjQsLTFdLCJpYXQiOjE3NTQzMjg0NTcsImlzcyI6Imh0dHBzOi8vaGVhbHRoeS1zaGVwaGVyZC03NC5jbGVyay5hY2NvdW50cy5kZXYiLCJuYmYiOjE3NTQzMjg0NDcsInNpZCI6InNlc3NfMzBuOWhsWUdEYXJMRjJMQVRVNTVWeVBiNGEyIiwic3ViIjoidXNlcl8zMGJ2MjRSR1JUMWFESGZoMHpoem5BSk5mM00iLCJ2IjoyfQ.afdAG67gGCmVnZqmsiXW5YZA5dy1-MW244gwGUOk8NVYAFNP5MKSG_NFTKW8jz1J8xpMHPjEI2g9_TS4BMsphfc8FfiUmJT-SarU5J7sImX0LMkOvQ4iah6i8U7ZT7GhD7oCjQFO7drUv42ztqAMh6McnLuoOrgw20jWvN0scEo0h7sciPnpfPzUJ2E_Xw94nLrK3GaQYriSZ5NgvWrjk2dSkvlzd9Uo8L587lfxSyJvn8DdHieNrMnBW0FiqjK6mmpxJxsna4jZ7a_XNRPaVkaGdxTcsthjeId3nVoYy29lwreY5zstLd5KpT2QvZyQ118m6ZziyztwmEjc_I1XwQ
-Verified token payload: {
-  azp: "http://localhost:3000",
-  exp: 1754328517,
-  fva: [ 1264, -1 ],
-  iat: 1754328457,
-  iss: "https://healthy-shepherd-74.clerk.accounts.dev",
-  nbf: 1754328447,
-  sid: "sess_30n9hlYGDarLF2LATU55VyPb4a2",
-  sub: "user_30bv24RGRT1aDHfh0zhznAJNf3M",
-  v: 2,
+Successfully authenticated user: user_30bv24RGRT1aDHfh0zhznAJNf3M
+Received token: eyJhbGciOiJSUzI1NiIsImNhdCI6ImNsX0I3ZDRQRDExMUFBQSIsImtpZCI6Imluc18zMGJ1czdVSHRwZFdUQ1FaSUs4Q0hTN2FBOEciLCJ0eXAiOiJKV1QifQ.eyJhenAiOiJodHRwOi8vbG9jYWxob3N0OjMwMDAiLCJleHAiOjE3NTQ2MTgwNTAsImZ2YSI6WzE4NjksLTFdLCJpYXQiOjE3NTQ2MTc5OTAsImlzcyI6Imh0dHBzOi8vaGVhbHRoeS1zaGVwaGVyZC03NC5jbGVyay5hY2NvdW50cy5kZXYiLCJuYmYiOjE3NTQ2MTc5ODAsInNpZCI6InNlc3NfMzB2UXY1MFJaS1pYMEppWUJqMWxiSEF1dFU5Iiwic3ViIjoidXNlcl8zMGJ2MjRSR1JUMWFESGZoMHpoem5BSk5mM00iLCJ2IjoyfQ.Myz9v87fRqomx-My_C4yRUePqR-hSFyLTbN2Vu6reLkhLZ_of-00bjyUGsoWgA5NPBukZgkb-PSSSYA5eE1ofyckuukA_4NnuRjzuQA2vso74KC_c_OAH-hhKS-8XcRzgw6NXZ6RtisKohSUpGRtGqxS7tpSdnAopvNS-ibV0k4IvbwfTHQ5XVTdTgcO8FyEysXlIxKozqBP6U3XnknrnMxi52c625IPecWGDfbJG8_zCCetR_n5v62laA46F8rH8e_2cuv5R5u14bAORYWKL7WOzMHKCh6D5zPSTT5YMjBO_WC5abnUi16NezJpUrxKLYnx3OHOups26HQNIRaKtA
+Decoded token: {
+  header: {
+    alg: "RS256",
+    cat: "cl_B7d4PD111AAA",
+    kid: "ins_30bus7UHtpdWTCQZIK8CHS7aA8G",
+    typ: "JWT",
+  },
+  payload: {
+    azp: "http://localhost:3000",
+    exp: 1754618050,
+    fva: [ 1869, -1 ],
+    iat: 1754617990,
+    iss: "https://healthy-shepherd-74.clerk.accounts.dev",
+    nbf: 1754617980,
+    sid: "sess_30vQv50RZKZX0JiYBj1lbHAutU9",
+    sub: "user_30bv24RGRT1aDHfh0zhznAJNf3M",
+    v: 2,
+  },
+  signature: "Myz9v87fRqomx-My_C4yRUePqR-hSFyLTbN2Vu6reLkhLZ_of-00bjyUGsoWgA5NPBukZgkb-PSSSYA5eE1ofyckuukA_4NnuRjzuQA2vso74KC_c_OAH-hhKS-8XcRzgw6NXZ6RtisKohSUpGRtGqxS7tpSdnAopvNS-ibV0k4IvbwfTHQ5XVTdTgcO8FyEysXlIxKozqBP6U3XnknrnMxi52c625IPecWGDfbJG8_zCCetR_n5v62laA46F8rH8e_2cuv5R5u14bAORYWKL7WOzMHKCh6D5zPSTT5YMjBO_WC5abnUi16NezJpUrxKLYnx3OHOups26HQNIRaKtA",
 }
-Auth successful - Database User ID: 66c35b81-a115-4833-bdd0-8c4f3c7ab4b2
-Fetching credits for user: 66c35b81-a115-4833-bdd0-8c4f3c7ab4b2
-Auth successful - Database User ID: 66c35b81-a115-4833-bdd0-8c4f3c7ab4b2
-Fetching models for user: 66c35b81-a115-4833-bdd0-8c4f3c7ab4b2
-Found models: 11
-Received token: eyJhbGciOiJSUzI1NiIsImNhdCI6ImNsX0I3ZDRQRDExMUFBQSIsImtpZCI6Imluc18zMGJ1czdVSHRwZFdUQ1FaSUs4Q0hTN2FBOEciLCJ0eXAiOiJKV1QifQ.eyJhenAiOiJodHRwOi8vbG9jYWxob3N0OjMwMDAiLCJleHAiOjE3NTQzMjg2MTcsImZ2YSI6WzEyNjYsLTFdLCJpYXQiOjE3NTQzMjg1NTcsImlzcyI6Imh0dHBzOi8vaGVhbHRoeS1zaGVwaGVyZC03NC5jbGVyay5hY2NvdW50cy5kZXYiLCJuYmYiOjE3NTQzMjg1NDcsInNpZCI6InNlc3NfMzBuOWhsWUdEYXJMRjJMQVRVNTVWeVBiNGEyIiwic3ViIjoidXNlcl8zMGJ2MjRSR1JUMWFESGZoMHpoem5BSk5mM00iLCJ2IjoyfQ.IE9KWzlKFY3z_JNppe1EC82Y8M1ThhcNazEg_pbc2FIlaLEpiGY9OkxJasuBMbwVeISgQtg7ERJ70j7v8d8Ijl3HrXFmSjr2gQizTz689cnRHJdHJABUWRqLTg2-8z9iQ-BzAII-S5ZlJuXFSwi16XmfZCdn3fBb6NBukdvodwn9pm7-K2UTWSiARDp2izoshwNb7VL-QRxddYE0fcmpwFq3p9MPyYFmgUmC_3SbasQEwpZ034rBttku1DZrjJcmEdJKH9mSPRJQQgzVuve4KOptCO3jY1-cgvEWEN7vSRiGBGdhBgTmT8qyXloDyJOEM-EhmaUUJIEDTrEGe4S41A
-Verified token payload: {
-  azp: "http://localhost:3000",
-  exp: 1754328617,
-  fva: [ 1266, -1 ],
-  iat: 1754328557,
-  iss: "https://healthy-shepherd-74.clerk.accounts.dev",
-  nbf: 1754328547,
-  sid: "sess_30n9hlYGDarLF2LATU55VyPb4a2",
-  sub: "user_30bv24RGRT1aDHfh0zhznAJNf3M",
-  v: 2,
+Successfully authenticated user: user_30bv24RGRT1aDHfh0zhznAJNf3M
+Received token: eyJhbGciOiJSUzI1NiIsImNhdCI6ImNsX0I3ZDRQRDExMUFBQSIsImtpZCI6Imluc18zMGJ1czdVSHRwZFdUQ1FaSUs4Q0hTN2FBOEciLCJ0eXAiOiJKV1QifQ.eyJhenAiOiJodHRwOi8vbG9jYWxob3N0OjMwMDAiLCJleHAiOjE3NTQ2MTgwNTAsImZ2YSI6WzE4NjksLTFdLCJpYXQiOjE3NTQ2MTc5OTAsImlzcyI6Imh0dHBzOi8vaGVhbHRoeS1zaGVwaGVyZC03NC5jbGVyay5hY2NvdW50cy5kZXYiLCJuYmYiOjE3NTQ2MTc5ODAsInNpZCI6InNlc3NfMzB2UXY1MFJaS1pYMEppWUJqMWxiSEF1dFU5Iiwic3ViIjoidXNlcl8zMGJ2MjRSR1JUMWFESGZoMHpoem5BSk5mM00iLCJ2IjoyfQ.Myz9v87fRqomx-My_C4yRUePqR-hSFyLTbN2Vu6reLkhLZ_of-00bjyUGsoWgA5NPBukZgkb-PSSSYA5eE1ofyckuukA_4NnuRjzuQA2vso74KC_c_OAH-hhKS-8XcRzgw6NXZ6RtisKohSUpGRtGqxS7tpSdnAopvNS-ibV0k4IvbwfTHQ5XVTdTgcO8FyEysXlIxKozqBP6U3XnknrnMxi52c625IPecWGDfbJG8_zCCetR_n5v62laA46F8rH8e_2cuv5R5u14bAORYWKL7WOzMHKCh6D5zPSTT5YMjBO_WC5abnUi16NezJpUrxKLYnx3OHOups26HQNIRaKtA
+Decoded token: {
+  header: {
+    alg: "RS256",
+    cat: "cl_B7d4PD111AAA",
+    kid: "ins_30bus7UHtpdWTCQZIK8CHS7aA8G",
+    typ: "JWT",
+  },
+  payload: {
+    azp: "http://localhost:3000",
+    exp: 1754618050,
+    fva: [ 1869, -1 ],
+    iat: 1754617990,
+    iss: "https://healthy-shepherd-74.clerk.accounts.dev",
+    nbf: 1754617980,
+    sid: "sess_30vQv50RZKZX0JiYBj1lbHAutU9",
+    sub: "user_30bv24RGRT1aDHfh0zhznAJNf3M",
+    v: 2,
+  },
+  signature: "Myz9v87fRqomx-My_C4yRUePqR-hSFyLTbN2Vu6reLkhLZ_of-00bjyUGsoWgA5NPBukZgkb-PSSSYA5eE1ofyckuukA_4NnuRjzuQA2vso74KC_c_OAH-hhKS-8XcRzgw6NXZ6RtisKohSUpGRtGqxS7tpSdnAopvNS-ibV0k4IvbwfTHQ5XVTdTgcO8FyEysXlIxKozqBP6U3XnknrnMxi52c625IPecWGDfbJG8_zCCetR_n5v62laA46F8rH8e_2cuv5R5u14bAORYWKL7WOzMHKCh6D5zPSTT5YMjBO_WC5abnUi16NezJpUrxKLYnx3OHOups26HQNIRaKtA",
 }
-Auth successful - Database User ID: 66c35b81-a115-4833-bdd0-8c4f3c7ab4b2
-Fetching credits for user: 66c35b81-a115-4833-bdd0-8c4f3c7ab4b2
-Received token: eyJhbGciOiJSUzI1NiIsImNhdCI6ImNsX0I3ZDRQRDExMUFBQSIsImtpZCI6Imluc18zMGJ1czdVSHRwZFdUQ1FaSUs4Q0hTN2FBOEciLCJ0eXAiOiJKV1QifQ.eyJhenAiOiJodHRwOi8vbG9jYWxob3N0OjMwMDAiLCJleHAiOjE3NTQzMjg2NjgsImZ2YSI6WzEyNjYsLTFdLCJpYXQiOjE3NTQzMjg2MDgsImlzcyI6Imh0dHBzOi8vaGVhbHRoeS1zaGVwaGVyZC03NC5jbGVyay5hY2NvdW50cy5kZXYiLCJuYmYiOjE3NTQzMjg1OTgsInNpZCI6InNlc3NfMzBuOWhsWUdEYXJMRjJMQVRVNTVWeVBiNGEyIiwic3ViIjoidXNlcl8zMGJ2MjRSR1JUMWFESGZoMHpoem5BSk5mM00iLCJ2IjoyfQ.uN0hj6odEr7sElMTchgmbrboqZXJJnYwucG7c_OrrEM7F8f_6R2jFqXWB6TmoHm0R6wNkK6gBdR3YXg9aC9bkE1oRRLtVpXGx9vs-qUnmj0pad4fp5L6AU7d8kEgfm4wlZQhaT7-saHx25CHmGgEmhw75PnKKraHybzJ9PFSu1_AuO5eCc18_zdc9GPMe8HLIU6Cem6MbN6E2RrA8dpJ242Hfl5lu-CXVIgQ3MbCu5QyQCtYUooQVbx3mDZzh01I8fh3isKrnI2aW1E2qe_0Yh5uR2_8T2K4gaJzdEGHBzB1AcL-pobeVrq4CqZzTJfYEf9WaosPEe07ZygpMLWB1A
-Verified token payload: {
-  azp: "http://localhost:3000",
-  exp: 1754328668,
-  fva: [ 1266, -1 ],
-  iat: 1754328608,
-  iss: "https://healthy-shepherd-74.clerk.accounts.dev",
-  nbf: 1754328598,
-  sid: "sess_30n9hlYGDarLF2LATU55VyPb4a2",
-  sub: "user_30bv24RGRT1aDHfh0zhznAJNf3M",
-  v: 2,
+Successfully authenticated user: user_30bv24RGRT1aDHfh0zhznAJNf3M
+Received token: eyJhbGciOiJSUzI1NiIsImNhdCI6ImNsX0I3ZDRQRDExMUFBQSIsImtpZCI6Imluc18zMGJ1czdVSHRwZFdUQ1FaSUs4Q0hTN2FBOEciLCJ0eXAiOiJKV1QifQ.eyJhenAiOiJodHRwOi8vbG9jYWxob3N0OjMwMDAiLCJleHAiOjE3NTQ2MTgwNTAsImZ2YSI6WzE4NjksLTFdLCJpYXQiOjE3NTQ2MTc5OTAsImlzcyI6Imh0dHBzOi8vaGVhbHRoeS1zaGVwaGVyZC03NC5jbGVyay5hY2NvdW50cy5kZXYiLCJuYmYiOjE3NTQ2MTc5ODAsInNpZCI6InNlc3NfMzB2UXY1MFJaS1pYMEppWUJqMWxiSEF1dFU5Iiwic3ViIjoidXNlcl8zMGJ2MjRSR1JUMWFESGZoMHpoem5BSk5mM00iLCJ2IjoyfQ.Myz9v87fRqomx-My_C4yRUePqR-hSFyLTbN2Vu6reLkhLZ_of-00bjyUGsoWgA5NPBukZgkb-PSSSYA5eE1ofyckuukA_4NnuRjzuQA2vso74KC_c_OAH-hhKS-8XcRzgw6NXZ6RtisKohSUpGRtGqxS7tpSdnAopvNS-ibV0k4IvbwfTHQ5XVTdTgcO8FyEysXlIxKozqBP6U3XnknrnMxi52c625IPecWGDfbJG8_zCCetR_n5v62laA46F8rH8e_2cuv5R5u14bAORYWKL7WOzMHKCh6D5zPSTT5YMjBO_WC5abnUi16NezJpUrxKLYnx3OHOups26HQNIRaKtA
+Decoded token: {
+  header: {
+    alg: "RS256",
+    cat: "cl_B7d4PD111AAA",
+    kid: "ins_30bus7UHtpdWTCQZIK8CHS7aA8G",
+    typ: "JWT",
+  },
+  payload: {
+    azp: "http://localhost:3000",
+    exp: 1754618050,
+    fva: [ 1869, -1 ],
+    iat: 1754617990,
+    iss: "https://healthy-shepherd-74.clerk.accounts.dev",
+    nbf: 1754617980,
+    sid: "sess_30vQv50RZKZX0JiYBj1lbHAutU9",
+    sub: "user_30bv24RGRT1aDHfh0zhznAJNf3M",
+    v: 2,
+  },
+  signature: "Myz9v87fRqomx-My_C4yRUePqR-hSFyLTbN2Vu6reLkhLZ_of-00bjyUGsoWgA5NPBukZgkb-PSSSYA5eE1ofyckuukA_4NnuRjzuQA2vso74KC_c_OAH-hhKS-8XcRzgw6NXZ6RtisKohSUpGRtGqxS7tpSdnAopvNS-ibV0k4IvbwfTHQ5XVTdTgcO8FyEysXlIxKozqBP6U3XnknrnMxi52c625IPecWGDfbJG8_zCCetR_n5v62laA46F8rH8e_2cuv5R5u14bAORYWKL7WOzMHKCh6D5zPSTT5YMjBO_WC5abnUi16NezJpUrxKLYnx3OHOups26HQNIRaKtA",
 }
-Auth successful - Database User ID: 66c35b81-a115-4833-bdd0-8c4f3c7ab4b2
-Fetching credits for user: 66c35b81-a115-4833-bdd0-8c4f3c7ab4b2
-Received token: eyJhbGciOiJSUzI1NiIsImNhdCI6ImNsX0I3ZDRQRDExMUFBQSIsImtpZCI6Imluc18zMGJ1czdVSHRwZFdUQ1FaSUs4Q0hTN2FBOEciLCJ0eXAiOiJKV1QifQ.eyJhenAiOiJodHRwOi8vbG9jYWxob3N0OjMwMDAiLCJleHAiOjE3NTQzMjg3MTQsImZ2YSI6WzEyNjcsLTFdLCJpYXQiOjE3NTQzMjg2NTQsImlzcyI6Imh0dHBzOi8vaGVhbHRoeS1zaGVwaGVyZC03NC5jbGVyay5hY2NvdW50cy5kZXYiLCJuYmYiOjE3NTQzMjg2NDQsInNpZCI6InNlc3NfMzBuOWhsWUdEYXJMRjJMQVRVNTVWeVBiNGEyIiwic3ViIjoidXNlcl8zMGJ2MjRSR1JUMWFESGZoMHpoem5BSk5mM00iLCJ2IjoyfQ.fWz4GhKLwfw85LEh72281TlLi7ZOsvSvubodtl8G2x4t1qWpjO9Qkxt_gsdflhT6L1sqRUSbgBwydaePAjKe_UUC7k4o-M9VMSWP1P9Tp3Ww7SbutRQVlF3GoqcYG1ApAi2zQlxN_J2uNlXfh9HtfDkgUHKMJplzNsbW9wP6ojb1oh467iLlqeP_lTbGQjVxClYAZ5UKjrUzB6AiZDOUgS1xmQLuIRpmWibZi3la19BnfR4GniZEw_RmUOU6Xf_fUhlwfn-4PPiZfzzMqHbOQgURDfyPU1BlMY_bInECieb9cu4VfTntTZtxjYKOWf8L1yM5GXVITHeyhLEDnJyRbQ
-Verified token payload: {
-  azp: "http://localhost:3000",
-  exp: 1754328714,
-  fva: [ 1267, -1 ],
-  iat: 1754328654,
-  iss: "https://healthy-shepherd-74.clerk.accounts.dev",
-  nbf: 1754328644,
-  sid: "sess_30n9hlYGDarLF2LATU55VyPb4a2",
-  sub: "user_30bv24RGRT1aDHfh0zhznAJNf3M",
-  v: 2,
+Successfully authenticated user: user_30bv24RGRT1aDHfh0zhznAJNf3M
+Received token: eyJhbGciOiJSUzI1NiIsImNhdCI6ImNsX0I3ZDRQRDExMUFBQSIsImtpZCI6Imluc18zMGJ1czdVSHRwZFdUQ1FaSUs4Q0hTN2FBOEciLCJ0eXAiOiJKV1QifQ.eyJhenAiOiJodHRwOi8vbG9jYWxob3N0OjMwMDAiLCJleHAiOjE3NTQ2MTgwNTAsImZ2YSI6WzE4NjksLTFdLCJpYXQiOjE3NTQ2MTc5OTAsImlzcyI6Imh0dHBzOi8vaGVhbHRoeS1zaGVwaGVyZC03NC5jbGVyay5hY2NvdW50cy5kZXYiLCJuYmYiOjE3NTQ2MTc5ODAsInNpZCI6InNlc3NfMzB2UXY1MFJaS1pYMEppWUJqMWxiSEF1dFU5Iiwic3ViIjoidXNlcl8zMGJ2MjRSR1JUMWFESGZoMHpoem5BSk5mM00iLCJ2IjoyfQ.Myz9v87fRqomx-My_C4yRUePqR-hSFyLTbN2Vu6reLkhLZ_of-00bjyUGsoWgA5NPBukZgkb-PSSSYA5eE1ofyckuukA_4NnuRjzuQA2vso74KC_c_OAH-hhKS-8XcRzgw6NXZ6RtisKohSUpGRtGqxS7tpSdnAopvNS-ibV0k4IvbwfTHQ5XVTdTgcO8FyEysXlIxKozqBP6U3XnknrnMxi52c625IPecWGDfbJG8_zCCetR_n5v62laA46F8rH8e_2cuv5R5u14bAORYWKL7WOzMHKCh6D5zPSTT5YMjBO_WC5abnUi16NezJpUrxKLYnx3OHOups26HQNIRaKtA
+Decoded token: {
+  header: {
+    alg: "RS256",
+    cat: "cl_B7d4PD111AAA",
+    kid: "ins_30bus7UHtpdWTCQZIK8CHS7aA8G",
+    typ: "JWT",
+  },
+  payload: {
+    azp: "http://localhost:3000",
+    exp: 1754618050,
+    fva: [ 1869, -1 ],
+    iat: 1754617990,
+    iss: "https://healthy-shepherd-74.clerk.accounts.dev",
+    nbf: 1754617980,
+    sid: "sess_30vQv50RZKZX0JiYBj1lbHAutU9",
+    sub: "user_30bv24RGRT1aDHfh0zhznAJNf3M",
+    v: 2,
+  },
+  signature: "Myz9v87fRqomx-My_C4yRUePqR-hSFyLTbN2Vu6reLkhLZ_of-00bjyUGsoWgA5NPBukZgkb-PSSSYA5eE1ofyckuukA_4NnuRjzuQA2vso74KC_c_OAH-hhKS-8XcRzgw6NXZ6RtisKohSUpGRtGqxS7tpSdnAopvNS-ibV0k4IvbwfTHQ5XVTdTgcO8FyEysXlIxKozqBP6U3XnknrnMxi52c625IPecWGDfbJG8_zCCetR_n5v62laA46F8rH8e_2cuv5R5u14bAORYWKL7WOzMHKCh6D5zPSTT5YMjBO_WC5abnUi16NezJpUrxKLYnx3OHOups26HQNIRaKtA",
 }
-Auth successful - Database User ID: 66c35b81-a115-4833-bdd0-8c4f3c7ab4b2
-Fetching credits for user: 66c35b81-a115-4833-bdd0-8c4f3c7ab4b2
-Received token: eyJhbGciOiJSUzI1NiIsImNhdCI6ImNsX0I3ZDRQRDExMUFBQSIsImtpZCI6Imluc18zMGJ1czdVSHRwZFdUQ1FaSUs4Q0hTN2FBOEciLCJ0eXAiOiJKV1QifQ.eyJhenAiOiJodHRwOi8vbG9jYWxob3N0OjMwMDAiLCJleHAiOjE3NTQzMjg4MDYsImZ2YSI6WzEyNjksLTFdLCJpYXQiOjE3NTQzMjg3NDYsImlzcyI6Imh0dHBzOi8vaGVhbHRoeS1zaGVwaGVyZC03NC5jbGVyay5hY2NvdW50cy5kZXYiLCJuYmYiOjE3NTQzMjg3MzYsInNpZCI6InNlc3NfMzBuOWhsWUdEYXJMRjJMQVRVNTVWeVBiNGEyIiwic3ViIjoidXNlcl8zMGJ2MjRSR1JUMWFESGZoMHpoem5BSk5mM00iLCJ2IjoyfQ.CAGTV_05tgZJmFwdNxuEmORNPfbmvvdUosubd-YZGVVGpJU_d6UeVeJomv3HXBa7zc-xbHzrle-fnpSY9ko9rP58IBYq0xEpcQG2XpvxMBSbhTXCHBuWvUsoG888FuPGBgL3DZme7BpJOaBhekBXY5YjPtsiopNNAyvYBrzAHGUZyEVv1ctl_4WYbSY8wQPuHeQOijC2SSOfLmlRbn6yVkLA19_8ilHwJhmal1zGIWiO8gOSPc0Fczp47yECY0zXiSDuTnu-altUKSzXh9J9WtfW019rvBGAsMn6cOzXWD6gSiqq9wSQZpdu0nASXMfJDlW6Vm08MXoGv2xtJRnTyg
-Verified token payload: {
-  azp: "http://localhost:3000",
-  exp: 1754328806,
-  fva: [ 1269, -1 ],
-  iat: 1754328746,
-  iss: "https://healthy-shepherd-74.clerk.accounts.dev",
-  nbf: 1754328736,
-  sid: "sess_30n9hlYGDarLF2LATU55VyPb4a2",
-  sub: "user_30bv24RGRT1aDHfh0zhznAJNf3M",
-  v: 2,
+Successfully authenticated user: user_30bv24RGRT1aDHfh0zhznAJNf3M
+Received token: eyJhbGciOiJSUzI1NiIsImNhdCI6ImNsX0I3ZDRQRDExMUFBQSIsImtpZCI6Imluc18zMGJ1czdVSHRwZFdUQ1FaSUs4Q0hTN2FBOEciLCJ0eXAiOiJKV1QifQ.eyJhenAiOiJodHRwOi8vbG9jYWxob3N0OjMwMDAiLCJleHAiOjE3NTQ2MTgwNTAsImZ2YSI6WzE4NjksLTFdLCJpYXQiOjE3NTQ2MTc5OTAsImlzcyI6Imh0dHBzOi8vaGVhbHRoeS1zaGVwaGVyZC03NC5jbGVyay5hY2NvdW50cy5kZXYiLCJuYmYiOjE3NTQ2MTc5ODAsInNpZCI6InNlc3NfMzB2UXY1MFJaS1pYMEppWUJqMWxiSEF1dFU5Iiwic3ViIjoidXNlcl8zMGJ2MjRSR1JUMWFESGZoMHpoem5BSk5mM00iLCJ2IjoyfQ.Myz9v87fRqomx-My_C4yRUePqR-hSFyLTbN2Vu6reLkhLZ_of-00bjyUGsoWgA5NPBukZgkb-PSSSYA5eE1ofyckuukA_4NnuRjzuQA2vso74KC_c_OAH-hhKS-8XcRzgw6NXZ6RtisKohSUpGRtGqxS7tpSdnAopvNS-ibV0k4IvbwfTHQ5XVTdTgcO8FyEysXlIxKozqBP6U3XnknrnMxi52c625IPecWGDfbJG8_zCCetR_n5v62laA46F8rH8e_2cuv5R5u14bAORYWKL7WOzMHKCh6D5zPSTT5YMjBO_WC5abnUi16NezJpUrxKLYnx3OHOups26HQNIRaKtA
+Decoded token: {
+  header: {
+    alg: "RS256",
+    cat: "cl_B7d4PD111AAA",
+    kid: "ins_30bus7UHtpdWTCQZIK8CHS7aA8G",
+    typ: "JWT",
+  },
+  payload: {
+    azp: "http://localhost:3000",
+    exp: 1754618050,
+    fva: [ 1869, -1 ],
+    iat: 1754617990,
+    iss: "https://healthy-shepherd-74.clerk.accounts.dev",
+    nbf: 1754617980,
+    sid: "sess_30vQv50RZKZX0JiYBj1lbHAutU9",
+    sub: "user_30bv24RGRT1aDHfh0zhznAJNf3M",
+    v: 2,
+  },
+  signature: "Myz9v87fRqomx-My_C4yRUePqR-hSFyLTbN2Vu6reLkhLZ_of-00bjyUGsoWgA5NPBukZgkb-PSSSYA5eE1ofyckuukA_4NnuRjzuQA2vso74KC_c_OAH-hhKS-8XcRzgw6NXZ6RtisKohSUpGRtGqxS7tpSdnAopvNS-ibV0k4IvbwfTHQ5XVTdTgcO8FyEysXlIxKozqBP6U3XnknrnMxi52c625IPecWGDfbJG8_zCCetR_n5v62laA46F8rH8e_2cuv5R5u14bAORYWKL7WOzMHKCh6D5zPSTT5YMjBO_WC5abnUi16NezJpUrxKLYnx3OHOups26HQNIRaKtA",
 }
-Auth successful - Database User ID: 66c35b81-a115-4833-bdd0-8c4f3c7ab4b2
-Fetching credits for user: 66c35b81-a115-4833-bdd0-8c4f3c7ab4b2
+Successfully authenticated user: user_30bv24RGRT1aDHfh0zhznAJNf3M
+Received token: eyJhbGciOiJSUzI1NiIsImNhdCI6ImNsX0I3ZDRQRDExMUFBQSIsImtpZCI6Imluc18zMGJ1czdVSHRwZFdUQ1FaSUs4Q0hTN2FBOEciLCJ0eXAiOiJKV1QifQ.eyJhenAiOiJodHRwOi8vbG9jYWxob3N0OjMwMDAiLCJleHAiOjE3NTQ2MTgwNTAsImZ2YSI6WzE4NjksLTFdLCJpYXQiOjE3NTQ2MTc5OTAsImlzcyI6Imh0dHBzOi8vaGVhbHRoeS1zaGVwaGVyZC03NC5jbGVyay5hY2NvdW50cy5kZXYiLCJuYmYiOjE3NTQ2MTc5ODAsInNpZCI6InNlc3NfMzB2UXY1MFJaS1pYMEppWUJqMWxiSEF1dFU5Iiwic3ViIjoidXNlcl8zMGJ2MjRSR1JUMWFESGZoMHpoem5BSk5mM00iLCJ2IjoyfQ.Myz9v87fRqomx-My_C4yRUePqR-hSFyLTbN2Vu6reLkhLZ_of-00bjyUGsoWgA5NPBukZgkb-PSSSYA5eE1ofyckuukA_4NnuRjzuQA2vso74KC_c_OAH-hhKS-8XcRzgw6NXZ6RtisKohSUpGRtGqxS7tpSdnAopvNS-ibV0k4IvbwfTHQ5XVTdTgcO8FyEysXlIxKozqBP6U3XnknrnMxi52c625IPecWGDfbJG8_zCCetR_n5v62laA46F8rH8e_2cuv5R5u14bAORYWKL7WOzMHKCh6D5zPSTT5YMjBO_WC5abnUi16NezJpUrxKLYnx3OHOups26HQNIRaKtA
+Decoded token: {
+  header: {
+    alg: "RS256",
+    cat: "cl_B7d4PD111AAA",
+    kid: "ins_30bus7UHtpdWTCQZIK8CHS7aA8G",
+    typ: "JWT",
+  },
+  payload: {
+    azp: "http://localhost:3000",
+    exp: 1754618050,
+    fva: [ 1869, -1 ],
+    iat: 1754617990,
+    iss: "https://healthy-shepherd-74.clerk.accounts.dev",
+    nbf: 1754617980,
+    sid: "sess_30vQv50RZKZX0JiYBj1lbHAutU9",
+    sub: "user_30bv24RGRT1aDHfh0zhznAJNf3M",
+    v: 2,
+  },
+  signature: "Myz9v87fRqomx-My_C4yRUePqR-hSFyLTbN2Vu6reLkhLZ_of-00bjyUGsoWgA5NPBukZgkb-PSSSYA5eE1ofyckuukA_4NnuRjzuQA2vso74KC_c_OAH-hhKS-8XcRzgw6NXZ6RtisKohSUpGRtGqxS7tpSdnAopvNS-ibV0k4IvbwfTHQ5XVTdTgcO8FyEysXlIxKozqBP6U3XnknrnMxi52c625IPecWGDfbJG8_zCCetR_n5v62laA46F8rH8e_2cuv5R5u14bAORYWKL7WOzMHKCh6D5zPSTT5YMjBO_WC5abnUi16NezJpUrxKLYnx3OHOups26HQNIRaKtA",
+}
+Successfully authenticated user: user_30bv24RGRT1aDHfh0zhznAJNf3M
+Received token: eyJhbGciOiJSUzI1NiIsImNhdCI6ImNsX0I3ZDRQRDExMUFBQSIsImtpZCI6Imluc18zMGJ1czdVSHRwZFdUQ1FaSUs4Q0hTN2FBOEciLCJ0eXAiOiJKV1QifQ.eyJhenAiOiJodHRwOi8vbG9jYWxob3N0OjMwMDAiLCJleHAiOjE3NTQ2MTgwNTAsImZ2YSI6WzE4NjksLTFdLCJpYXQiOjE3NTQ2MTc5OTAsImlzcyI6Imh0dHBzOi8vaGVhbHRoeS1zaGVwaGVyZC03NC5jbGVyay5hY2NvdW50cy5kZXYiLCJuYmYiOjE3NTQ2MTc5ODAsInNpZCI6InNlc3NfMzB2UXY1MFJaS1pYMEppWUJqMWxiSEF1dFU5Iiwic3ViIjoidXNlcl8zMGJ2MjRSR1JUMWFESGZoMHpoem5BSk5mM00iLCJ2IjoyfQ.Myz9v87fRqomx-My_C4yRUePqR-hSFyLTbN2Vu6reLkhLZ_of-00bjyUGsoWgA5NPBukZgkb-PSSSYA5eE1ofyckuukA_4NnuRjzuQA2vso74KC_c_OAH-hhKS-8XcRzgw6NXZ6RtisKohSUpGRtGqxS7tpSdnAopvNS-ibV0k4IvbwfTHQ5XVTdTgcO8FyEysXlIxKozqBP6U3XnknrnMxi52c625IPecWGDfbJG8_zCCetR_n5v62laA46F8rH8e_2cuv5R5u14bAORYWKL7WOzMHKCh6D5zPSTT5YMjBO_WC5abnUi16NezJpUrxKLYnx3OHOups26HQNIRaKtA
+Decoded token: {
+  header: {
+    alg: "RS256",
+    cat: "cl_B7d4PD111AAA",
+    kid: "ins_30bus7UHtpdWTCQZIK8CHS7aA8G",
+    typ: "JWT",
+  },
+  payload: {
+    azp: "http://localhost:3000",
+    exp: 1754618050,
+    fva: [ 1869, -1 ],
+    iat: 1754617990,
+    iss: "https://healthy-shepherd-74.clerk.accounts.dev",
+    nbf: 1754617980,
+    sid: "sess_30vQv50RZKZX0JiYBj1lbHAutU9",
+    sub: "user_30bv24RGRT1aDHfh0zhznAJNf3M",
+    v: 2,
+  },
+  signature: "Myz9v87fRqomx-My_C4yRUePqR-hSFyLTbN2Vu6reLkhLZ_of-00bjyUGsoWgA5NPBukZgkb-PSSSYA5eE1ofyckuukA_4NnuRjzuQA2vso74KC_c_OAH-hhKS-8XcRzgw6NXZ6RtisKohSUpGRtGqxS7tpSdnAopvNS-ibV0k4IvbwfTHQ5XVTdTgcO8FyEysXlIxKozqBP6U3XnknrnMxi52c625IPecWGDfbJG8_zCCetR_n5v62laA46F8rH8e_2cuv5R5u14bAORYWKL7WOzMHKCh6D5zPSTT5YMjBO_WC5abnUi16NezJpUrxKLYnx3OHOups26HQNIRaKtA",
+}
+Successfully authenticated user: user_30bv24RGRT1aDHfh0zhznAJNf3M
+Received token: eyJhbGciOiJSUzI1NiIsImNhdCI6ImNsX0I3ZDRQRDExMUFBQSIsImtpZCI6Imluc18zMGJ1czdVSHRwZFdUQ1FaSUs4Q0hTN2FBOEciLCJ0eXAiOiJKV1QifQ.eyJhenAiOiJodHRwOi8vbG9jYWxob3N0OjMwMDAiLCJleHAiOjE3NTQ2MTgwNTAsImZ2YSI6WzE4NjksLTFdLCJpYXQiOjE3NTQ2MTc5OTAsImlzcyI6Imh0dHBzOi8vaGVhbHRoeS1zaGVwaGVyZC03NC5jbGVyay5hY2NvdW50cy5kZXYiLCJuYmYiOjE3NTQ2MTc5ODAsInNpZCI6InNlc3NfMzB2UXY1MFJaS1pYMEppWUJqMWxiSEF1dFU5Iiwic3ViIjoidXNlcl8zMGJ2MjRSR1JUMWFESGZoMHpoem5BSk5mM00iLCJ2IjoyfQ.Myz9v87fRqomx-My_C4yRUePqR-hSFyLTbN2Vu6reLkhLZ_of-00bjyUGsoWgA5NPBukZgkb-PSSSYA5eE1ofyckuukA_4NnuRjzuQA2vso74KC_c_OAH-hhKS-8XcRzgw6NXZ6RtisKohSUpGRtGqxS7tpSdnAopvNS-ibV0k4IvbwfTHQ5XVTdTgcO8FyEysXlIxKozqBP6U3XnknrnMxi52c625IPecWGDfbJG8_zCCetR_n5v62laA46F8rH8e_2cuv5R5u14bAORYWKL7WOzMHKCh6D5zPSTT5YMjBO_WC5abnUi16NezJpUrxKLYnx3OHOups26HQNIRaKtA
+Decoded token: {
+  header: {
+    alg: "RS256",
+    cat: "cl_B7d4PD111AAA",
+    kid: "ins_30bus7UHtpdWTCQZIK8CHS7aA8G",
+    typ: "JWT",
+  },
+  payload: {
+    azp: "http://localhost:3000",
+    exp: 1754618050,
+    fva: [ 1869, -1 ],
+    iat: 1754617990,
+    iss: "https://healthy-shepherd-74.clerk.accounts.dev",
+    nbf: 1754617980,
+    sid: "sess_30vQv50RZKZX0JiYBj1lbHAutU9",
+    sub: "user_30bv24RGRT1aDHfh0zhznAJNf3M",
+    v: 2,
+  },
+  signature: "Myz9v87fRqomx-My_C4yRUePqR-hSFyLTbN2Vu6reLkhLZ_of-00bjyUGsoWgA5NPBukZgkb-PSSSYA5eE1ofyckuukA_4NnuRjzuQA2vso74KC_c_OAH-hhKS-8XcRzgw6NXZ6RtisKohSUpGRtGqxS7tpSdnAopvNS-ibV0k4IvbwfTHQ5XVTdTgcO8FyEysXlIxKozqBP6U3XnknrnMxi52c625IPecWGDfbJG8_zCCetR_n5v62laA46F8rH8e_2cuv5R5u14bAORYWKL7WOzMHKCh6D5zPSTT5YMjBO_WC5abnUi16NezJpUrxKLYnx3OHOups26HQNIRaKtA",
+}
+Successfully authenticated user: user_30bv24RGRT1aDHfh0zhznAJNf3M
+Received token: eyJhbGciOiJSUzI1NiIsImNhdCI6ImNsX0I3ZDRQRDExMUFBQSIsImtpZCI6Imluc18zMGJ1czdVSHRwZFdUQ1FaSUs4Q0hTN2FBOEciLCJ0eXAiOiJKV1QifQ.eyJhenAiOiJodHRwOi8vbG9jYWxob3N0OjMwMDAiLCJleHAiOjE3NTQ2MTgwNTAsImZ2YSI6WzE4NjksLTFdLCJpYXQiOjE3NTQ2MTc5OTAsImlzcyI6Imh0dHBzOi8vaGVhbHRoeS1zaGVwaGVyZC03NC5jbGVyay5hY2NvdW50cy5kZXYiLCJuYmYiOjE3NTQ2MTc5ODAsInNpZCI6InNlc3NfMzB2UXY1MFJaS1pYMEppWUJqMWxiSEF1dFU5Iiwic3ViIjoidXNlcl8zMGJ2MjRSR1JUMWFESGZoMHpoem5BSk5mM00iLCJ2IjoyfQ.Myz9v87fRqomx-My_C4yRUePqR-hSFyLTbN2Vu6reLkhLZ_of-00bjyUGsoWgA5NPBukZgkb-PSSSYA5eE1ofyckuukA_4NnuRjzuQA2vso74KC_c_OAH-hhKS-8XcRzgw6NXZ6RtisKohSUpGRtGqxS7tpSdnAopvNS-ibV0k4IvbwfTHQ5XVTdTgcO8FyEysXlIxKozqBP6U3XnknrnMxi52c625IPecWGDfbJG8_zCCetR_n5v62laA46F8rH8e_2cuv5R5u14bAORYWKL7WOzMHKCh6D5zPSTT5YMjBO_WC5abnUi16NezJpUrxKLYnx3OHOups26HQNIRaKtA
+Decoded token: {
+  header: {
+    alg: "RS256",
+    cat: "cl_B7d4PD111AAA",
+    kid: "ins_30bus7UHtpdWTCQZIK8CHS7aA8G",
+    typ: "JWT",
+  },
+  payload: {
+    azp: "http://localhost:3000",
+    exp: 1754618050,
+    fva: [ 1869, -1 ],
+    iat: 1754617990,
+    iss: "https://healthy-shepherd-74.clerk.accounts.dev",
+    nbf: 1754617980,
+    sid: "sess_30vQv50RZKZX0JiYBj1lbHAutU9",
+    sub: "user_30bv24RGRT1aDHfh0zhznAJNf3M",
+    v: 2,
+  },
+  signature: "Myz9v87fRqomx-My_C4yRUePqR-hSFyLTbN2Vu6reLkhLZ_of-00bjyUGsoWgA5NPBukZgkb-PSSSYA5eE1ofyckuukA_4NnuRjzuQA2vso74KC_c_OAH-hhKS-8XcRzgw6NXZ6RtisKohSUpGRtGqxS7tpSdnAopvNS-ibV0k4IvbwfTHQ5XVTdTgcO8FyEysXlIxKozqBP6U3XnknrnMxi52c625IPecWGDfbJG8_zCCetR_n5v62laA46F8rH8e_2cuv5R5u14bAORYWKL7WOzMHKCh6D5zPSTT5YMjBO_WC5abnUi16NezJpUrxKLYnx3OHOups26HQNIRaKtA",
+}
+Successfully authenticated user: user_30bv24RGRT1aDHfh0zhznAJNf3M
+Received token: eyJhbGciOiJSUzI1NiIsImNhdCI6ImNsX0I3ZDRQRDExMUFBQSIsImtpZCI6Imluc18zMGJ1czdVSHRwZFdUQ1FaSUs4Q0hTN2FBOEciLCJ0eXAiOiJKV1QifQ.eyJhenAiOiJodHRwOi8vbG9jYWxob3N0OjMwMDAiLCJleHAiOjE3NTQ2MTgwNTAsImZ2YSI6WzE4NjksLTFdLCJpYXQiOjE3NTQ2MTc5OTAsImlzcyI6Imh0dHBzOi8vaGVhbHRoeS1zaGVwaGVyZC03NC5jbGVyay5hY2NvdW50cy5kZXYiLCJuYmYiOjE3NTQ2MTc5ODAsInNpZCI6InNlc3NfMzB2UXY1MFJaS1pYMEppWUJqMWxiSEF1dFU5Iiwic3ViIjoidXNlcl8zMGJ2MjRSR1JUMWFESGZoMHpoem5BSk5mM00iLCJ2IjoyfQ.Myz9v87fRqomx-My_C4yRUePqR-hSFyLTbN2Vu6reLkhLZ_of-00bjyUGsoWgA5NPBukZgkb-PSSSYA5eE1ofyckuukA_4NnuRjzuQA2vso74KC_c_OAH-hhKS-8XcRzgw6NXZ6RtisKohSUpGRtGqxS7tpSdnAopvNS-ibV0k4IvbwfTHQ5XVTdTgcO8FyEysXlIxKozqBP6U3XnknrnMxi52c625IPecWGDfbJG8_zCCetR_n5v62laA46F8rH8e_2cuv5R5u14bAORYWKL7WOzMHKCh6D5zPSTT5YMjBO_WC5abnUi16NezJpUrxKLYnx3OHOups26HQNIRaKtA
+Decoded token: {
+  header: {
+    alg: "RS256",
+    cat: "cl_B7d4PD111AAA",
+    kid: "ins_30bus7UHtpdWTCQZIK8CHS7aA8G",
+    typ: "JWT",
+  },
+  payload: {
+    azp: "http://localhost:3000",
+    exp: 1754618050,
+    fva: [ 1869, -1 ],
+    iat: 1754617990,
+    iss: "https://healthy-shepherd-74.clerk.accounts.dev",
+    nbf: 1754617980,
+    sid: "sess_30vQv50RZKZX0JiYBj1lbHAutU9",
+    sub: "user_30bv24RGRT1aDHfh0zhznAJNf3M",
+    v: 2,
+  },
+  signature: "Myz9v87fRqomx-My_C4yRUePqR-hSFyLTbN2Vu6reLkhLZ_of-00bjyUGsoWgA5NPBukZgkb-PSSSYA5eE1ofyckuukA_4NnuRjzuQA2vso74KC_c_OAH-hhKS-8XcRzgw6NXZ6RtisKohSUpGRtGqxS7tpSdnAopvNS-ibV0k4IvbwfTHQ5XVTdTgcO8FyEysXlIxKozqBP6U3XnknrnMxi52c625IPecWGDfbJG8_zCCetR_n5v62laA46F8rH8e_2cuv5R5u14bAORYWKL7WOzMHKCh6D5zPSTT5YMjBO_WC5abnUi16NezJpUrxKLYnx3OHOups26HQNIRaKtA",
+}
+Successfully authenticated user: user_30bv24RGRT1aDHfh0zhznAJNf3M
+Received token: eyJhbGciOiJSUzI1NiIsImNhdCI6ImNsX0I3ZDRQRDExMUFBQSIsImtpZCI6Imluc18zMGJ1czdVSHRwZFdUQ1FaSUs4Q0hTN2FBOEciLCJ0eXAiOiJKV1QifQ.eyJhenAiOiJodHRwOi8vbG9jYWxob3N0OjMwMDAiLCJleHAiOjE3NTQ2MTgwNTAsImZ2YSI6WzE4NjksLTFdLCJpYXQiOjE3NTQ2MTc5OTAsImlzcyI6Imh0dHBzOi8vaGVhbHRoeS1zaGVwaGVyZC03NC5jbGVyay5hY2NvdW50cy5kZXYiLCJuYmYiOjE3NTQ2MTc5ODAsInNpZCI6InNlc3NfMzB2UXY1MFJaS1pYMEppWUJqMWxiSEF1dFU5Iiwic3ViIjoidXNlcl8zMGJ2MjRSR1JUMWFESGZoMHpoem5BSk5mM00iLCJ2IjoyfQ.Myz9v87fRqomx-My_C4yRUePqR-hSFyLTbN2Vu6reLkhLZ_of-00bjyUGsoWgA5NPBukZgkb-PSSSYA5eE1ofyckuukA_4NnuRjzuQA2vso74KC_c_OAH-hhKS-8XcRzgw6NXZ6RtisKohSUpGRtGqxS7tpSdnAopvNS-ibV0k4IvbwfTHQ5XVTdTgcO8FyEysXlIxKozqBP6U3XnknrnMxi52c625IPecWGDfbJG8_zCCetR_n5v62laA46F8rH8e_2cuv5R5u14bAORYWKL7WOzMHKCh6D5zPSTT5YMjBO_WC5abnUi16NezJpUrxKLYnx3OHOups26HQNIRaKtA
+Decoded token: {
+  header: {
+    alg: "RS256",
+    cat: "cl_B7d4PD111AAA",
+    kid: "ins_30bus7UHtpdWTCQZIK8CHS7aA8G",
+    typ: "JWT",
+  },
+  payload: {
+    azp: "http://localhost:3000",
+    exp: 1754618050,
+    fva: [ 1869, -1 ],
+    iat: 1754617990,
+    iss: "https://healthy-shepherd-74.clerk.accounts.dev",
+    nbf: 1754617980,
+    sid: "sess_30vQv50RZKZX0JiYBj1lbHAutU9",
+    sub: "user_30bv24RGRT1aDHfh0zhznAJNf3M",
+    v: 2,
+  },
+  signature: "Myz9v87fRqomx-My_C4yRUePqR-hSFyLTbN2Vu6reLkhLZ_of-00bjyUGsoWgA5NPBukZgkb-PSSSYA5eE1ofyckuukA_4NnuRjzuQA2vso74KC_c_OAH-hhKS-8XcRzgw6NXZ6RtisKohSUpGRtGqxS7tpSdnAopvNS-ibV0k4IvbwfTHQ5XVTdTgcO8FyEysXlIxKozqBP6U3XnknrnMxi52c625IPecWGDfbJG8_zCCetR_n5v62laA46F8rH8e_2cuv5R5u14bAORYWKL7WOzMHKCh6D5zPSTT5YMjBO_WC5abnUi16NezJpUrxKLYnx3OHOups26HQNIRaKtA",
+}
+Successfully authenticated user: user_30bv24RGRT1aDHfh0zhznAJNf3M
+Projects route called with query: {
+  type: "all",
+  search: "",
+  favorites: "false",
+}
+User ID: user_30bv24RGRT1aDHfh0zhznAJNf3M
+Executing query with where: {
+  userId: "user_30bv24RGRT1aDHfh0zhznAJNf3M",
+}
+Received token: eyJhbGciOiJSUzI1NiIsImNhdCI6ImNsX0I3ZDRQRDExMUFBQSIsImtpZCI6Imluc18zMGJ1czdVSHRwZFdUQ1FaSUs4Q0hTN2FBOEciLCJ0eXAiOiJKV1QifQ.eyJhenAiOiJodHRwOi8vbG9jYWxob3N0OjMwMDAiLCJleHAiOjE3NTQ2MTgwNTAsImZ2YSI6WzE4NjksLTFdLCJpYXQiOjE3NTQ2MTc5OTAsImlzcyI6Imh0dHBzOi8vaGVhbHRoeS1zaGVwaGVyZC03NC5jbGVyay5hY2NvdW50cy5kZXYiLCJuYmYiOjE3NTQ2MTc5ODAsInNpZCI6InNlc3NfMzB2UXY1MFJaS1pYMEppWUJqMWxiSEF1dFU5Iiwic3ViIjoidXNlcl8zMGJ2MjRSR1JUMWFESGZoMHpoem5BSk5mM00iLCJ2IjoyfQ.Myz9v87fRqomx-My_C4yRUePqR-hSFyLTbN2Vu6reLkhLZ_of-00bjyUGsoWgA5NPBukZgkb-PSSSYA5eE1ofyckuukA_4NnuRjzuQA2vso74KC_c_OAH-hhKS-8XcRzgw6NXZ6RtisKohSUpGRtGqxS7tpSdnAopvNS-ibV0k4IvbwfTHQ5XVTdTgcO8FyEysXlIxKozqBP6U3XnknrnMxi52c625IPecWGDfbJG8_zCCetR_n5v62laA46F8rH8e_2cuv5R5u14bAORYWKL7WOzMHKCh6D5zPSTT5YMjBO_WC5abnUi16NezJpUrxKLYnx3OHOups26HQNIRaKtA
+Decoded token: {
+  header: {
+    alg: "RS256",
+    cat: "cl_B7d4PD111AAA",
+    kid: "ins_30bus7UHtpdWTCQZIK8CHS7aA8G",
+    typ: "JWT",
+  },
+  payload: {
+    azp: "http://localhost:3000",
+    exp: 1754618050,
+    fva: [ 1869, -1 ],
+    iat: 1754617990,
+    iss: "https://healthy-shepherd-74.clerk.accounts.dev",
+    nbf: 1754617980,
+    sid: "sess_30vQv50RZKZX0JiYBj1lbHAutU9",
+    sub: "user_30bv24RGRT1aDHfh0zhznAJNf3M",
+    v: 2,
+  },
+  signature: "Myz9v87fRqomx-My_C4yRUePqR-hSFyLTbN2Vu6reLkhLZ_of-00bjyUGsoWgA5NPBukZgkb-PSSSYA5eE1ofyckuukA_4NnuRjzuQA2vso74KC_c_OAH-hhKS-8XcRzgw6NXZ6RtisKohSUpGRtGqxS7tpSdnAopvNS-ibV0k4IvbwfTHQ5XVTdTgcO8FyEysXlIxKozqBP6U3XnknrnMxi52c625IPecWGDfbJG8_zCCetR_n5v62laA46F8rH8e_2cuv5R5u14bAORYWKL7WOzMHKCh6D5zPSTT5YMjBO_WC5abnUi16NezJpUrxKLYnx3OHOups26HQNIRaKtA",
+}
+Successfully authenticated user: user_30bv24RGRT1aDHfh0zhznAJNf3M
+Stats route called for user: user_30bv24RGRT1aDHfh0zhznAJNf3M
+Found projects: 0
+Received token: eyJhbGciOiJSUzI1NiIsImNhdCI6ImNsX0I3ZDRQRDExMUFBQSIsImtpZCI6Imluc18zMGJ1czdVSHRwZFdUQ1FaSUs4Q0hTN2FBOEciLCJ0eXAiOiJKV1QifQ.eyJhenAiOiJodHRwOi8vbG9jYWxob3N0OjMwMDAiLCJleHAiOjE3NTQ2MTgwNTAsImZ2YSI6WzE4NjksLTFdLCJpYXQiOjE3NTQ2MTc5OTAsImlzcyI6Imh0dHBzOi8vaGVhbHRoeS1zaGVwaGVyZC03NC5jbGVyay5hY2NvdW50cy5kZXYiLCJuYmYiOjE3NTQ2MTc5ODAsInNpZCI6InNlc3NfMzB2UXY1MFJaS1pYMEppWUJqMWxiSEF1dFU5Iiwic3ViIjoidXNlcl8zMGJ2MjRSR1JUMWFESGZoMHpoem5BSk5mM00iLCJ2IjoyfQ.Myz9v87fRqomx-My_C4yRUePqR-hSFyLTbN2Vu6reLkhLZ_of-00bjyUGsoWgA5NPBukZgkb-PSSSYA5eE1ofyckuukA_4NnuRjzuQA2vso74KC_c_OAH-hhKS-8XcRzgw6NXZ6RtisKohSUpGRtGqxS7tpSdnAopvNS-ibV0k4IvbwfTHQ5XVTdTgcO8FyEysXlIxKozqBP6U3XnknrnMxi52c625IPecWGDfbJG8_zCCetR_n5v62laA46F8rH8e_2cuv5R5u14bAORYWKL7WOzMHKCh6D5zPSTT5YMjBO_WC5abnUi16NezJpUrxKLYnx3OHOups26HQNIRaKtA
+Decoded token: {
+  header: {
+    alg: "RS256",
+    cat: "cl_B7d4PD111AAA",
+    kid: "ins_30bus7UHtpdWTCQZIK8CHS7aA8G",
+    typ: "JWT",
+  },
+  payload: {
+    azp: "http://localhost:3000",
+    exp: 1754618050,
+    fva: [ 1869, -1 ],
+    iat: 1754617990,
+    iss: "https://healthy-shepherd-74.clerk.accounts.dev",
+    nbf: 1754617980,
+    sid: "sess_30vQv50RZKZX0JiYBj1lbHAutU9",
+    sub: "user_30bv24RGRT1aDHfh0zhznAJNf3M",
+    v: 2,
+  },
+  signature: "Myz9v87fRqomx-My_C4yRUePqR-hSFyLTbN2Vu6reLkhLZ_of-00bjyUGsoWgA5NPBukZgkb-PSSSYA5eE1ofyckuukA_4NnuRjzuQA2vso74KC_c_OAH-hhKS-8XcRzgw6NXZ6RtisKohSUpGRtGqxS7tpSdnAopvNS-ibV0k4IvbwfTHQ5XVTdTgcO8FyEysXlIxKozqBP6U3XnknrnMxi52c625IPecWGDfbJG8_zCCetR_n5v62laA46F8rH8e_2cuv5R5u14bAORYWKL7WOzMHKCh6D5zPSTT5YMjBO_WC5abnUi16NezJpUrxKLYnx3OHOups26HQNIRaKtA",
+}
+Successfully authenticated user: user_30bv24RGRT1aDHfh0zhznAJNf3M
+Projects route called with query: {
+  type: "all",
+  search: "",
+  favorites: "false",
+}
+User ID: user_30bv24RGRT1aDHfh0zhznAJNf3M
+Executing query with where: {
+  userId: "user_30bv24RGRT1aDHfh0zhznAJNf3M",
+}
+Found projects: 0
+Received token: eyJhbGciOiJSUzI1NiIsImNhdCI6ImNsX0I3ZDRQRDExMUFBQSIsImtpZCI6Imluc18zMGJ1czdVSHRwZFdUQ1FaSUs4Q0hTN2FBOEciLCJ0eXAiOiJKV1QifQ.eyJhenAiOiJodHRwOi8vbG9jYWxob3N0OjMwMDAiLCJleHAiOjE3NTQ2MTgwNTAsImZ2YSI6WzE4NjksLTFdLCJpYXQiOjE3NTQ2MTc5OTAsImlzcyI6Imh0dHBzOi8vaGVhbHRoeS1zaGVwaGVyZC03NC5jbGVyay5hY2NvdW50cy5kZXYiLCJuYmYiOjE3NTQ2MTc5ODAsInNpZCI6InNlc3NfMzB2UXY1MFJaS1pYMEppWUJqMWxiSEF1dFU5Iiwic3ViIjoidXNlcl8zMGJ2MjRSR1JUMWFESGZoMHpoem5BSk5mM00iLCJ2IjoyfQ.Myz9v87fRqomx-My_C4yRUePqR-hSFyLTbN2Vu6reLkhLZ_of-00bjyUGsoWgA5NPBukZgkb-PSSSYA5eE1ofyckuukA_4NnuRjzuQA2vso74KC_c_OAH-hhKS-8XcRzgw6NXZ6RtisKohSUpGRtGqxS7tpSdnAopvNS-ibV0k4IvbwfTHQ5XVTdTgcO8FyEysXlIxKozqBP6U3XnknrnMxi52c625IPecWGDfbJG8_zCCetR_n5v62laA46F8rH8e_2cuv5R5u14bAORYWKL7WOzMHKCh6D5zPSTT5YMjBO_WC5abnUi16NezJpUrxKLYnx3OHOups26HQNIRaKtA
+Decoded token: {
+  header: {
+    alg: "RS256",
+    cat: "cl_B7d4PD111AAA",
+    kid: "ins_30bus7UHtpdWTCQZIK8CHS7aA8G",
+    typ: "JWT",
+  },
+  payload: {
+    azp: "http://localhost:3000",
+    exp: 1754618050,
+    fva: [ 1869, -1 ],
+    iat: 1754617990,
+    iss: "https://healthy-shepherd-74.clerk.accounts.dev",
+    nbf: 1754617980,
+    sid: "sess_30vQv50RZKZX0JiYBj1lbHAutU9",
+    sub: "user_30bv24RGRT1aDHfh0zhznAJNf3M",
+    v: 2,
+  },
+  signature: "Myz9v87fRqomx-My_C4yRUePqR-hSFyLTbN2Vu6reLkhLZ_of-00bjyUGsoWgA5NPBukZgkb-PSSSYA5eE1ofyckuukA_4NnuRjzuQA2vso74KC_c_OAH-hhKS-8XcRzgw6NXZ6RtisKohSUpGRtGqxS7tpSdnAopvNS-ibV0k4IvbwfTHQ5XVTdTgcO8FyEysXlIxKozqBP6U3XnknrnMxi52c625IPecWGDfbJG8_zCCetR_n5v62laA46F8rH8e_2cuv5R5u14bAORYWKL7WOzMHKCh6D5zPSTT5YMjBO_WC5abnUi16NezJpUrxKLYnx3OHOups26HQNIRaKtA",
+}
+Successfully authenticated user: user_30bv24RGRT1aDHfh0zhznAJNf3M
+Stats route called for user: user_30bv24RGRT1aDHfh0zhznAJNf3M
+Received token: eyJhbGciOiJSUzI1NiIsImNhdCI6ImNsX0I3ZDRQRDExMUFBQSIsImtpZCI6Imluc18zMGJ1czdVSHRwZFdUQ1FaSUs4Q0hTN2FBOEciLCJ0eXAiOiJKV1QifQ.eyJhenAiOiJodHRwOi8vbG9jYWxob3N0OjMwMDAiLCJleHAiOjE3NTQ2MTgwOTgsImZ2YSI6WzE4NzAsLTFdLCJpYXQiOjE3NTQ2MTgwMzgsImlzcyI6Imh0dHBzOi8vaGVhbHRoeS1zaGVwaGVyZC03NC5jbGVyay5hY2NvdW50cy5kZXYiLCJuYmYiOjE3NTQ2MTgwMjgsInNpZCI6InNlc3NfMzB2UXY1MFJaS1pYMEppWUJqMWxiSEF1dFU5Iiwic3ViIjoidXNlcl8zMGJ2MjRSR1JUMWFESGZoMHpoem5BSk5mM00iLCJ2IjoyfQ.LnRjeq9qdm7i-RbLqYrTQ0MnGtAFzEQwda8dW1WdN0ZTDcsykTP4VGP3omGPFTGxXvUbhnR-55QDU0FyNC7aQutyj3QwQu--lpiXAERvIGBoDVsuEpyw9uyv8w3jkYn0FxUu5ptc-AgxTZhkrmrAeXkYt-eGmHZ9doBKIf_UeAptWWCuh1OHIXx369dIEAudfdGePmGiUADNn8n6BfLts6ufPIcrPazrOVAtniAviGa98eLQrdd21Z_0Di_KpVMpNQXamu1er44-1ssYYsthpcIltNIosIhNHL_hytihIpkdBD8K9bIM7jZna6Pd6xwOcdPIR6EuknbezkNDOlI4lg
+Decoded token: {
+  header: {
+    alg: "RS256",
+    cat: "cl_B7d4PD111AAA",
+    kid: "ins_30bus7UHtpdWTCQZIK8CHS7aA8G",
+    typ: "JWT",
+  },
+  payload: {
+    azp: "http://localhost:3000",
+    exp: 1754618098,
+    fva: [ 1870, -1 ],
+    iat: 1754618038,
+    iss: "https://healthy-shepherd-74.clerk.accounts.dev",
+    nbf: 1754618028,
+    sid: "sess_30vQv50RZKZX0JiYBj1lbHAutU9",
+    sub: "user_30bv24RGRT1aDHfh0zhznAJNf3M",
+    v: 2,
+  },
+  signature: "LnRjeq9qdm7i-RbLqYrTQ0MnGtAFzEQwda8dW1WdN0ZTDcsykTP4VGP3omGPFTGxXvUbhnR-55QDU0FyNC7aQutyj3QwQu--lpiXAERvIGBoDVsuEpyw9uyv8w3jkYn0FxUu5ptc-AgxTZhkrmrAeXkYt-eGmHZ9doBKIf_UeAptWWCuh1OHIXx369dIEAudfdGePmGiUADNn8n6BfLts6ufPIcrPazrOVAtniAviGa98eLQrdd21Z_0Di_KpVMpNQXamu1er44-1ssYYsthpcIltNIosIhNHL_hytihIpkdBD8K9bIM7jZna6Pd6xwOcdPIR6EuknbezkNDOlI4lg",
+}
+Successfully authenticated user: user_30bv24RGRT1aDHfh0zhznAJNf3M
+Projects route called with query: {
+  type: "all",
+  search: "",
+  favorites: "false",
+}
+User ID: user_30bv24RGRT1aDHfh0zhznAJNf3M
+Executing query with where: {
+  userId: "user_30bv24RGRT1aDHfh0zhznAJNf3M",
+}
+Received token: eyJhbGciOiJSUzI1NiIsImNhdCI6ImNsX0I3ZDRQRDExMUFBQSIsImtpZCI6Imluc18zMGJ1czdVSHRwZFdUQ1FaSUs4Q0hTN2FBOEciLCJ0eXAiOiJKV1QifQ.eyJhenAiOiJodHRwOi8vbG9jYWxob3N0OjMwMDAiLCJleHAiOjE3NTQ2MTgwOTgsImZ2YSI6WzE4NzAsLTFdLCJpYXQiOjE3NTQ2MTgwMzgsImlzcyI6Imh0dHBzOi8vaGVhbHRoeS1zaGVwaGVyZC03NC5jbGVyay5hY2NvdW50cy5kZXYiLCJuYmYiOjE3NTQ2MTgwMjgsInNpZCI6InNlc3NfMzB2UXY1MFJaS1pYMEppWUJqMWxiSEF1dFU5Iiwic3ViIjoidXNlcl8zMGJ2MjRSR1JUMWFESGZoMHpoem5BSk5mM00iLCJ2IjoyfQ.LnRjeq9qdm7i-RbLqYrTQ0MnGtAFzEQwda8dW1WdN0ZTDcsykTP4VGP3omGPFTGxXvUbhnR-55QDU0FyNC7aQutyj3QwQu--lpiXAERvIGBoDVsuEpyw9uyv8w3jkYn0FxUu5ptc-AgxTZhkrmrAeXkYt-eGmHZ9doBKIf_UeAptWWCuh1OHIXx369dIEAudfdGePmGiUADNn8n6BfLts6ufPIcrPazrOVAtniAviGa98eLQrdd21Z_0Di_KpVMpNQXamu1er44-1ssYYsthpcIltNIosIhNHL_hytihIpkdBD8K9bIM7jZna6Pd6xwOcdPIR6EuknbezkNDOlI4lg
+Decoded token: {
+  header: {
+    alg: "RS256",
+    cat: "cl_B7d4PD111AAA",
+    kid: "ins_30bus7UHtpdWTCQZIK8CHS7aA8G",
+    typ: "JWT",
+  },
+  payload: {
+    azp: "http://localhost:3000",
+    exp: 1754618098,
+    fva: [ 1870, -1 ],
+    iat: 1754618038,
+    iss: "https://healthy-shepherd-74.clerk.accounts.dev",
+    nbf: 1754618028,
+    sid: "sess_30vQv50RZKZX0JiYBj1lbHAutU9",
+    sub: "user_30bv24RGRT1aDHfh0zhznAJNf3M",
+    v: 2,
+  },
+  signature: "LnRjeq9qdm7i-RbLqYrTQ0MnGtAFzEQwda8dW1WdN0ZTDcsykTP4VGP3omGPFTGxXvUbhnR-55QDU0FyNC7aQutyj3QwQu--lpiXAERvIGBoDVsuEpyw9uyv8w3jkYn0FxUu5ptc-AgxTZhkrmrAeXkYt-eGmHZ9doBKIf_UeAptWWCuh1OHIXx369dIEAudfdGePmGiUADNn8n6BfLts6ufPIcrPazrOVAtniAviGa98eLQrdd21Z_0Di_KpVMpNQXamu1er44-1ssYYsthpcIltNIosIhNHL_hytihIpkdBD8K9bIM7jZna6Pd6xwOcdPIR6EuknbezkNDOlI4lg",
+}
+Successfully authenticated user: user_30bv24RGRT1aDHfh0zhznAJNf3M
+Received token: eyJhbGciOiJSUzI1NiIsImNhdCI6ImNsX0I3ZDRQRDExMUFBQSIsImtpZCI6Imluc18zMGJ1czdVSHRwZFdUQ1FaSUs4Q0hTN2FBOEciLCJ0eXAiOiJKV1QifQ.eyJhenAiOiJodHRwOi8vbG9jYWxob3N0OjMwMDAiLCJleHAiOjE3NTQ2MTgwOTgsImZ2YSI6WzE4NzAsLTFdLCJpYXQiOjE3NTQ2MTgwMzgsImlzcyI6Imh0dHBzOi8vaGVhbHRoeS1zaGVwaGVyZC03NC5jbGVyay5hY2NvdW50cy5kZXYiLCJuYmYiOjE3NTQ2MTgwMjgsInNpZCI6InNlc3NfMzB2UXY1MFJaS1pYMEppWUJqMWxiSEF1dFU5Iiwic3ViIjoidXNlcl8zMGJ2MjRSR1JUMWFESGZoMHpoem5BSk5mM00iLCJ2IjoyfQ.LnRjeq9qdm7i-RbLqYrTQ0MnGtAFzEQwda8dW1WdN0ZTDcsykTP4VGP3omGPFTGxXvUbhnR-55QDU0FyNC7aQutyj3QwQu--lpiXAERvIGBoDVsuEpyw9uyv8w3jkYn0FxUu5ptc-AgxTZhkrmrAeXkYt-eGmHZ9doBKIf_UeAptWWCuh1OHIXx369dIEAudfdGePmGiUADNn8n6BfLts6ufPIcrPazrOVAtniAviGa98eLQrdd21Z_0Di_KpVMpNQXamu1er44-1ssYYsthpcIltNIosIhNHL_hytihIpkdBD8K9bIM7jZna6Pd6xwOcdPIR6EuknbezkNDOlI4lg
+Decoded token: {
+  header: {
+    alg: "RS256",
+    cat: "cl_B7d4PD111AAA",
+    kid: "ins_30bus7UHtpdWTCQZIK8CHS7aA8G",
+    typ: "JWT",
+  },
+  payload: {
+    azp: "http://localhost:3000",
+    exp: 1754618098,
+    fva: [ 1870, -1 ],
+    iat: 1754618038,
+    iss: "https://healthy-shepherd-74.clerk.accounts.dev",
+    nbf: 1754618028,
+    sid: "sess_30vQv50RZKZX0JiYBj1lbHAutU9",
+    sub: "user_30bv24RGRT1aDHfh0zhznAJNf3M",
+    v: 2,
+  },
+  signature: "LnRjeq9qdm7i-RbLqYrTQ0MnGtAFzEQwda8dW1WdN0ZTDcsykTP4VGP3omGPFTGxXvUbhnR-55QDU0FyNC7aQutyj3QwQu--lpiXAERvIGBoDVsuEpyw9uyv8w3jkYn0FxUu5ptc-AgxTZhkrmrAeXkYt-eGmHZ9doBKIf_UeAptWWCuh1OHIXx369dIEAudfdGePmGiUADNn8n6BfLts6ufPIcrPazrOVAtniAviGa98eLQrdd21Z_0Di_KpVMpNQXamu1er44-1ssYYsthpcIltNIosIhNHL_hytihIpkdBD8K9bIM7jZna6Pd6xwOcdPIR6EuknbezkNDOlI4lg",
+}
+Successfully authenticated user: user_30bv24RGRT1aDHfh0zhznAJNf3M
+Stats route called for user: user_30bv24RGRT1aDHfh0zhznAJNf3M
+Found projects: 0
+Received token: eyJhbGciOiJSUzI1NiIsImNhdCI6ImNsX0I3ZDRQRDExMUFBQSIsImtpZCI6Imluc18zMGJ1czdVSHRwZFdUQ1FaSUs4Q0hTN2FBOEciLCJ0eXAiOiJKV1QifQ.eyJhenAiOiJodHRwOi8vbG9jYWxob3N0OjMwMDAiLCJleHAiOjE3NTQ2MTgxMDQsImZ2YSI6WzE4NzAsLTFdLCJpYXQiOjE3NTQ2MTgwNDQsImlzcyI6Imh0dHBzOi8vaGVhbHRoeS1zaGVwaGVyZC03NC5jbGVyay5hY2NvdW50cy5kZXYiLCJuYmYiOjE3NTQ2MTgwMzQsInNpZCI6InNlc3NfMzB2UXY1MFJaS1pYMEppWUJqMWxiSEF1dFU5Iiwic3ViIjoidXNlcl8zMGJ2MjRSR1JUMWFESGZoMHpoem5BSk5mM00iLCJ2IjoyfQ.DcK5VRl3nfZCUn36RyfqtdX3CdF16rBOG5aUqYzamR3D7Z9n0Pzh-jCIyORSY7LFFo_1X52cRMXOknarlqNX5hjHltrf5ZOjwfdx_KF841WcssXsL00sSvCVDIBh_LlE9GhpkZRv-Ur0uLvFJC40lMxpyH6deBeXvJ6lLhwdDh90FFUg3-ko1rs_wSccJQHEkM9I_mhqAAs30xqEynd37o_OeF6OS8zvtxAClSnMJtcoFw9TjRhlp2ZM1sr24Efq2L5KJIUdCQdB6e8aPYQEN51SHDF9r_A6_SUz01FecnHmZOxjM5V7g6H6jBElizrZ8bul6F6wIlPxlQspEq_9LQ
+Decoded token: {
+  header: {
+    alg: "RS256",
+    cat: "cl_B7d4PD111AAA",
+    kid: "ins_30bus7UHtpdWTCQZIK8CHS7aA8G",
+    typ: "JWT",
+  },
+  payload: {
+    azp: "http://localhost:3000",
+    exp: 1754618104,
+    fva: [ 1870, -1 ],
+    iat: 1754618044,
+    iss: "https://healthy-shepherd-74.clerk.accounts.dev",
+    nbf: 1754618034,
+    sid: "sess_30vQv50RZKZX0JiYBj1lbHAutU9",
+    sub: "user_30bv24RGRT1aDHfh0zhznAJNf3M",
+    v: 2,
+  },
+  signature: "DcK5VRl3nfZCUn36RyfqtdX3CdF16rBOG5aUqYzamR3D7Z9n0Pzh-jCIyORSY7LFFo_1X52cRMXOknarlqNX5hjHltrf5ZOjwfdx_KF841WcssXsL00sSvCVDIBh_LlE9GhpkZRv-Ur0uLvFJC40lMxpyH6deBeXvJ6lLhwdDh90FFUg3-ko1rs_wSccJQHEkM9I_mhqAAs30xqEynd37o_OeF6OS8zvtxAClSnMJtcoFw9TjRhlp2ZM1sr24Efq2L5KJIUdCQdB6e8aPYQEN51SHDF9r_A6_SUz01FecnHmZOxjM5V7g6H6jBElizrZ8bul6F6wIlPxlQspEq_9LQ",
+}
+Successfully authenticated user: user_30bv24RGRT1aDHfh0zhznAJNf3M
+Received token: eyJhbGciOiJSUzI1NiIsImNhdCI6ImNsX0I3ZDRQRDExMUFBQSIsImtpZCI6Imluc18zMGJ1czdVSHRwZFdUQ1FaSUs4Q0hTN2FBOEciLCJ0eXAiOiJKV1QifQ.eyJhenAiOiJodHRwOi8vbG9jYWxob3N0OjMwMDAiLCJleHAiOjE3NTQ2MTgxMDQsImZ2YSI6WzE4NzAsLTFdLCJpYXQiOjE3NTQ2MTgwNDQsImlzcyI6Imh0dHBzOi8vaGVhbHRoeS1zaGVwaGVyZC03NC5jbGVyay5hY2NvdW50cy5kZXYiLCJuYmYiOjE3NTQ2MTgwMzQsInNpZCI6InNlc3NfMzB2UXY1MFJaS1pYMEppWUJqMWxiSEF1dFU5Iiwic3ViIjoidXNlcl8zMGJ2MjRSR1JUMWFESGZoMHpoem5BSk5mM00iLCJ2IjoyfQ.DcK5VRl3nfZCUn36RyfqtdX3CdF16rBOG5aUqYzamR3D7Z9n0Pzh-jCIyORSY7LFFo_1X52cRMXOknarlqNX5hjHltrf5ZOjwfdx_KF841WcssXsL00sSvCVDIBh_LlE9GhpkZRv-Ur0uLvFJC40lMxpyH6deBeXvJ6lLhwdDh90FFUg3-ko1rs_wSccJQHEkM9I_mhqAAs30xqEynd37o_OeF6OS8zvtxAClSnMJtcoFw9TjRhlp2ZM1sr24Efq2L5KJIUdCQdB6e8aPYQEN51SHDF9r_A6_SUz01FecnHmZOxjM5V7g6H6jBElizrZ8bul6F6wIlPxlQspEq_9LQ
+Decoded token: {
+  header: {
+    alg: "RS256",
+    cat: "cl_B7d4PD111AAA",
+    kid: "ins_30bus7UHtpdWTCQZIK8CHS7aA8G",
+    typ: "JWT",
+  },
+  payload: {
+    azp: "http://localhost:3000",
+    exp: 1754618104,
+    fva: [ 1870, -1 ],
+    iat: 1754618044,
+    iss: "https://healthy-shepherd-74.clerk.accounts.dev",
+    nbf: 1754618034,
+    sid: "sess_30vQv50RZKZX0JiYBj1lbHAutU9",
+    sub: "user_30bv24RGRT1aDHfh0zhznAJNf3M",
+    v: 2,
+  },
+  signature: "DcK5VRl3nfZCUn36RyfqtdX3CdF16rBOG5aUqYzamR3D7Z9n0Pzh-jCIyORSY7LFFo_1X52cRMXOknarlqNX5hjHltrf5ZOjwfdx_KF841WcssXsL00sSvCVDIBh_LlE9GhpkZRv-Ur0uLvFJC40lMxpyH6deBeXvJ6lLhwdDh90FFUg3-ko1rs_wSccJQHEkM9I_mhqAAs30xqEynd37o_OeF6OS8zvtxAClSnMJtcoFw9TjRhlp2ZM1sr24Efq2L5KJIUdCQdB6e8aPYQEN51SHDF9r_A6_SUz01FecnHmZOxjM5V7g6H6jBElizrZ8bul6F6wIlPxlQspEq_9LQ",
+}
+Successfully authenticated user: user_30bv24RGRT1aDHfh0zhznAJNf3M
+Received token: eyJhbGciOiJSUzI1NiIsImNhdCI6ImNsX0I3ZDRQRDExMUFBQSIsImtpZCI6Imluc18zMGJ1czdVSHRwZFdUQ1FaSUs4Q0hTN2FBOEciLCJ0eXAiOiJKV1QifQ.eyJhenAiOiJodHRwOi8vbG9jYWxob3N0OjMwMDAiLCJleHAiOjE3NTQ2MTgxMDQsImZ2YSI6WzE4NzAsLTFdLCJpYXQiOjE3NTQ2MTgwNDQsImlzcyI6Imh0dHBzOi8vaGVhbHRoeS1zaGVwaGVyZC03NC5jbGVyay5hY2NvdW50cy5kZXYiLCJuYmYiOjE3NTQ2MTgwMzQsInNpZCI6InNlc3NfMzB2UXY1MFJaS1pYMEppWUJqMWxiSEF1dFU5Iiwic3ViIjoidXNlcl8zMGJ2MjRSR1JUMWFESGZoMHpoem5BSk5mM00iLCJ2IjoyfQ.DcK5VRl3nfZCUn36RyfqtdX3CdF16rBOG5aUqYzamR3D7Z9n0Pzh-jCIyORSY7LFFo_1X52cRMXOknarlqNX5hjHltrf5ZOjwfdx_KF841WcssXsL00sSvCVDIBh_LlE9GhpkZRv-Ur0uLvFJC40lMxpyH6deBeXvJ6lLhwdDh90FFUg3-ko1rs_wSccJQHEkM9I_mhqAAs30xqEynd37o_OeF6OS8zvtxAClSnMJtcoFw9TjRhlp2ZM1sr24Efq2L5KJIUdCQdB6e8aPYQEN51SHDF9r_A6_SUz01FecnHmZOxjM5V7g6H6jBElizrZ8bul6F6wIlPxlQspEq_9LQ
+Decoded token: {
+  header: {
+    alg: "RS256",
+    cat: "cl_B7d4PD111AAA",
+    kid: "ins_30bus7UHtpdWTCQZIK8CHS7aA8G",
+    typ: "JWT",
+  },
+  payload: {
+    azp: "http://localhost:3000",
+    exp: 1754618104,
+    fva: [ 1870, -1 ],
+    iat: 1754618044,
+    iss: "https://healthy-shepherd-74.clerk.accounts.dev",
+    nbf: 1754618034,
+    sid: "sess_30vQv50RZKZX0JiYBj1lbHAutU9",
+    sub: "user_30bv24RGRT1aDHfh0zhznAJNf3M",
+    v: 2,
+  },
+  signature: "DcK5VRl3nfZCUn36RyfqtdX3CdF16rBOG5aUqYzamR3D7Z9n0Pzh-jCIyORSY7LFFo_1X52cRMXOknarlqNX5hjHltrf5ZOjwfdx_KF841WcssXsL00sSvCVDIBh_LlE9GhpkZRv-Ur0uLvFJC40lMxpyH6deBeXvJ6lLhwdDh90FFUg3-ko1rs_wSccJQHEkM9I_mhqAAs30xqEynd37o_OeF6OS8zvtxAClSnMJtcoFw9TjRhlp2ZM1sr24Efq2L5KJIUdCQdB6e8aPYQEN51SHDF9r_A6_SUz01FecnHmZOxjM5V7g6H6jBElizrZ8bul6F6wIlPxlQspEq_9LQ",
+}
+Successfully authenticated user: user_30bv24RGRT1aDHfh0zhznAJNf3M
+Received token: eyJhbGciOiJSUzI1NiIsImNhdCI6ImNsX0I3ZDRQRDExMUFBQSIsImtpZCI6Imluc18zMGJ1czdVSHRwZFdUQ1FaSUs4Q0hTN2FBOEciLCJ0eXAiOiJKV1QifQ.eyJhenAiOiJodHRwOi8vbG9jYWxob3N0OjMwMDAiLCJleHAiOjE3NTQ2MTgxMDQsImZ2YSI6WzE4NzAsLTFdLCJpYXQiOjE3NTQ2MTgwNDQsImlzcyI6Imh0dHBzOi8vaGVhbHRoeS1zaGVwaGVyZC03NC5jbGVyay5hY2NvdW50cy5kZXYiLCJuYmYiOjE3NTQ2MTgwMzQsInNpZCI6InNlc3NfMzB2UXY1MFJaS1pYMEppWUJqMWxiSEF1dFU5Iiwic3ViIjoidXNlcl8zMGJ2MjRSR1JUMWFESGZoMHpoem5BSk5mM00iLCJ2IjoyfQ.DcK5VRl3nfZCUn36RyfqtdX3CdF16rBOG5aUqYzamR3D7Z9n0Pzh-jCIyORSY7LFFo_1X52cRMXOknarlqNX5hjHltrf5ZOjwfdx_KF841WcssXsL00sSvCVDIBh_LlE9GhpkZRv-Ur0uLvFJC40lMxpyH6deBeXvJ6lLhwdDh90FFUg3-ko1rs_wSccJQHEkM9I_mhqAAs30xqEynd37o_OeF6OS8zvtxAClSnMJtcoFw9TjRhlp2ZM1sr24Efq2L5KJIUdCQdB6e8aPYQEN51SHDF9r_A6_SUz01FecnHmZOxjM5V7g6H6jBElizrZ8bul6F6wIlPxlQspEq_9LQ
+Decoded token: {
+  header: {
+    alg: "RS256",
+    cat: "cl_B7d4PD111AAA",
+    kid: "ins_30bus7UHtpdWTCQZIK8CHS7aA8G",
+    typ: "JWT",
+  },
+  payload: {
+    azp: "http://localhost:3000",
+    exp: 1754618104,
+    fva: [ 1870, -1 ],
+    iat: 1754618044,
+    iss: "https://healthy-shepherd-74.clerk.accounts.dev",
+    nbf: 1754618034,
+    sid: "sess_30vQv50RZKZX0JiYBj1lbHAutU9",
+    sub: "user_30bv24RGRT1aDHfh0zhznAJNf3M",
+    v: 2,
+  },
+  signature: "DcK5VRl3nfZCUn36RyfqtdX3CdF16rBOG5aUqYzamR3D7Z9n0Pzh-jCIyORSY7LFFo_1X52cRMXOknarlqNX5hjHltrf5ZOjwfdx_KF841WcssXsL00sSvCVDIBh_LlE9GhpkZRv-Ur0uLvFJC40lMxpyH6deBeXvJ6lLhwdDh90FFUg3-ko1rs_wSccJQHEkM9I_mhqAAs30xqEynd37o_OeF6OS8zvtxAClSnMJtcoFw9TjRhlp2ZM1sr24Efq2L5KJIUdCQdB6e8aPYQEN51SHDF9r_A6_SUz01FecnHmZOxjM5V7g6H6jBElizrZ8bul6F6wIlPxlQspEq_9LQ",
+}
+Successfully authenticated user: user_30bv24RGRT1aDHfh0zhznAJNf3M
+Received token: eyJhbGciOiJSUzI1NiIsImNhdCI6ImNsX0I3ZDRQRDExMUFBQSIsImtpZCI6Imluc18zMGJ1czdVSHRwZFdUQ1FaSUs4Q0hTN2FBOEciLCJ0eXAiOiJKV1QifQ.eyJhenAiOiJodHRwOi8vbG9jYWxob3N0OjMwMDAiLCJleHAiOjE3NTQ2MTgxMTIsImZ2YSI6WzE4NzAsLTFdLCJpYXQiOjE3NTQ2MTgwNTIsImlzcyI6Imh0dHBzOi8vaGVhbHRoeS1zaGVwaGVyZC03NC5jbGVyay5hY2NvdW50cy5kZXYiLCJuYmYiOjE3NTQ2MTgwNDIsInNpZCI6InNlc3NfMzB2UXY1MFJaS1pYMEppWUJqMWxiSEF1dFU5Iiwic3ViIjoidXNlcl8zMGJ2MjRSR1JUMWFESGZoMHpoem5BSk5mM00iLCJ2IjoyfQ.o4NbPXF-jZqozppKt6ZBERUYJokOqbGJiJFtfNdHrBAwIvi-kr0nw6OOUrK0bK4CTtH9jdJj1fL9MZOxOdLzXN8yL97zr5rv8gvwgoRcwAhQKEF7d6AVLs1iYLekV3pCM4BIzV-p32gwCR3bDH1J3846KdUrj648lirVFK7U3ytwTdp8RK_57AeaxXot7xowoinJeHUPyNu_aaawHNQ-P8J-lrIdU87WpIuQ4rV0d3h5pKCeYmYJKFelVHiFmonspZGXy8uY5Xq4-mC9I9CHqZKyypvG1zyH8E9t95MfrRq7S4p0T1fah9M0Jq9FEHGn8kkHgoYwAXtB5lUmZCUkew
+Decoded token: {
+  header: {
+    alg: "RS256",
+    cat: "cl_B7d4PD111AAA",
+    kid: "ins_30bus7UHtpdWTCQZIK8CHS7aA8G",
+    typ: "JWT",
+  },
+  payload: {
+    azp: "http://localhost:3000",
+    exp: 1754618112,
+    fva: [ 1870, -1 ],
+    iat: 1754618052,
+    iss: "https://healthy-shepherd-74.clerk.accounts.dev",
+    nbf: 1754618042,
+    sid: "sess_30vQv50RZKZX0JiYBj1lbHAutU9",
+    sub: "user_30bv24RGRT1aDHfh0zhznAJNf3M",
+    v: 2,
+  },
+  signature: "o4NbPXF-jZqozppKt6ZBERUYJokOqbGJiJFtfNdHrBAwIvi-kr0nw6OOUrK0bK4CTtH9jdJj1fL9MZOxOdLzXN8yL97zr5rv8gvwgoRcwAhQKEF7d6AVLs1iYLekV3pCM4BIzV-p32gwCR3bDH1J3846KdUrj648lirVFK7U3ytwTdp8RK_57AeaxXot7xowoinJeHUPyNu_aaawHNQ-P8J-lrIdU87WpIuQ4rV0d3h5pKCeYmYJKFelVHiFmonspZGXy8uY5Xq4-mC9I9CHqZKyypvG1zyH8E9t95MfrRq7S4p0T1fah9M0Jq9FEHGn8kkHgoYwAXtB5lUmZCUkew",
+}
+Successfully authenticated user: user_30bv24RGRT1aDHfh0zhznAJNf3M
+Received token: eyJhbGciOiJSUzI1NiIsImNhdCI6ImNsX0I3ZDRQRDExMUFBQSIsImtpZCI6Imluc18zMGJ1czdVSHRwZFdUQ1FaSUs4Q0hTN2FBOEciLCJ0eXAiOiJKV1QifQ.eyJhenAiOiJodHRwOi8vbG9jYWxob3N0OjMwMDAiLCJleHAiOjE3NTQ2MTgxMTIsImZ2YSI6WzE4NzAsLTFdLCJpYXQiOjE3NTQ2MTgwNTIsImlzcyI6Imh0dHBzOi8vaGVhbHRoeS1zaGVwaGVyZC03NC5jbGVyay5hY2NvdW50cy5kZXYiLCJuYmYiOjE3NTQ2MTgwNDIsInNpZCI6InNlc3NfMzB2UXY1MFJaS1pYMEppWUJqMWxiSEF1dFU5Iiwic3ViIjoidXNlcl8zMGJ2MjRSR1JUMWFESGZoMHpoem5BSk5mM00iLCJ2IjoyfQ.o4NbPXF-jZqozppKt6ZBERUYJokOqbGJiJFtfNdHrBAwIvi-kr0nw6OOUrK0bK4CTtH9jdJj1fL9MZOxOdLzXN8yL97zr5rv8gvwgoRcwAhQKEF7d6AVLs1iYLekV3pCM4BIzV-p32gwCR3bDH1J3846KdUrj648lirVFK7U3ytwTdp8RK_57AeaxXot7xowoinJeHUPyNu_aaawHNQ-P8J-lrIdU87WpIuQ4rV0d3h5pKCeYmYJKFelVHiFmonspZGXy8uY5Xq4-mC9I9CHqZKyypvG1zyH8E9t95MfrRq7S4p0T1fah9M0Jq9FEHGn8kkHgoYwAXtB5lUmZCUkew
+Decoded token: {
+  header: {
+    alg: "RS256",
+    cat: "cl_B7d4PD111AAA",
+    kid: "ins_30bus7UHtpdWTCQZIK8CHS7aA8G",
+    typ: "JWT",
+  },
+  payload: {
+    azp: "http://localhost:3000",
+    exp: 1754618112,
+    fva: [ 1870, -1 ],
+    iat: 1754618052,
+    iss: "https://healthy-shepherd-74.clerk.accounts.dev",
+    nbf: 1754618042,
+    sid: "sess_30vQv50RZKZX0JiYBj1lbHAutU9",
+    sub: "user_30bv24RGRT1aDHfh0zhznAJNf3M",
+    v: 2,
+  },
+  signature: "o4NbPXF-jZqozppKt6ZBERUYJokOqbGJiJFtfNdHrBAwIvi-kr0nw6OOUrK0bK4CTtH9jdJj1fL9MZOxOdLzXN8yL97zr5rv8gvwgoRcwAhQKEF7d6AVLs1iYLekV3pCM4BIzV-p32gwCR3bDH1J3846KdUrj648lirVFK7U3ytwTdp8RK_57AeaxXot7xowoinJeHUPyNu_aaawHNQ-P8J-lrIdU87WpIuQ4rV0d3h5pKCeYmYJKFelVHiFmonspZGXy8uY5Xq4-mC9I9CHqZKyypvG1zyH8E9t95MfrRq7S4p0T1fah9M0Jq9FEHGn8kkHgoYwAXtB5lUmZCUkew",
+}
+Successfully authenticated user: user_30bv24RGRT1aDHfh0zhznAJNf3M
+Received token: eyJhbGciOiJSUzI1NiIsImNhdCI6ImNsX0I3ZDRQRDExMUFBQSIsImtpZCI6Imluc18zMGJ1czdVSHRwZFdUQ1FaSUs4Q0hTN2FBOEciLCJ0eXAiOiJKV1QifQ.eyJhenAiOiJodHRwOi8vbG9jYWxob3N0OjMwMDAiLCJleHAiOjE3NTQ2MTgxMTIsImZ2YSI6WzE4NzAsLTFdLCJpYXQiOjE3NTQ2MTgwNTIsImlzcyI6Imh0dHBzOi8vaGVhbHRoeS1zaGVwaGVyZC03NC5jbGVyay5hY2NvdW50cy5kZXYiLCJuYmYiOjE3NTQ2MTgwNDIsInNpZCI6InNlc3NfMzB2UXY1MFJaS1pYMEppWUJqMWxiSEF1dFU5Iiwic3ViIjoidXNlcl8zMGJ2MjRSR1JUMWFESGZoMHpoem5BSk5mM00iLCJ2IjoyfQ.o4NbPXF-jZqozppKt6ZBERUYJokOqbGJiJFtfNdHrBAwIvi-kr0nw6OOUrK0bK4CTtH9jdJj1fL9MZOxOdLzXN8yL97zr5rv8gvwgoRcwAhQKEF7d6AVLs1iYLekV3pCM4BIzV-p32gwCR3bDH1J3846KdUrj648lirVFK7U3ytwTdp8RK_57AeaxXot7xowoinJeHUPyNu_aaawHNQ-P8J-lrIdU87WpIuQ4rV0d3h5pKCeYmYJKFelVHiFmonspZGXy8uY5Xq4-mC9I9CHqZKyypvG1zyH8E9t95MfrRq7S4p0T1fah9M0Jq9FEHGn8kkHgoYwAXtB5lUmZCUkew
+Decoded token: {
+  header: {
+    alg: "RS256",
+    cat: "cl_B7d4PD111AAA",
+    kid: "ins_30bus7UHtpdWTCQZIK8CHS7aA8G",
+    typ: "JWT",
+  },
+  payload: {
+    azp: "http://localhost:3000",
+    exp: 1754618112,
+    fva: [ 1870, -1 ],
+    iat: 1754618052,
+    iss: "https://healthy-shepherd-74.clerk.accounts.dev",
+    nbf: 1754618042,
+    sid: "sess_30vQv50RZKZX0JiYBj1lbHAutU9",
+    sub: "user_30bv24RGRT1aDHfh0zhznAJNf3M",
+    v: 2,
+  },
+  signature: "o4NbPXF-jZqozppKt6ZBERUYJokOqbGJiJFtfNdHrBAwIvi-kr0nw6OOUrK0bK4CTtH9jdJj1fL9MZOxOdLzXN8yL97zr5rv8gvwgoRcwAhQKEF7d6AVLs1iYLekV3pCM4BIzV-p32gwCR3bDH1J3846KdUrj648lirVFK7U3ytwTdp8RK_57AeaxXot7xowoinJeHUPyNu_aaawHNQ-P8J-lrIdU87WpIuQ4rV0d3h5pKCeYmYJKFelVHiFmonspZGXy8uY5Xq4-mC9I9CHqZKyypvG1zyH8E9t95MfrRq7S4p0T1fah9M0Jq9FEHGn8kkHgoYwAXtB5lUmZCUkew",
+}
+Successfully authenticated user: user_30bv24RGRT1aDHfh0zhznAJNf3M
+Received token: eyJhbGciOiJSUzI1NiIsImNhdCI6ImNsX0I3ZDRQRDExMUFBQSIsImtpZCI6Imluc18zMGJ1czdVSHRwZFdUQ1FaSUs4Q0hTN2FBOEciLCJ0eXAiOiJKV1QifQ.eyJhenAiOiJodHRwOi8vbG9jYWxob3N0OjMwMDAiLCJleHAiOjE3NTQ2MTgxMTIsImZ2YSI6WzE4NzAsLTFdLCJpYXQiOjE3NTQ2MTgwNTIsImlzcyI6Imh0dHBzOi8vaGVhbHRoeS1zaGVwaGVyZC03NC5jbGVyay5hY2NvdW50cy5kZXYiLCJuYmYiOjE3NTQ2MTgwNDIsInNpZCI6InNlc3NfMzB2UXY1MFJaS1pYMEppWUJqMWxiSEF1dFU5Iiwic3ViIjoidXNlcl8zMGJ2MjRSR1JUMWFESGZoMHpoem5BSk5mM00iLCJ2IjoyfQ.o4NbPXF-jZqozppKt6ZBERUYJokOqbGJiJFtfNdHrBAwIvi-kr0nw6OOUrK0bK4CTtH9jdJj1fL9MZOxOdLzXN8yL97zr5rv8gvwgoRcwAhQKEF7d6AVLs1iYLekV3pCM4BIzV-p32gwCR3bDH1J3846KdUrj648lirVFK7U3ytwTdp8RK_57AeaxXot7xowoinJeHUPyNu_aaawHNQ-P8J-lrIdU87WpIuQ4rV0d3h5pKCeYmYJKFelVHiFmonspZGXy8uY5Xq4-mC9I9CHqZKyypvG1zyH8E9t95MfrRq7S4p0T1fah9M0Jq9FEHGn8kkHgoYwAXtB5lUmZCUkew
+Decoded token: {
+  header: {
+    alg: "RS256",
+    cat: "cl_B7d4PD111AAA",
+    kid: "ins_30bus7UHtpdWTCQZIK8CHS7aA8G",
+    typ: "JWT",
+  },
+  payload: {
+    azp: "http://localhost:3000",
+    exp: 1754618112,
+    fva: [ 1870, -1 ],
+    iat: 1754618052,
+    iss: "https://healthy-shepherd-74.clerk.accounts.dev",
+    nbf: 1754618042,
+    sid: "sess_30vQv50RZKZX0JiYBj1lbHAutU9",
+    sub: "user_30bv24RGRT1aDHfh0zhznAJNf3M",
+    v: 2,
+  },
+  signature: "o4NbPXF-jZqozppKt6ZBERUYJokOqbGJiJFtfNdHrBAwIvi-kr0nw6OOUrK0bK4CTtH9jdJj1fL9MZOxOdLzXN8yL97zr5rv8gvwgoRcwAhQKEF7d6AVLs1iYLekV3pCM4BIzV-p32gwCR3bDH1J3846KdUrj648lirVFK7U3ytwTdp8RK_57AeaxXot7xowoinJeHUPyNu_aaawHNQ-P8J-lrIdU87WpIuQ4rV0d3h5pKCeYmYJKFelVHiFmonspZGXy8uY5Xq4-mC9I9CHqZKyypvG1zyH8E9t95MfrRq7S4p0T1fah9M0Jq9FEHGn8kkHgoYwAXtB5lUmZCUkew",
+}
+Successfully authenticated user: user_30bv24RGRT1aDHfh0zhznAJNf3M

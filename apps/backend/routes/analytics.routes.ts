@@ -251,7 +251,7 @@ router.get("/system", authMiddleware, async (req, res) => {
         category: true,
         popularityScore: true,
         _count: {
-          select: { generations: true }
+          select: { PhotoPackGeneration: true }
         }
       }
     });

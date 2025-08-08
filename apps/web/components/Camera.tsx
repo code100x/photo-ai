@@ -6,7 +6,8 @@ import axios from "axios";
 import { useEffect, useState } from "react";
 import { ImageCard } from "./ImageCard";
 import { motion } from "framer-motion";
-import { Dialog, DialogContent, DialogTitle } from "@/components/ui/dialog";
+import { Dialog, DialogContent, DialogTitle, DialogHeader } from "@/components/ui/dialog";
+import { VisuallyHidden } from "@/components/ui/visually-hidden";
 import { Button } from "./ui/button";
 import { Download, ChevronLeft, ChevronRight } from "lucide-react";
 import Image from "next/image";
@@ -157,7 +158,11 @@ export function Camera() {
           onOpenChange={(open) => !open && setSelectedImage(null)}
         >
           <DialogContent className="max-w-5xl p-10 overflow-hidden bg-black/90 backdrop-blur-xl">
-            <DialogTitle className="sr-only">Image Preview</DialogTitle>
+            <DialogHeader>
+              <VisuallyHidden>
+                <DialogTitle>Image Preview</DialogTitle>
+              </VisuallyHidden>
+            </DialogHeader>
             <motion.div
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}

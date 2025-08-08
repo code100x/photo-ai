@@ -1,0 +1,37 @@
+$ turbo dev
+turbo 2.5.5
+
+ WARNING  Issues occurred when constructing package graph. Turbo will function, but some features may not be available:
+   x Could not resolve workspaces.
+  `-> Lockfile not found at /Users/ahmed/Documents/photoai-loveable/photo-ai/bun.lock
+
+• Packages in scope: @repo/eslint-config, @repo/typescript-config, @repo/ui, backend, common, db, web
+• Running dev in 7 packages
+• Remote caching disabled
+web:dev: cache bypass, force executing 1dd8c290d6157bf4
+backend:dev: cache bypass, force executing 2a37a897e3de6a2a
+web:dev: $ next dev --turbopack --port 3000
+backend:dev: $ bun run index.ts
+backend:dev: 46 |     }
+backend:dev: 47 |   }
+backend:dev: 48 |   let er;
+backend:dev: 49 |   if (args.length > 0)
+backend:dev: 50 |     er = args[0];
+backend:dev: 51 |     throw er;
+backend:dev:                  ^
+backend:dev: error: Failed to start server. Is port 8080 in use?
+backend:dev:       at emitError (node:_http_server:554:13)
+backend:dev: 
+backend:dev: Bun v1.2.19 (macOS arm64)
+backend:dev: error: script "dev" exited with code 1
+backend:dev: ERROR: command finished with error: command (/Users/ahmed/Documents/photoai-loveable/photo-ai/apps/backend) /Users/ahmed/.bun/bin/bun run dev exited (1)
+web:dev: [?25h
+backend#dev: command (/Users/ahmed/Documents/photoai-loveable/photo-ai/apps/backend) /Users/ahmed/.bun/bin/bun run dev exited (1)
+
+ Tasks:    0 successful, 2 total
+Cached:    0 cached, 2 total
+  Time:    424ms 
+Failed:    backend#dev
+
+ ERROR  run failed: command  exited (1)
+error: script "dev" exited with code 1

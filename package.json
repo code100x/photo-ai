@@ -8,7 +8,8 @@
     "format": "prettier --write \"**/*.{ts,tsx,md}\"",
     "start:web": "cd ./apps/web && npm run start",
     "start:backend": "cd ./apps/backend && npm run start",
-    "generate:db": "cd ./packages/db && npx prisma generate && cd ../.."
+    "generate:db": "cd ./packages/db && npx prisma generate && cd ../..",
+    "poll:fal": "node fal-ai-poller.js"
   },
   "devDependencies": {
     "prettier": "^3.5.0",
@@ -24,8 +25,13 @@
     "packages/*"
   ],
   "dependencies": {
+    "@aws-sdk/client-s3": "^3.862.0",
+    "@aws-sdk/s3-presigned-post": "^3.862.0",
+    "@aws-sdk/s3-request-presigner": "^3.862.0",
+    "@faker-js/faker": "^9.9.0",
     "@supabase/supabase-js": "^2.53.0",
     "@types/fabric": "^5.3.10",
-    "fabric": "^6.7.1"
+    "fabric": "^6.7.1",
+    "ts-node": "^10.9.2"
   }
 }

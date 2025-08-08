@@ -20,11 +20,11 @@ import {
 import { Switch } from "@/components/ui/switch"
 import { UploadModal } from "@/components/ui/upload"
 import { useState } from "react"
-import { TrainModelInput } from "common/inferred"
 import axios from "axios"
 import { BACKEND_URL } from "../config"
 import { useRouter } from "next/navigation"
 import { useAuth } from "@clerk/nextjs"
+import JSZip from "jszip"
 
 export default function Train() {
     const { getToken } = useAuth();
@@ -50,11 +50,9 @@ export default function Train() {
         };
 
         const token = await getToken()
-        const response = await axios.post(`${BACKEND_URL}/ai/training`, input, {
+        await axios.post(`${BACKEND_URL}/ai/training`, input, {
             headers: {
-                Authorization
-                
-                : `Bearer ${token}`
+                Authorization: `Bearer ${token}`
             }
         });
         router.push("/");
@@ -64,8 +62,8 @@ export default function Train() {
         <div className="flex flex-col items-center justify-center h-screen">
         <Card className="w-[350px] px-4">
             <CardHeader>
-                <CardTitle>Create project</CardTitle>
-                <CardDescription>Deploy your new project in one-click.</CardDescription>
+                <CardTitle>Train New Model</CardTitle>
+                <CardDescription>Create a custom AI model with your photos</CardDescription>
             </CardHeader>
             <CardContent>
                 <div className="grid w-full items-center gap-4">
@@ -131,12 +129,43 @@ export default function Train() {
                     </div>
                     <div className="flex flex-col space-y-1.5">
                         <Label htmlFor="name">Bald</Label>
-                        <Switch onClick={(e) => {
-                            setBald(!bald)
-                        }} />
+                        <Switch onCheckedChange={setBald} />
                     </div>
-                    <UploadModal handleUpload={(files) => {
-                        setZipUrl(files[0]?.name ?? "")
+                    <UploadModal handleUpload={async (files) => {
+                        if (files.length > 50) {
+                            alert("Maximum 50 images allowed");
+                            return;
+                        }
+
+                        try {
+                            const token = await getToken();
+                            
+                            const zip = new JSZip();
+                            
+                            for (const file of files) {
+                                zip.file(file.name, await file.arrayBuffer());
+                            }
+
+                            const content = await zip.generateAsync({ type: "blob" });
+
+                            // Upload through backend to avoid CORS issues
+                            const response = await axios.post(`${BACKEND_URL}/upload-zip`, content, {
+                                headers: { 
+                                    Authorization: `Bearer ${token}`,
+                                    'Content-Type': 'application/zip',
+                                },
+                            });
+
+                            if (response.data.success) {
+                                const { url } = response.data;
+                                setZipUrl(url);
+                            } else {
+                                throw new Error(response.data.error || 'Upload failed');
+                            }
+                        } catch (error) {
+                            console.error('Upload failed:', error);
+                            alert('Failed to upload files. Please try again.');
+                        }
                     }} uploadProgress={0} isUploading={false} />
                 </div>
             </CardContent>
