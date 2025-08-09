@@ -1055,9 +1055,12 @@ export function getCategoryImages(categoryId: string, count: number = 8): string
   }
   
   // Return up to 'count' images, cycling through if needed
-  const result = [];
+  const result: string[] = [];
   for (let i = 0; i < count; i++) {
-    result.push(images[i % images.length]);
+    const image = images[i % images.length];
+    if (image) {
+      result.push(image);
+    }
   }
   return result;
 }
