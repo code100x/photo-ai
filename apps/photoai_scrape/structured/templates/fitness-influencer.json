@@ -1,0 +1,26 @@
+{
+  "category": "fitness-influencer",
+  "display_name": "Fitness Influencer",
+  "type": "social_media",
+  "style": "trendy",
+  "setting": "studio",
+  "target_audience": "social_media",
+  "keywords": [
+    "outfit",
+    "background",
+    "photoshoot",
+    "fitness",
+    "photo",
+    "influencer"
+  ],
+  "sample_descriptions": [
+    "fit woman as fitness influencer wearing gym outfit in the bodybuilding gym",
+    "fit man as fitness influencer wearing gym outfit in the bodybuilding gym",
+    "fit woman as fitness influencer wearing gym outfit in the bodybuilding gym\",",
+    "fit man as fitness influencer wearing gym outfit in the bodybuilding gym\",",
+    "woman as fitness influencer wearing gym outfit in the bodybuilding gym"
+  ],
+  "total_variations": 8,
+  "has_images": true,
+  "image_count": 20
+}

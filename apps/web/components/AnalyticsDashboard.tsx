@@ -3,9 +3,11 @@
 import { useState, useEffect } from "react";
 import { Card, CardContent, CardHeader, CardTitle } from "./ui/card";
 import { Badge } from "./ui/badge";
+import { Button } from "./ui/button";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "./ui/tabs";
 import { useToast } from "../hooks/use-toast";
 import { useAuth } from "../hooks/useAuth";
+import { useRouter } from "next/navigation";
 import { 
   BarChart3, 
   TrendingUp, 
@@ -14,11 +16,11 @@ import {
   Video,
   Heart,
   Zap,
-  Calendar,
   DollarSign,
   Activity,
   Award,
-  Target
+  Target,
+  ArrowRight
 } from "lucide-react";
 import { BACKEND_URL } from "@/app/config";
 
@@ -73,7 +75,8 @@ interface SystemAnalytics {
     category: string;
     popularityScore: number;
     _count: {
-      generations: number;
+      PhotoPackGeneration?: number;
+      generations?: number;
     };
   }>;
 }
@@ -81,6 +84,7 @@ interface SystemAnalytics {
 export const AnalyticsDashboard = () => {
   const { user, getToken } = useAuth();
   const { toast } = useToast();
+  const router = useRouter();
   
   const [userAnalytics, setUserAnalytics] = useState<AnalyticsData | null>(null);
   const [systemAnalytics, setSystemAnalytics] = useState<SystemAnalytics | null>(null);
@@ -90,20 +94,41 @@ export const AnalyticsDashboard = () => {
 
   useEffect(() => {
     if (user) {
-      fetchAnalytics();
+      fetchAnalytics().catch((error) => {
+        console.error('Error in fetchAnalytics:', error);
+        setLoading(false);
+      });
+    } else {
+      setLoading(false);
     }
   }, [user, selectedPeriod]);
 
   const fetchAnalytics = async () => {
-    if (!user) return;
+    if (!user) {
+      console.log('User not authenticated');
+      return;
+    }
 
     try {
       setLoading(true);
       const token = await getToken();
 
+      if (!token) {
+        console.error('No authentication token available');
+        toast({
+          title: "Authentication Error",
+          description: "Please sign in to view analytics",
+          variant: "destructive",
+        });
+        return;
+      }
+
       // Fetch user analytics
       const userRes = await fetch(`${BACKEND_URL}/api/analytics/user?period=${selectedPeriod}`, {
-        headers: { 'Authorization': `Bearer ${token}` }
+        headers: { 
+          'Authorization': `Bearer ${token}`,
+          'Content-Type': 'application/json'
+        }
       });
 
       if (userRes.ok) {
@@ -115,28 +140,43 @@ export const AnalyticsDashboard = () => {
           });
         }
         setUserAnalytics(userData);
+      } else {
+        const errorData = await userRes.text();
+        console.error('User analytics fetch failed:', userRes.status, errorData);
+        if (userRes.status === 401) {
+          toast({
+            title: "Authentication Error",
+            description: "Please refresh the page and sign in again",
+            variant: "destructive",
+          });
+        }
       }
 
       // Try to fetch system analytics (may fail if not admin)
       try {
         const systemRes = await fetch(`${BACKEND_URL}/api/analytics/system?period=${selectedPeriod}`, {
-          headers: { 'Authorization': `Bearer ${token}` }
+          headers: { 
+            'Authorization': `Bearer ${token}`,
+            'Content-Type': 'application/json'
+          }
         });
 
-        if (systemRes.ok) {
-          const systemData = await systemRes.json();
-          setSystemAnalytics(systemData);
+      if (systemRes.ok) {
+        const systemData = await systemRes.json();
+        setSystemAnalytics(systemData);
+      } else {
+          console.log('System analytics not available:', systemRes.status);
         }
       } catch (error) {
         // User is not admin, ignore system analytics
-        console.log('System analytics not available (user is not admin)');
+        console.log('System analytics not available (user is not admin)', error);
       }
 
     } catch (error) {
       console.error('Error fetching analytics:', error);
       toast({
         title: "Error",
-        description: "Failed to load analytics data",
+        description: "Failed to load analytics data. Please try refreshing the page.",
         variant: "destructive",
       });
     } finally {
@@ -174,6 +214,33 @@ export const AnalyticsDashboard = () => {
     }
   };
 
+  const getProjectTypeRoute = (type: string) => {
+    switch (type) {
+      case 'photo_enhancement': return '/dashboard'; // Main photo editing
+      case 'photo_pack': return '/gallery'; // Photo packs/style gallery
+      case 'video_generation': return '/text-to-video'; // Text to video page
+      case 'canvas_edit': return '/creator'; // Canvas/template creator
+      default: return '/dashboard';
+    }
+  };
+
+  const handleProjectTypeClick = (type: string, count: number) => {
+    if (count === 0) {
+      // If no projects of this type, show a message and navigate to create
+      toast({
+        title: `No ${getProjectTypeLabel(type)} projects yet`,
+        description: `Click to start your first ${getProjectTypeLabel(type).toLowerCase()} project`,
+      });
+    } else {
+      toast({
+        title: `View ${getProjectTypeLabel(type)} projects`,
+        description: `You have ${count} ${getProjectTypeLabel(type).toLowerCase()} projects`,
+      });
+    }
+    
+    router.push(getProjectTypeRoute(type));
+  };
+
   if (!user) {
     return (
       <div className="min-h-screen flex items-center justify-center">
@@ -184,12 +251,14 @@ export const AnalyticsDashboard = () => {
     );
   }
 
+  
   return (
     <div className="min-h-screen bg-background p-6">
       <div className="max-w-7xl mx-auto">
         <div className="mb-8">
           <h1 className="text-4xl font-bold mb-2">Analytics Dashboard</h1>
           <p className="text-muted-foreground">Track your usage and performance metrics</p>
+          
         </div>
 
         {/* Period Selector */}
@@ -199,11 +268,13 @@ export const AnalyticsDashboard = () => {
               <button
                 key={period}
                 onClick={() => setSelectedPeriod(period)}
-                className={`px-3 py-1 rounded text-sm font-medium transition-colors ${
+                disabled={loading}
+                className={`px-3 py-1 rounded text-sm font-medium transition-colors cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed ${
                   selectedPeriod === period
                     ? 'bg-primary text-primary-foreground'
                     : 'bg-muted hover:bg-muted/80'
                 }`}
+                style={{ zIndex: 1 }}
               >
                 {period === '7d' && 'Last 7 days'}
                 {period === '30d' && 'Last 30 days'}
@@ -223,7 +294,8 @@ export const AnalyticsDashboard = () => {
           </TabsList>
 
           <TabsContent value="personal" className="space-y-6">
-            {loading ? (
+            
+            {loading && !userAnalytics ? (
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
                 {[...Array(8)].map((_, i) => (
                   <Card key={i} className="animate-pulse">
@@ -236,7 +308,7 @@ export const AnalyticsDashboard = () => {
                   </Card>
                 ))}
               </div>
-            ) : userAnalytics && (
+            ) : userAnalytics ? (
               <>
                 {/* Overview Cards */}
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
@@ -373,17 +445,28 @@ export const AnalyticsDashboard = () => {
                       <BarChart3 className="w-5 h-5" />
                       Projects by Type
                     </CardTitle>
+                    <p className="text-sm text-muted-foreground">
+                      Click any category to navigate to that section
+                    </p>
                   </CardHeader>
                   <CardContent>
                     <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
                       {Object.entries(userAnalytics.projectsByType).map(([type, count]) => (
-                        <div key={type} className="flex items-center justify-between p-3 border rounded-lg">
+                        <Button
+                          key={type}
+                          variant="outline"
+                          className="flex items-center justify-between p-4 h-auto hover:bg-muted/50 transition-colors cursor-pointer group"
+                          onClick={() => handleProjectTypeClick(type, count)}
+                        >
                           <div className="flex items-center gap-2">
                             {getProjectTypeIcon(type)}
                             <span className="text-sm font-medium">{getProjectTypeLabel(type)}</span>
                           </div>
-                          <Badge variant="secondary">{count}</Badge>
-                        </div>
+                          <div className="flex items-center gap-2">
+                            <Badge variant="secondary">{count}</Badge>
+                            <ArrowRight className="w-3 h-3 opacity-0 group-hover:opacity-100 transition-opacity" />
+                          </div>
+                        </Button>
                       ))}
                     </div>
                   </CardContent>
@@ -421,6 +504,20 @@ export const AnalyticsDashboard = () => {
                   </Card>
                 )}
               </>
+            ) : (
+              <div className="text-center py-12">
+                <div className="text-muted-foreground mb-4">
+                  {loading ? 'Loading analytics...' : 'No analytics data available'}
+                </div>
+                {!loading && (
+                  <button
+                    onClick={fetchAnalytics}
+                    className="px-4 py-2 bg-primary text-primary-foreground rounded-md hover:bg-primary/90 transition-colors"
+                  >
+                    Retry
+                  </button>
+                )}
+              </div>
             )}
           </TabsContent>
 
@@ -497,26 +594,50 @@ export const AnalyticsDashboard = () => {
                       <Award className="w-5 h-5" />
                       Popular Photo Packs
                     </CardTitle>
+                    <p className="text-sm text-muted-foreground">
+                      Click any pack to try it yourself
+                    </p>
                   </CardHeader>
                   <CardContent>
                     <div className="space-y-3">
-                      {systemAnalytics.popularPhotoPacks.slice(0, 5).map((pack, index) => (
-                        <div key={pack.id} className="flex items-center justify-between p-3 border rounded-lg">
-                          <div className="flex items-center gap-3">
-                            <Badge variant="outline" className="w-8 h-6 flex items-center justify-center">
-                              #{index + 1}
-                            </Badge>
-                            <div>
-                              <div className="font-medium">{pack.name}</div>
-                              <div className="text-xs text-muted-foreground">{pack.category}</div>
+                      {systemAnalytics.popularPhotoPacks && systemAnalytics.popularPhotoPacks.length > 0 ? (
+                        systemAnalytics.popularPhotoPacks.slice(0, 5).map((pack, index) => (
+                          <Button
+                            key={pack.id}
+                            variant="outline"
+                            className="flex items-center justify-between p-3 h-auto hover:bg-muted/50 transition-colors cursor-pointer group"
+                            onClick={() => {
+                              toast({
+                                title: `Try ${pack.name}`,
+                                description: `Navigate to photo packs to use this popular ${pack.category.toLowerCase()} pack`,
+                              });
+                              router.push(`/gallery?search=${encodeURIComponent(pack.name)}`);
+                            }}
+                          >
+                            <div className="flex items-center gap-3">
+                              <Badge variant="outline" className="w-8 h-6 flex items-center justify-center">
+                                #{index + 1}
+                              </Badge>
+                              <div className="text-left">
+                                <div className="font-medium">{pack.name}</div>
+                                <div className="text-xs text-muted-foreground">{pack.category}</div>
+                              </div>
                             </div>
-                          </div>
-                          <div className="text-right">
-                            <div className="font-medium">{pack._count.generations} uses</div>
-                            <div className="text-xs text-muted-foreground">Score: {pack.popularityScore}</div>
-                          </div>
+                            <div className="text-right flex items-center gap-2">
+                              <div>
+                                <div className="font-medium">{(pack._count?.PhotoPackGeneration || pack._count?.generations || 0)} uses</div>
+                                <div className="text-xs text-muted-foreground">Score: {pack.popularityScore}</div>
+                              </div>
+                              <ArrowRight className="w-3 h-3 opacity-0 group-hover:opacity-100 transition-opacity" />
+                            </div>
+                          </Button>
+                        ))
+                      ) : (
+                        <div className="text-center py-6 text-muted-foreground">
+                          <div>No photo pack usage data available</div>
+                          <div className="text-xs mt-1">Photo packs will appear here once users start generating with them</div>
                         </div>
-                      ))}
+                      )}
                     </div>
                   </CardContent>
                 </Card>

@@ -1,0 +1,28 @@
+{
+  "category": "berlin-nightlife",
+  "display_name": "Berlin Nightlife",
+  "type": "general",
+  "style": "casual",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "outfit",
+    "nightlife",
+    "background",
+    "photoshoot",
+    "dress",
+    "berlin",
+    "photo",
+    "swimsuit"
+  ],
+  "sample_descriptions": [
+    "the woman wears a black high neck tanktop.",
+    "the woman wears black leather jacket.",
+    "the man wears fishnet top, black jeans fishnet stockings, black boots.",
+    "the woman wears fishnet top, black bra underneath, black leather skirt, fishnet stockings, black boots.",
+    "the woman wears a black sheer top, black leather shorts, black mesh fishnet stockings."
+  ],
+  "total_variations": 20,
+  "has_images": true,
+  "image_count": 20
+}

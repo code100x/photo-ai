@@ -1,0 +1,24 @@
+{
+  "category": "bubbles",
+  "display_name": "Bubbles",
+  "type": "general",
+  "style": "casual",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "background",
+    "bubbles",
+    "photoshoot",
+    "photo"
+  ],
+  "sample_descriptions": [
+    "Woman blowing bubbles.",
+    "Woman holding a giant soap bubble in a sunlit field",
+    "Woman holding a giant soap bubble in a sunlit field\",",
+    "Man holding a giant soap bubble in a sunlit field",
+    "man holding a giant soap bubble in a sunlit field"
+  ],
+  "total_variations": 7,
+  "has_images": true,
+  "image_count": 20
+}

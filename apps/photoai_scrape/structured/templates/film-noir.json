@@ -1,0 +1,32 @@
+{
+  "category": "film-noir",
+  "display_name": "Film Noir",
+  "type": "general",
+  "style": "casual",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "background",
+    "elegant",
+    "photoshoot",
+    "setting",
+    "vintage",
+    "noir",
+    "dress",
+    "sophisticated",
+    "photo",
+    "aesthetic",
+    "film",
+    "lighting"
+  ],
+  "sample_descriptions": [
+    "Woman at a glamorous casino table, wearing a sparkling evening gown with statement jewelry , surrounded by playing cards and chips, dramatic overhead lighting, cigarette smoke swirling, classic film noir composition",
+    "Woman in a luxurious boudoir setting, wearing a silk robe with fur trim , sitting at vanity with vintage perfume bottles , dramatic lighting from a single lamp, film noir chiaroscuro effect",
+    "Woman in a vintage car interior, wearing a fur stole over an evening dress , dramatic lighting through car windows creating venetian blind effect, rear-view mirror showing mysterious figure, high-contrast black and white photography",
+    "Woman as a glamorous 1950s noir starlet in a dimly lit film set, wearing a luxurious satin evening gown , sophisticated updo hairstyle , dramatic lighting creating shadows, high-contrast black and white photography, art deco backdrop",
+    "Woman in a vintage train compartment, wearing an elegant traveling suit with hat , looking pensively out the window, dramatic shadows from passing lights, mysterious atmosphere, high-contrast black and white photography"
+  ],
+  "total_variations": 20,
+  "has_images": true,
+  "image_count": 20
+}

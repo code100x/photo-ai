@@ -1,11 +1,7 @@
 "use client";
 
-import { EnhancedDashboard } from "../../components/EnhancedDashboard";
+import { VideoHistory } from "../../components/VideoHistory";
 
 export default function GalleryPage() {
-  return (
-    <div className="min-h-screen bg-background">
-      <EnhancedDashboard />
-    </div>
-  );
+  return <VideoHistory />;
 }

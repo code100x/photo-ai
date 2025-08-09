@@ -1,0 +1,29 @@
+{
+  "category": "flight-attendant",
+  "display_name": "Flight Attendant",
+  "type": "general",
+  "style": "casual",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "modern",
+    "background",
+    "photoshoot",
+    "attendant",
+    "sophisticated",
+    "photo",
+    "professional",
+    "flight",
+    "casual"
+  ],
+  "sample_descriptions": [
+    "Woman as a flight attendant in aircraft doorway, wearing a sexy flight attendant uniform with hat, sheer stockings and thigh-high skirt , greeting passengers during boarding",
+    "Woman as a flight attendant in economy cabin, wearing a figure-flattering flight attendant uniform with neck scarf, fishnet stockings and short skirt , demonstrating emergency exit procedures",
+    "Woman as a flight attendant at onboard bar area, wearing a seductive flight attendant uniform with smoky eye makeup, sheer stockings and thigh-high skirt , preparing specialty cocktails for passengers",
+    "Woman as a flight attendant in jumpseat, wearing a tight flight attendant uniform with seatbelt, sheer pantyhose and short skirt , preparing for landing",
+    "Woman as a flight attendant in aircraft aisle, wearing a provocative flight attendant uniform, fishnet stockings and mini skirt , performing cabin checks"
+  ],
+  "total_variations": 20,
+  "has_images": true,
+  "image_count": 20
+}

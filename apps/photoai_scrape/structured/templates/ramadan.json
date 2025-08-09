@@ -1,0 +1,33 @@
+{
+  "category": "ramadan",
+  "display_name": "Ramadan",
+  "type": "general",
+  "style": "casual",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "outfit",
+    "modern",
+    "background",
+    "elegant",
+    "photoshoot",
+    "formal",
+    "pose",
+    "stunning",
+    "photo",
+    "ramadan",
+    "fashion",
+    "beautiful",
+    "lighting"
+  ],
+  "sample_descriptions": [
+    "stunning woman in a modern modest outfit with traditional elements , capturing their serene look against a backdrop of Islamic geometric patterns and Ramadan decorations",
+    "stunning woman with an elegantly styled hijab and modest festive attire , capturing the essence of Ramadan traditions in a room decorated with crescent moons and stars",
+    "stunning woman celebrating Ramadan, surrounded by traditional lanterns and fairy lights, wearing a beautiful modest outfit with elegant hijab , with crescent moon decorations in the background",
+    "stunning woman surrounded by beautiful Ramadan decorations and candles , capturing the sense of peace and spiritual connection during the holy month",
+    "stunning man surrounded by traditional lanterns and Islamic art, capturing the sense of peace and spiritual connection during the holy month"
+  ],
+  "total_variations": 20,
+  "has_images": true,
+  "image_count": 20
+}

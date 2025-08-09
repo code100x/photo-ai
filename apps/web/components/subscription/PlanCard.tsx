@@ -85,12 +85,8 @@ export function PlanCard({ plan, onSelect }: PlanCardProps) {
 
         {isAuthenticated ? (
           <Button
-            className={`w-full py-6 rounded-xl font-medium tracking-wide shadow-lg transition-all duration-300 cursor-pointer
-              ${
-                isPremium
-                  ? "bg-gradient-to-r from-purple-600 to-blue-600 hover:from-purple-700 hover:to-blue-700 text-white hover:scale-[1.02] hover:shadow-xl"
-                  : "bg-gray-900 hover:bg-gray-800 text-white dark:bg-gray-800 dark:hover:bg-gray-700 hover:scale-[1.02] hover:shadow-xl"
-              }`}
+            variant={isPremium ? "gradient" : "secondary"}
+            className="w-full py-6"
             onClick={handleClick}
             disabled={isLoading}
           >
@@ -106,12 +102,8 @@ export function PlanCard({ plan, onSelect }: PlanCardProps) {
         ) : (
           <SignInButton mode="modal">
             <Button
-              className={`w-full py-6 rounded-xl font-medium tracking-wide shadow-lg transition-all duration-300 cursor-pointer
-                ${
-                  isPremium
-                    ? "bg-gradient-to-r from-purple-600 to-blue-600 hover:from-purple-700 hover:to-blue-700 text-white hover:scale-[1.02] hover:shadow-xl"
-                    : "bg-gray-900 hover:bg-gray-800 text-white dark:bg-gray-800 dark:hover:bg-gray-700 hover:scale-[1.02] hover:shadow-xl"
-                }`}
+              variant={isPremium ? "gradient" : "secondary"}
+              className="w-full py-6"
             >
               Sign in to Purchase
             </Button>

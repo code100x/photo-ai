@@ -1,0 +1,24 @@
+{
+  "category": "fitness",
+  "display_name": "Fitness",
+  "type": "fitness",
+  "style": "casual",
+  "setting": "gym",
+  "target_audience": "general",
+  "keywords": [
+    "background",
+    "fitness",
+    "photoshoot",
+    "photo"
+  ],
+  "sample_descriptions": [
+    "Feminine woman in the gym wearing sports bra and leggings",
+    "Masculine man in the gym wearing t-shirt and gym shorts",
+    "Feminine woman in the gym wearing sports bra and leggings\",",
+    "Masculine man in the gym wearing t-shirt and gym shorts\",",
+    "woman in the gym wearing sports bra and leggings"
+  ],
+  "total_variations": 10,
+  "has_images": true,
+  "image_count": 20
+}

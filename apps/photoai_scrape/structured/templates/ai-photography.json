@@ -1,0 +1,35 @@
+{
+  "category": "ai-photography",
+  "display_name": "Ai Photography",
+  "type": "general",
+  "style": "casual",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "outfit",
+    "background",
+    "photography",
+    "photoshoot",
+    "setting",
+    "pose",
+    "model",
+    "portrait",
+    "photo",
+    "fashion",
+    "aesthetic",
+    "ai",
+    "professional",
+    "style",
+    "lighting"
+  ],
+  "sample_descriptions": [
+    "of woman. Complete artistic composition, seductive pose .",
+    "of woman in studio lighting.",
+    "of man. Complete look in sunset glow.",
+    "of man. Full silhouette in dreamy lighting.",
+    "of man with dramatic Rembrandt lighting."
+  ],
+  "total_variations": 20,
+  "has_images": true,
+  "image_count": 20
+}

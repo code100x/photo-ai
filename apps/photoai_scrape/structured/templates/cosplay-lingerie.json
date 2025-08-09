@@ -1,0 +1,35 @@
+{
+  "category": "cosplay-lingerie",
+  "display_name": "Cosplay Lingerie",
+  "type": "general",
+  "style": "casual",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "outfit",
+    "cosplay",
+    "modern",
+    "background",
+    "lingerie",
+    "photoshoot",
+    "setting",
+    "pose",
+    "vintage",
+    "model",
+    "portrait",
+    "photo",
+    "aesthetic",
+    "style",
+    "lighting"
+  ],
+  "sample_descriptions": [
+    "busty woman styled in a vintage Hollywood bombshell look — wearing a shimmering deep red strapless satin gown with a high thigh slit and sculpted sweetheart neckline.",
+    "of woman in gothic vampire-inspired black lace corset with sheer bat wings.",
+    "blonde woman styled in playful, provocative pastel pink strappy lingerie with satin texture and gold hardware details.",
+    "with woman in 80s arcade-inspired boudoir outfit — hot pink crop top, neon thong, fishnet gloves.",
+    "with woman dressed in green lingerie with plant vines, channeling a seductive botanical villain look in green vine-wrapped lingerie."
+  ],
+  "total_variations": 20,
+  "has_images": true,
+  "image_count": 20
+}

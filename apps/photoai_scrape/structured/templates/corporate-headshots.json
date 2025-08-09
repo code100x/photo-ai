@@ -1,0 +1,28 @@
+{
+  "category": "corporate-headshots",
+  "display_name": "Corporate Headshots",
+  "type": "professional",
+  "style": "formal",
+  "setting": "studio",
+  "target_audience": "professional",
+  "keywords": [
+    "background",
+    "corporate",
+    "photoshoot",
+    "setting",
+    "photo",
+    "headshots",
+    "professional",
+    "lighting"
+  ],
+  "sample_descriptions": [
+    "of man, crisp details, studio backdrop, executive attire, confident posture, neutral expression, high-definition, corporate setting, sharp focus, ambient lighting, business professional, cityscape view",
+    "of woman, crisp details, studio backdrop, executive attire, confident posture, neutral expression, high-definition, corporate setting, sharp focus, ambient lighting, business professional, cityscape view",
+    "of man, crisp details, studio backdrop, executive attire, confident posture\",",
+    "of man, crisp details, studio backdrop, executive attire, confident posture, neutral expression, high-definition, corporate setting, sharp focus, ambient lighting, business professional, cityscape view\",",
+    "of woman, crisp details, studio backdrop, executive attire, confident postu\","
+  ],
+  "total_variations": 6,
+  "has_images": true,
+  "image_count": 20
+}

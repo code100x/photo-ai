@@ -1,0 +1,28 @@
+{
+  "category": "bumble",
+  "display_name": "Bumble",
+  "type": "general",
+  "style": "casual",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "outfit",
+    "modern",
+    "background",
+    "photoshoot",
+    "setting",
+    "bumble",
+    "photo",
+    "casual"
+  ],
+  "sample_descriptions": [
+    "feminine woman dressed in formalwear, ready for a night out",
+    "masculine man wearing everyday attire in a bright outdoor setting for a Bumble profile photo",
+    "masculine man browsing stalls in a bustling local market",
+    "masculine man in a sleek monochrome outfit on a city street",
+    "feminine woman happily playing with a dog or cat"
+  ],
+  "total_variations": 20,
+  "has_images": true,
+  "image_count": 20
+}

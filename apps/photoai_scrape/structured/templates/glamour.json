@@ -1,0 +1,31 @@
+{
+  "category": "glamour",
+  "display_name": "Glamour",
+  "type": "general",
+  "style": "casual",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "outfit",
+    "modern",
+    "background",
+    "photoshoot",
+    "setting",
+    "dress",
+    "sophisticated",
+    "photo",
+    "glamour",
+    "casual",
+    "lighting"
+  ],
+  "sample_descriptions": [
+    "of man in sharp, tailored suit against a classic brick wall background",
+    "of man in a smart casual beach attire, posed against a vibrant beach setting",
+    "of woman in a sultry beachwear ensemble , posed against a vibrant beach setting",
+    "of man in sharp, tailored suit against a classic brick wall background\",",
+    "of man in a smart casual beach attire, posed against a vibrant beach setting\","
+  ],
+  "total_variations": 20,
+  "has_images": true,
+  "image_count": 20
+}

@@ -1,0 +1,27 @@
+{
+  "category": "extreme-close-up",
+  "display_name": "Extreme Close Up",
+  "type": "general",
+  "style": "casual",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "close",
+    "background",
+    "photoshoot",
+    "extreme",
+    "portrait",
+    "photo",
+    "up"
+  ],
+  "sample_descriptions": [
+    "of woman with gold rimmed glasses",
+    "of man with gold rimmed glasses",
+    "of woman with gold rimmed glasses\",",
+    "of man with gold rimmed glasses\",",
+    "woman with gold rimmed glasses"
+  ],
+  "total_variations": 8,
+  "has_images": true,
+  "image_count": 20
+}

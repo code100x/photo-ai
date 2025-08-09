@@ -1,0 +1,27 @@
+{
+  "category": "lawyer-headshots",
+  "display_name": "Lawyer Headshots",
+  "type": "professional",
+  "style": "formal",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "background",
+    "photoshoot",
+    "photo",
+    "headshots",
+    "professional",
+    "lawyer",
+    "lighting"
+  ],
+  "sample_descriptions": [
+    "confident woman, taken in a well-lit studio with a plain backdrop.",
+    "The woman is dressed in a tailored blazer with a crisp blouse and a confident smile .",
+    "the womans eyes and engaging smile, creating a perfect headshot for law firm profiles and professional branding.",
+    "confident man, taken in a well-lit studio with a plain backdrop.",
+    "The man is dressed in a sharp suit with a neat tie and a confident expression."
+  ],
+  "total_variations": 10,
+  "has_images": true,
+  "image_count": 20
+}

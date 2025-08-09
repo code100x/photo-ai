@@ -1,0 +1,32 @@
+{
+  "category": "startup-headshots",
+  "display_name": "Startup Headshots",
+  "type": "professional",
+  "style": "formal",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "outfit",
+    "modern",
+    "background",
+    "startup",
+    "photoshoot",
+    "setting",
+    "pose",
+    "photo",
+    "headshots",
+    "professional",
+    "casual",
+    "lighting"
+  ],
+  "sample_descriptions": [
+    "of woman, crisp details, studio backdrop, casual smart attire, confident posture, friendly expression, high-definition, modern startup environment, sharp focus, natural lighting, business casual, open workspace background",
+    "of woman, crisp details, bright modern office, casual tech wear, relaxed confident pose, approachable smile, high-definition, startup vibe, sharp focus, soft lighting, smart casual outfit, contemporary setting",
+    "of man, crisp details, studio backdrop, casual smart attire, confident posture, friendly expression, high-definition, modern startup environment, sharp focus, natural lighting, business casual, open workspace background",
+    "of man, crisp details, bright modern office, casual tech wear, relaxed confident pose, approachable smile, high-definition, startup vibe, sharp focus, soft lighting, smart casual outfit, contemporary setting",
+    "of woman, crisp details, studio backdrop, casual smart attire, confident po\","
+  ],
+  "total_variations": 12,
+  "has_images": true,
+  "image_count": 20
+}

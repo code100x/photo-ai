@@ -1,0 +1,34 @@
+{
+  "category": "summer-in-tokyo",
+  "display_name": "Summer In Tokyo",
+  "type": "general",
+  "style": "casual",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "outfit",
+    "background",
+    "summer",
+    "tokyo",
+    "elegant",
+    "photoshoot",
+    "dress",
+    "photo",
+    "trendy",
+    "fashion",
+    "in",
+    "chic",
+    "casual",
+    "lighting"
+  ],
+  "sample_descriptions": [
+    "Woman at Akihabara electric town, wearing anime-inspired fashion with knee-high socks , surrounded by electronics",
+    "Woman at Sumida River during fireworks festival, wearing a yukata with floral pattern , holding a paper fan",
+    "Woman in a trendy café in Harajuku, wearing a kawaii-inspired outfit with colorful accessories , drinking matcha latte",
+    "Woman in a traditional Japanese garden, wearing a light kimono-inspired top with wide-leg pants , surrounded by blooming hydrangeas",
+    "Woman on Rainbow Bridge at night, wearing a glamorous evening outfit , Tokyo Bay and city lights in background"
+  ],
+  "total_variations": 20,
+  "has_images": true,
+  "image_count": 20
+}

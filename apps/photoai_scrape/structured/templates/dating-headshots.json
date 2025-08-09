@@ -1,0 +1,30 @@
+{
+  "category": "dating-headshots",
+  "display_name": "Dating Headshots",
+  "type": "professional",
+  "style": "formal",
+  "setting": "studio",
+  "target_audience": "dating",
+  "keywords": [
+    "outfit",
+    "background",
+    "photoshoot",
+    "setting",
+    "portrait",
+    "photo",
+    "headshots",
+    "style",
+    "casual",
+    "dating"
+  ],
+  "sample_descriptions": [
+    "of woman, looking slightly off-camera, soft smile, cozy indoor setting e.",
+    "of man, genuine laugh, outdoor setting golden hour, soft focus, wearing favorite casual outfit, friendly vibe",
+    "of man, confident gaze, slightly smiling, against a simple textured wall brick or wood, well-fitted stylish top, natural look",
+    "of woman, confident gaze, slightly smiling, against a simple textured wall brick or wood, well-fitted stylish top, natural look",
+    "of man, smiling warmly, natural light, blurred background cafe or park, casual clothing, approachable expression"
+  ],
+  "total_variations": 20,
+  "has_images": true,
+  "image_count": 20
+}

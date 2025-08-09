@@ -16,10 +16,10 @@ export default async function DashboardPage() {
   }
 
   return (
-    <div className="max-w-6xl mx-auto px-4 py-24 min-h-screen">
-      <div className="space-y-8">
+    <div className="max-w-6xl mx-auto px-4 pt-28 pb-8 min-h-screen">
+      <div className="space-y-8 relative z-10">
         <Tabs defaultValue="camera">
-          <TabsList className="inline-flex h-10 items-center justify-start rounded-lg p-1 dark:bg-muted/50 bg-pink-50">
+          <TabsList className="inline-flex h-10 items-center justify-start rounded-lg p-1 dark:bg-muted/50 bg-pink-50 relative z-20">
             <TabsTrigger
               value="camera"
               className="data-[state=active]:bg-pink-500/70 backdrop-blur-sm data-[state=active]:text-pink-50 cursor-pointer px-3 py-1.5"
@@ -52,7 +52,7 @@ export default async function DashboardPage() {
             </TabsTrigger>
           </TabsList>
 
-          <div className="mt-8 bg-card rounded-lg">
+          <div className="mt-8 bg-card rounded-lg relative z-10">
             <TabsContent
               value="camera"
               className="mt-0 focus-visible:outline-none"

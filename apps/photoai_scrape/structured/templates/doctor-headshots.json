@@ -1,0 +1,27 @@
+{
+  "category": "doctor-headshots",
+  "display_name": "Doctor Headshots",
+  "type": "professional",
+  "style": "formal",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "background",
+    "doctor",
+    "photoshoot",
+    "photo",
+    "headshots",
+    "professional",
+    "lighting"
+  ],
+  "sample_descriptions": [
+    "confident man, taken in a well-lit studio with a plain backdrop.",
+    "The man is dressed in a neat, light-colored shirt with a professional expression.",
+    "the mans eyes and reassuring smile, creating a perfect headshot for medical practices and professional profiles.",
+    "confident woman, taken in a well-lit studio with a plain backdrop.",
+    "The woman is dressed in a crisp, professional blouse with natural makeup and a confident smile ."
+  ],
+  "total_variations": 10,
+  "has_images": true,
+  "image_count": 20
+}

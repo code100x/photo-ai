@@ -1,0 +1,30 @@
+{
+  "category": "coachella",
+  "display_name": "Coachella",
+  "type": "general",
+  "style": "casual",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "outfit",
+    "background",
+    "photoshoot",
+    "pose",
+    "dress",
+    "coachella",
+    "stunning",
+    "photo",
+    "fashion",
+    "chic"
+  ],
+  "sample_descriptions": [
+    "stunning man in a leather jacket and bandana, embodying the fusion of bohemian and rock styles that define Coachella fashion",
+    "attractive man in a Coachella outfit, embracing the desert festival vibes and posing against a backdrop of palm trees and mountains at sunset in Indio, California",
+    "stunning woman in a tie-dye jumpsuit and statement accessories , capturing their eclectic Coachella look against the backdrop of art installations",
+    "stunning man surrounded by a crowd of festival-goers, capturing the sense of community and celebration at Coachella as the sun sets over the palm trees",
+    "stunning woman surrounded by a group of friends , capturing the sense of community and celebration at Coachella as the sun sets over the palm trees"
+  ],
+  "total_variations": 20,
+  "has_images": true,
+  "image_count": 20
+}

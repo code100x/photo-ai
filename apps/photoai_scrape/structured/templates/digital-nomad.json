@@ -1,0 +1,26 @@
+{
+  "category": "digital-nomad",
+  "display_name": "Digital Nomad",
+  "type": "general",
+  "style": "casual",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "luxury",
+    "background",
+    "photoshoot",
+    "photo",
+    "nomad",
+    "digital"
+  ],
+  "sample_descriptions": [
+    "Breathtakingly man as digital nomad with hot air balloons in the background in cappadocia, Türkiye.",
+    "Woman as digital nomad in Chiang Mai in front of coworking",
+    "Woman as digital nomad in Athens with the Acropolis in the background",
+    "Woman as digital nomad in Mexico City center",
+    "Woman as digital nomad in Kuala Lumpur"
+  ],
+  "total_variations": 20,
+  "has_images": true,
+  "image_count": 20
+}

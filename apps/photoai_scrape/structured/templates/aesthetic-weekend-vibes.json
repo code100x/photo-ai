@@ -1,0 +1,31 @@
+{
+  "category": "aesthetic-weekend-vibes",
+  "display_name": "Aesthetic Weekend Vibes",
+  "type": "general",
+  "style": "casual",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "outfit",
+    "vibes",
+    "background",
+    "photoshoot",
+    "vintage",
+    "dress",
+    "weekend",
+    "photo",
+    "aesthetic",
+    "casual",
+    "lighting"
+  ],
+  "sample_descriptions": [
+    "Woman having picnic in bedroom, wearing flowy linen dress , fresh pastries and flowers on vintage tray, soft natural lighting, dreamy aesthetic",
+    "Woman in cozy morning routine, wearing oversized cream sweater and soft pajama pants , holding steaming coffee mug, soft natural lighting streaming through window, peaceful expression, hygge aesthetic",
+    "Woman in kitchen making breakfast, wearing vintage apron over casual outfit , fresh ingredients and flowers on counter, soft morning light, slow living aesthetic",
+    "Woman reading book in bed, wearing silk pajama set , surrounded by soft pillows and blankets, fairy lights in background, golden hour lighting, peaceful weekend morning",
+    "Woman journaling by window, wearing cozy cardigan over tank top , vintage journal and pen, plants and crystals nearby, warm afternoon light, mindful moment"
+  ],
+  "total_variations": 20,
+  "has_images": true,
+  "image_count": 20
+}

@@ -63,13 +63,21 @@ router.get("/user", authMiddleware, async (req, res) => {
         _count: { id: true }
       }),
 
-      // Video jobs
-      prismaClient.videoJob.count({
-        where: {
-          userId,
-          status: 'completed'
-        }
-      }),
+      // Video jobs (including both video and text-to-video jobs)
+      Promise.all([
+        prismaClient.videoJob.count({
+          where: {
+            userId,
+            status: 'completed'
+          }
+        }),
+        prismaClient.textToVideoJob.count({
+          where: {
+            userId,
+            status: 'completed'
+          }
+        })
+      ]).then(([videoJobs, textVideoJobs]) => videoJobs + textVideoJobs),
 
       // Photo pack generations
       prismaClient.photoPackGeneration.count({
@@ -126,9 +134,11 @@ router.get("/user", authMiddleware, async (req, res) => {
     });
 
     // Calculate success rates
-    const totalVideoJobs = await prismaClient.videoJob.count({
-      where: { userId }
-    });
+    const [totalVideoJobs1, totalVideoJobs2] = await Promise.all([
+      prismaClient.videoJob.count({ where: { userId } }),
+      prismaClient.textToVideoJob.count({ where: { userId } })
+    ]);
+    const totalVideoJobs = totalVideoJobs1 + totalVideoJobs2;
 
     const totalImageGenerations = await prismaClient.outputImages.count({
       where: { userId }
@@ -223,8 +233,11 @@ router.get("/system", authMiddleware, async (req, res) => {
       // Total projects
       prismaClient.userProject.count(),
 
-      // Total video jobs
-      prismaClient.videoJob.count(),
+      // Total video jobs (including both video and text-to-video jobs)
+      Promise.all([
+        prismaClient.videoJob.count(),
+        prismaClient.textToVideoJob.count()
+      ]).then(([videoJobs, textVideoJobs]) => videoJobs + textVideoJobs),
 
       // Total output images
       prismaClient.outputImages.count(),
@@ -241,9 +254,8 @@ router.get("/system", authMiddleware, async (req, res) => {
       }).then(result => Number(result._sum.amount || 0))
     ]);
 
-    // Get popular photo packs
+    // Get popular photo packs with actual generation counts
     const popularPhotoPacks = await prismaClient.photoPack.findMany({
-      orderBy: { popularityScore: 'desc' },
       take: 10,
       select: {
         id: true,
@@ -253,7 +265,11 @@ router.get("/system", authMiddleware, async (req, res) => {
         _count: {
           select: { PhotoPackGeneration: true }
         }
-      }
+      },
+      orderBy: [
+        { _count: { PhotoPackGeneration: 'desc' } },
+        { popularityScore: 'desc' }
+      ]
     });
 
     // Get project type distribution

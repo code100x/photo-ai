@@ -1,0 +1,27 @@
+{
+  "category": "ai-thumbnail-tool",
+  "display_name": "Ai Thumbnail Tool",
+  "type": "general",
+  "style": "casual",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "tool",
+    "background",
+    "photoshoot",
+    "pose",
+    "photo",
+    "ai",
+    "thumbnail"
+  ],
+  "sample_descriptions": [
+    "horrified man, bright plain magenta background",
+    "off man, bright plain red background",
+    "closed man, bright plain lime background",
+    "horrified man, bright plain magenta background\",",
+    "off man, bright plain red background\","
+  ],
+  "total_variations": 20,
+  "has_images": true,
+  "image_count": 20
+}

@@ -1,0 +1,38 @@
+{
+  "category": "bali-influencer",
+  "display_name": "Bali Influencer",
+  "type": "social_media",
+  "style": "trendy",
+  "setting": "studio",
+  "target_audience": "social_media",
+  "keywords": [
+    "outfit",
+    "bikini",
+    "modern",
+    "luxury",
+    "background",
+    "bali",
+    "elegant",
+    "photoshoot",
+    "setting",
+    "pose",
+    "dress",
+    "photo",
+    "trendy",
+    "chic",
+    "influencer",
+    "casual",
+    "swimsuit",
+    "lighting"
+  ],
+  "sample_descriptions": [
+    "Woman in trendy activewear doing sunrise yoga at beachfront deck with ocean panorama",
+    "Woman in flowing kaftan at luxury spa villa with flower bath, candles and tropical decor",
+    "Woman in designer swimwear relaxing in private luxury villa pool in Canggu, with modern tropical architecture and palm trees",
+    "Woman in elegant resort wear dining at luxury treehouse restaurant in jungle setting, fairy lights and lanterns",
+    "Woman in floral sundress doing yoga pose on wooden deck of jungle villa, surrounded by tropical foliage"
+  ],
+  "total_variations": 20,
+  "has_images": true,
+  "image_count": 20
+}

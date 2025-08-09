@@ -1,0 +1,33 @@
+{
+  "category": "badoo",
+  "display_name": "Badoo",
+  "type": "general",
+  "style": "casual",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "bikini",
+    "background",
+    "elegant",
+    "photoshoot",
+    "setting",
+    "formal",
+    "badoo",
+    "portrait",
+    "photo",
+    "fashion",
+    "casual",
+    "swimsuit",
+    "lighting"
+  ],
+  "sample_descriptions": [
+    "feminine woman exploring a bustling city street",
+    "masculine man embracing nature",
+    "Feminine woman engaging in a hobby or craft",
+    "feminine woman dressed in elegant evening wear",
+    "Feminine woman enjoying a concert or music festival"
+  ],
+  "total_variations": 20,
+  "has_images": true,
+  "image_count": 20
+}

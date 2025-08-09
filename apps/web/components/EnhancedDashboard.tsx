@@ -425,7 +425,21 @@ export const EnhancedDashboard = () => {
                         src={project.resultVideoUrl}
                         className="w-full h-full object-cover"
                         controls
+                        onError={(e) => {
+                          console.error('Video playback error:', project.resultVideoUrl);
+                          e.currentTarget.style.display = 'none';
+                          const errorDiv = e.currentTarget.nextElementSibling as HTMLElement;
+                          if (errorDiv && errorDiv.classList.contains('video-error')) {
+                            errorDiv.style.display = 'flex';
+                          }
+                        }}
                       />
+                      <div className="video-error hidden w-full h-full items-center justify-center text-muted-foreground">
+                        <div className="text-center">
+                          <Video className="w-8 h-8 mx-auto mb-2" />
+                          <p className="text-sm">Video unavailable</p>
+                        </div>
+                      </div>
                     </div>
                   ) : (project.resultImageUrl || project.originalImageUrl) ? (
                     <div className="aspect-square rounded-lg overflow-hidden bg-muted">

@@ -1,0 +1,38 @@
+{
+  "category": "made-in-europe",
+  "display_name": "Made In Europe",
+  "type": "general",
+  "style": "casual",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "outfit",
+    "bikini",
+    "modern",
+    "background",
+    "europe",
+    "elegant",
+    "photoshoot",
+    "pose",
+    "vintage",
+    "dress",
+    "sophisticated",
+    "made",
+    "photo",
+    "in",
+    "beautiful",
+    "chic",
+    "style",
+    "casual"
+  ],
+  "sample_descriptions": [
+    "Woman in a rustic vineyard in Tuscany, wearing a blue sundress with gold accessories , standing beneath hanging grape vines, golden wheat fields and cypress trees visible in the background, embodying European rural charm",
+    "Woman at an outdoor opera in Veronas ancient Roman arena, wearing a sophisticated blue evening gown with gold accessories , under a starry Mediterranean night sky, surrounded by historic architecture illuminated by warm lights",
+    "Woman on a beautiful Greek island beach, wearing a blue and white bikini with gold star accents , with a garland of Mediterranean flowers around her neck, European flag planted proudly in the sand, crystal blue Aegean waters in the background",
+    "Woman on a classic European road trip, leaning against a vintage convertible on a coastal road in Amalfi, wearing a blue and white sundress with star accessories , Mediterranean Sea stretching behind, embodying freedom and European adventure",
+    "Woman in traditional European festival attire, elegant dirndl in blue with gold star embroidery , holding a small European flag and traditional bread, standing proudly in a medieval town square decorated with flags of all European nations."
+  ],
+  "total_variations": 20,
+  "has_images": true,
+  "image_count": 20
+}

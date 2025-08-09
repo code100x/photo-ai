@@ -1,0 +1,38 @@
+{
+  "category": "startup-founder",
+  "display_name": "Startup Founder",
+  "type": "general",
+  "style": "casual",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "outfit",
+    "founder",
+    "modern",
+    "background",
+    "startup",
+    "elegant",
+    "photoshoot",
+    "setting",
+    "pose",
+    "dress",
+    "sophisticated",
+    "photo",
+    "trendy",
+    "chic",
+    "professional",
+    "style",
+    "casual",
+    "lighting"
+  ],
+  "sample_descriptions": [
+    "Confident man wearing casual tech attire with button-up shirt and jeans standing in front of a whiteboard with diagrams, modern co-working space, natural lighting",
+    "Charismatic man dressed in casual blazer over quality t-shirt being interviewed, podcast studio setting, relaxed professional look",
+    "Determined woman wearing contemporary jumpsuit or fashionable separates networking at a tech conference, professional casual attire, engaged in conversation",
+    "Visionary woman dressed in professional dress with minimal accessories giving a TED-style presentation, minimalist stage, engaged audience, dynamic pose",
+    "Dynamic man dressed in contemporary button-up with no tie pitching to investors, presentation screen background, confident stance"
+  ],
+  "total_variations": 20,
+  "has_images": true,
+  "image_count": 20
+}

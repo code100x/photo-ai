@@ -1,0 +1,27 @@
+{
+  "category": "ai-tattoo-generator",
+  "display_name": "Ai Tattoo Generator",
+  "type": "general",
+  "style": "casual",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "modern",
+    "background",
+    "tattoo",
+    "elegant",
+    "photoshoot",
+    "model",
+    "portrait",
+    "photo",
+    "generator",
+    "aesthetic",
+    "ai",
+    "style",
+    "lighting"
+  ],
+  "sample_descriptions": [],
+  "total_variations": 0,
+  "has_images": true,
+  "image_count": 20
+}

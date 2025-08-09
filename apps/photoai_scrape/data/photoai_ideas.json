@@ -1,0 +1,1028 @@
+{
+  "scraped_at": "2025-08-09T03:35:02Z",
+  "total_categories": 146,
+  "categories": {
+    "1950s-pinup-girl": {
+      "name": "1950s-pinup-girl",
+      "url": "https://photoai.com/ideas/1950s-pinup-girl",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 49960
+    },
+    "actor-headshots": {
+      "name": "actor-headshots",
+      "url": "https://photoai.com/ideas/actor-headshots",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 73131
+    },
+    "aesthetic-weekend-vibes": {
+      "name": "aesthetic-weekend-vibes",
+      "url": "https://photoai.com/ideas/aesthetic-weekend-vibes",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 50450
+    },
+    "ai-action-figure": {
+      "name": "ai-action-figure",
+      "url": "https://photoai.com/ideas/ai-action-figure",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 77463
+    },
+    "ai-art-generator": {
+      "name": "ai-art-generator",
+      "url": "https://photoai.com/ideas/ai-art-generator",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 47376
+    },
+    "ai-avatars": {
+      "name": "ai-avatars",
+      "url": "https://photoai.com/ideas/ai-avatars",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 39981
+    },
+    "ai-dating-photos": {
+      "name": "ai-dating-photos",
+      "url": "https://photoai.com/ideas/ai-dating-photos",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 41152
+    },
+    "ai-fashion-week": {
+      "name": "ai-fashion-week",
+      "url": "https://photoai.com/ideas/ai-fashion-week",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 46038
+    },
+    "ai-feet-generator": {
+      "name": "ai-feet-generator",
+      "url": "https://photoai.com/ideas/ai-feet-generator",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 49555
+    },
+    "ai-furry-generator": {
+      "name": "ai-furry-generator",
+      "url": "https://photoai.com/ideas/ai-furry-generator",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 54485
+    },
+    "ai-girlfriend": {
+      "name": "ai-girlfriend",
+      "url": "https://photoai.com/ideas/ai-girlfriend",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 31533
+    },
+    "ai-influencer-generator": {
+      "name": "ai-influencer-generator",
+      "url": "https://photoai.com/ideas/ai-influencer-generator",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 51088
+    },
+    "ai-makeup-try-on": {
+      "name": "ai-makeup-try-on",
+      "url": "https://photoai.com/ideas/ai-makeup-try-on",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 46465
+    },
+    "ai-model-agency": {
+      "name": "ai-model-agency",
+      "url": "https://photoai.com/ideas/ai-model-agency",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 49405
+    },
+    "ai-nail-designer": {
+      "name": "ai-nail-designer",
+      "url": "https://photoai.com/ideas/ai-nail-designer",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 47948
+    },
+    "ai-nude-outfits": {
+      "name": "ai-nude-outfits",
+      "url": "https://photoai.com/ideas/ai-nude-outfits",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 47332
+    },
+    "ai-photography": {
+      "name": "ai-photography",
+      "url": "https://photoai.com/ideas/ai-photography",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 46093
+    },
+    "ai-protests": {
+      "name": "ai-protests",
+      "url": "https://photoai.com/ideas/ai-protests",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 65041
+    },
+    "ai-selfies": {
+      "name": "ai-selfies",
+      "url": "https://photoai.com/ideas/ai-selfies",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 34913
+    },
+    "ai-tarot-card-generator": {
+      "name": "ai-tarot-card-generator",
+      "url": "https://photoai.com/ideas/ai-tarot-card-generator",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 59998
+    },
+    "ai-tattoo-generator": {
+      "name": "ai-tattoo-generator",
+      "url": "https://photoai.com/ideas/ai-tattoo-generator",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 46373
+    },
+    "ai-thumbnail-tool": {
+      "name": "ai-thumbnail-tool",
+      "url": "https://photoai.com/ideas/ai-thumbnail-tool",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 50699
+    },
+    "ai-yearbook": {
+      "name": "ai-yearbook",
+      "url": "https://photoai.com/ideas/ai-yearbook",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 66498
+    },
+    "anime-character-creator": {
+      "name": "anime-character-creator",
+      "url": "https://photoai.com/ideas/anime-character-creator",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 55911
+    },
+    "author-headshots": {
+      "name": "author-headshots",
+      "url": "https://photoai.com/ideas/author-headshots",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 75270
+    },
+    "badoo": {
+      "name": "badoo",
+      "url": "https://photoai.com/ideas/badoo",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 37091
+    },
+    "bali-influencer": {
+      "name": "bali-influencer",
+      "url": "https://photoai.com/ideas/bali-influencer",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 44142
+    },
+    "beach-bikini": {
+      "name": "beach-bikini",
+      "url": "https://photoai.com/ideas/beach-bikini",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 52984
+    },
+    "berlin-nightlife": {
+      "name": "berlin-nightlife",
+      "url": "https://photoai.com/ideas/berlin-nightlife",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 51422
+    },
+    "bikini-in-the-snow": {
+      "name": "bikini-in-the-snow",
+      "url": "https://photoai.com/ideas/bikini-in-the-snow",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 55388
+    },
+    "born-in-the-usa": {
+      "name": "born-in-the-usa",
+      "url": "https://photoai.com/ideas/born-in-the-usa",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 58810
+    },
+    "boudoir": {
+      "name": "boudoir",
+      "url": "https://photoai.com/ideas/boudoir",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 51435
+    },
+    "bubbles": {
+      "name": "bubbles",
+      "url": "https://photoai.com/ideas/bubbles",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 43780
+    },
+    "bumble": {
+      "name": "bumble",
+      "url": "https://photoai.com/ideas/bumble",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 38895
+    },
+    "catgirl": {
+      "name": "catgirl",
+      "url": "https://photoai.com/ideas/catgirl",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 56891
+    },
+    "celebrity": {
+      "name": "celebrity",
+      "url": "https://photoai.com/ideas/celebrity",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 63508
+    },
+    "ceo-headshots": {
+      "name": "ceo-headshots",
+      "url": "https://photoai.com/ideas/ceo-headshots",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 57955
+    },
+    "cheerleader": {
+      "name": "cheerleader",
+      "url": "https://photoai.com/ideas/cheerleader",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 58180
+    },
+    "chernobyl-tour": {
+      "name": "chernobyl-tour",
+      "url": "https://photoai.com/ideas/chernobyl-tour",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 49953
+    },
+    "chibi-character-generator": {
+      "name": "chibi-character-generator",
+      "url": "https://photoai.com/ideas/chibi-character-generator",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 55391
+    },
+    "chinese-new-year": {
+      "name": "chinese-new-year",
+      "url": "https://photoai.com/ideas/chinese-new-year",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 50798
+    },
+    "christmas": {
+      "name": "christmas",
+      "url": "https://photoai.com/ideas/christmas",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 45593
+    },
+    "coachella": {
+      "name": "coachella",
+      "url": "https://photoai.com/ideas/coachella",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 48700
+    },
+    "college-party": {
+      "name": "college-party",
+      "url": "https://photoai.com/ideas/college-party",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 51440
+    },
+    "comedian-headshots": {
+      "name": "comedian-headshots",
+      "url": "https://photoai.com/ideas/comedian-headshots",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 77901
+    },
+    "corporate-headshots": {
+      "name": "corporate-headshots",
+      "url": "https://photoai.com/ideas/corporate-headshots",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 54983
+    },
+    "cosplay": {
+      "name": "cosplay",
+      "url": "https://photoai.com/ideas/cosplay",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 46722
+    },
+    "cosplay-lingerie": {
+      "name": "cosplay-lingerie",
+      "url": "https://photoai.com/ideas/cosplay-lingerie",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 71865
+    },
+    "cyberpunk": {
+      "name": "cyberpunk",
+      "url": "https://photoai.com/ideas/cyberpunk",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 50031
+    },
+    "cyberpunk-boudoir": {
+      "name": "cyberpunk-boudoir",
+      "url": "https://photoai.com/ideas/cyberpunk-boudoir",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 60108
+    },
+    "dating-headshots": {
+      "name": "dating-headshots",
+      "url": "https://photoai.com/ideas/dating-headshots",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 46892
+    },
+    "day-of-the-dead": {
+      "name": "day-of-the-dead",
+      "url": "https://photoai.com/ideas/day-of-the-dead",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 50291
+    },
+    "digital-nomad": {
+      "name": "digital-nomad",
+      "url": "https://photoai.com/ideas/digital-nomad",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 37657
+    },
+    "diwali": {
+      "name": "diwali",
+      "url": "https://photoai.com/ideas/diwali",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 47749
+    },
+    "doctor-headshots": {
+      "name": "doctor-headshots",
+      "url": "https://photoai.com/ideas/doctor-headshots",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 75657
+    },
+    "dubai-ecom-bro": {
+      "name": "dubai-ecom-bro",
+      "url": "https://photoai.com/ideas/dubai-ecom-bro",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 45671
+    },
+    "dubai-influencer": {
+      "name": "dubai-influencer",
+      "url": "https://photoai.com/ideas/dubai-influencer",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 46318
+    },
+    "e-girl": {
+      "name": "e-girl",
+      "url": "https://photoai.com/ideas/e-girl",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 47636
+    },
+    "easter": {
+      "name": "easter",
+      "url": "https://photoai.com/ideas/easter",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 45479
+    },
+    "eid-mubarak": {
+      "name": "eid-mubarak",
+      "url": "https://photoai.com/ideas/eid-mubarak",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 47772
+    },
+    "extreme-close-up": {
+      "name": "extreme-close-up",
+      "url": "https://photoai.com/ideas/extreme-close-up",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 33269
+    },
+    "film-noir": {
+      "name": "film-noir",
+      "url": "https://photoai.com/ideas/film-noir",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 55844
+    },
+    "fitness": {
+      "name": "fitness",
+      "url": "https://photoai.com/ideas/fitness",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 36395
+    },
+    "fitness-influencer": {
+      "name": "fitness-influencer",
+      "url": "https://photoai.com/ideas/fitness-influencer",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 40241
+    },
+    "flight-attendant": {
+      "name": "flight-attendant",
+      "url": "https://photoai.com/ideas/flight-attendant",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 52414
+    },
+    "food-photography": {
+      "name": "food-photography",
+      "url": "https://photoai.com/ideas/food-photography",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 56533
+    },
+    "glamour": {
+      "name": "glamour",
+      "url": "https://photoai.com/ideas/glamour",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 40428
+    },
+    "gorpcore": {
+      "name": "gorpcore",
+      "url": "https://photoai.com/ideas/gorpcore",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 51113
+    },
+    "graduation": {
+      "name": "graduation",
+      "url": "https://photoai.com/ideas/graduation",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 35465
+    },
+    "hair-scarves": {
+      "name": "hair-scarves",
+      "url": "https://photoai.com/ideas/hair-scarves",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 47241
+    },
+    "halloween": {
+      "name": "halloween",
+      "url": "https://photoai.com/ideas/halloween",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 48486
+    },
+    "hanukkah": {
+      "name": "hanukkah",
+      "url": "https://photoai.com/ideas/hanukkah",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 49694
+    },
+    "headshots": {
+      "name": "headshots",
+      "url": "https://photoai.com/ideas/headshots",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 49079
+    },
+    "hinge": {
+      "name": "hinge",
+      "url": "https://photoai.com/ideas/hinge",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 39853
+    },
+    "holi": {
+      "name": "holi",
+      "url": "https://photoai.com/ideas/holi",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 49652
+    },
+    "instagram": {
+      "name": "instagram",
+      "url": "https://photoai.com/ideas/instagram",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 41789
+    },
+    "instant-camera": {
+      "name": "instant-camera",
+      "url": "https://photoai.com/ideas/instant-camera",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 37239
+    },
+    "keynote-speaker": {
+      "name": "keynote-speaker",
+      "url": "https://photoai.com/ideas/keynote-speaker",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 39733
+    },
+    "korean-profile-photo": {
+      "name": "korean-profile-photo",
+      "url": "https://photoai.com/ideas/korean-profile-photo",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 51109
+    },
+    "las-vegas": {
+      "name": "las-vegas",
+      "url": "https://photoai.com/ideas/las-vegas",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 51022
+    },
+    "latex": {
+      "name": "latex",
+      "url": "https://photoai.com/ideas/latex",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 52730
+    },
+    "lawyer-headshots": {
+      "name": "lawyer-headshots",
+      "url": "https://photoai.com/ideas/lawyer-headshots",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 75561
+    },
+    "life-coach-headshots": {
+      "name": "life-coach-headshots",
+      "url": "https://photoai.com/ideas/life-coach-headshots",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 75945
+    },
+    "life-on-mars": {
+      "name": "life-on-mars",
+      "url": "https://photoai.com/ideas/life-on-mars",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 47859
+    },
+    "lingerie": {
+      "name": "lingerie",
+      "url": "https://photoai.com/ideas/lingerie",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 53377
+    },
+    "linkedin-headshots": {
+      "name": "linkedin-headshots",
+      "url": "https://photoai.com/ideas/linkedin-headshots",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 47838
+    },
+    "luxury-lifestyle": {
+      "name": "luxury-lifestyle",
+      "url": "https://photoai.com/ideas/luxury-lifestyle",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 60677
+    },
+    "made-in-europe": {
+      "name": "made-in-europe",
+      "url": "https://photoai.com/ideas/made-in-europe",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 56788
+    },
+    "maternity": {
+      "name": "maternity",
+      "url": "https://photoai.com/ideas/maternity",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 31749
+    },
+    "met-gala": {
+      "name": "met-gala",
+      "url": "https://photoai.com/ideas/met-gala",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 53587
+    },
+    "mob-wife": {
+      "name": "mob-wife",
+      "url": "https://photoai.com/ideas/mob-wife",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 35763
+    },
+    "mobster": {
+      "name": "mobster",
+      "url": "https://photoai.com/ideas/mobster",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 35637
+    },
+    "mocha-mousse-outfits": {
+      "name": "mocha-mousse-outfits",
+      "url": "https://photoai.com/ideas/mocha-mousse-outfits",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 46348
+    },
+    "model-headshots": {
+      "name": "model-headshots",
+      "url": "https://photoai.com/ideas/model-headshots",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 89087
+    },
+    "music-festival": {
+      "name": "music-festival",
+      "url": "https://photoai.com/ideas/music-festival",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 46415
+    },
+    "mykonos-nights": {
+      "name": "mykonos-nights",
+      "url": "https://photoai.com/ideas/mykonos-nights",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 46303
+    },
+    "nature": {
+      "name": "nature",
+      "url": "https://photoai.com/ideas/nature",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 42553
+    },
+    "neon-tokyo": {
+      "name": "neon-tokyo",
+      "url": "https://photoai.com/ideas/neon-tokyo",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 47044
+    },
+    "new-years-eve": {
+      "name": "new-years-eve",
+      "url": "https://photoai.com/ideas/new-years-eve",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 54986
+    },
+    "nightlife": {
+      "name": "nightlife",
+      "url": "https://photoai.com/ideas/nightlife",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 42594
+    },
+    "old-money": {
+      "name": "old-money",
+      "url": "https://photoai.com/ideas/old-money",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 51909
+    },
+    "onlyfans": {
+      "name": "onlyfans",
+      "url": "https://photoai.com/ideas/onlyfans",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 66402
+    },
+    "outdoor": {
+      "name": "outdoor",
+      "url": "https://photoai.com/ideas/outdoor",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 38018
+    },
+    "passport-photos": {
+      "name": "passport-photos",
+      "url": "https://photoai.com/ideas/passport-photos",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 43482
+    },
+    "photo-to-anime": {
+      "name": "photo-to-anime",
+      "url": "https://photoai.com/ideas/photo-to-anime",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 63471
+    },
+    "pink-birthday-picnic": {
+      "name": "pink-birthday-picnic",
+      "url": "https://photoai.com/ideas/pink-birthday-picnic",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 49867
+    },
+    "pink-doll": {
+      "name": "pink-doll",
+      "url": "https://photoai.com/ideas/pink-doll",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 45509
+    },
+    "podcast-host-studio": {
+      "name": "podcast-host-studio",
+      "url": "https://photoai.com/ideas/podcast-host-studio",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 49562
+    },
+    "pre-wedding": {
+      "name": "pre-wedding",
+      "url": "https://photoai.com/ideas/pre-wedding",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 47960
+    },
+    "puffer-jacket": {
+      "name": "puffer-jacket",
+      "url": "https://photoai.com/ideas/puffer-jacket",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 33279
+    },
+    "ramadan": {
+      "name": "ramadan",
+      "url": "https://photoai.com/ideas/ramadan",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 49241
+    },
+    "rap-album-cover": {
+      "name": "rap-album-cover",
+      "url": "https://photoai.com/ideas/rap-album-cover",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 48886
+    },
+    "real-estate-agent-headshots": {
+      "name": "real-estate-agent-headshots",
+      "url": "https://photoai.com/ideas/real-estate-agent-headshots",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 76885
+    },
+    "retro-1950s-diner": {
+      "name": "retro-1950s-diner",
+      "url": "https://photoai.com/ideas/retro-1950s-diner",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 47012
+    },
+    "retro-60s": {
+      "name": "retro-60s",
+      "url": "https://photoai.com/ideas/retro-60s",
+      "scraped": true,
+      "image_count": 2,
+      "content_length": 9158
+    },
+    "retro-70s": {
+      "name": "retro-70s",
+      "url": "https://photoai.com/ideas/retro-70s",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 68316
+    },
+    "retro-80s": {
+      "name": "retro-80s",
+      "url": "https://photoai.com/ideas/retro-80s",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 61970
+    },
+    "retro-90s": {
+      "name": "retro-90s",
+      "url": "https://photoai.com/ideas/retro-90s",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 59585
+    },
+    "retro-y2k": {
+      "name": "retro-y2k",
+      "url": "https://photoai.com/ideas/retro-y2k",
+      "scraped": true,
+      "image_count": 2,
+      "content_length": 9158
+    },
+    "rgb-portrait": {
+      "name": "rgb-portrait",
+      "url": "https://photoai.com/ideas/rgb-portrait",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 65090
+    },
+    "santorini-summer": {
+      "name": "santorini-summer",
+      "url": "https://photoai.com/ideas/santorini-summer",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 46594
+    },
+    "sexy-easter": {
+      "name": "sexy-easter",
+      "url": "https://photoai.com/ideas/sexy-easter",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 54333
+    },
+    "sexy-halloween": {
+      "name": "sexy-halloween",
+      "url": "https://photoai.com/ideas/sexy-halloween",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 49820
+    },
+    "sexy-santa": {
+      "name": "sexy-santa",
+      "url": "https://photoai.com/ideas/sexy-santa",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 46721
+    },
+    "sexy-valentine": {
+      "name": "sexy-valentine",
+      "url": "https://photoai.com/ideas/sexy-valentine",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 52583
+    },
+    "silent-film": {
+      "name": "silent-film",
+      "url": "https://photoai.com/ideas/silent-film",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 59515
+    },
+    "spiritual": {
+      "name": "spiritual",
+      "url": "https://photoai.com/ideas/spiritual",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 35030
+    },
+    "startup-founder": {
+      "name": "startup-founder",
+      "url": "https://photoai.com/ideas/startup-founder",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 48192
+    },
+    "startup-headshots": {
+      "name": "startup-headshots",
+      "url": "https://photoai.com/ideas/startup-headshots",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 56113
+    },
+    "strapped": {
+      "name": "strapped",
+      "url": "https://photoai.com/ideas/strapped",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 56082
+    },
+    "street-style": {
+      "name": "street-style",
+      "url": "https://photoai.com/ideas/street-style",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 44384
+    },
+    "summer-in-paris": {
+      "name": "summer-in-paris",
+      "url": "https://photoai.com/ideas/summer-in-paris",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 44373
+    },
+    "summer-in-tokyo": {
+      "name": "summer-in-tokyo",
+      "url": "https://photoai.com/ideas/summer-in-tokyo",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 44785
+    },
+    "swimsuit": {
+      "name": "swimsuit",
+      "url": "https://photoai.com/ideas/swimsuit",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 39570
+    },
+    "teacher-headshots": {
+      "name": "teacher-headshots",
+      "url": "https://photoai.com/ideas/teacher-headshots",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 74559
+    },
+    "therapist-headshots": {
+      "name": "therapist-headshots",
+      "url": "https://photoai.com/ideas/therapist-headshots",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 75885
+    },
+    "tinder": {
+      "name": "tinder",
+      "url": "https://photoai.com/ideas/tinder",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 37142
+    },
+    "traditional-clothes": {
+      "name": "traditional-clothes",
+      "url": "https://photoai.com/ideas/traditional-clothes",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 45932
+    },
+    "tradwife": {
+      "name": "tradwife",
+      "url": "https://photoai.com/ideas/tradwife",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 49966
+    },
+    "travel": {
+      "name": "travel",
+      "url": "https://photoai.com/ideas/travel",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 34515
+    },
+    "valentines-day": {
+      "name": "valentines-day",
+      "url": "https://photoai.com/ideas/valentines-day",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 45867
+    },
+    "virtual-suits-try-on": {
+      "name": "virtual-suits-try-on",
+      "url": "https://photoai.com/ideas/virtual-suits-try-on",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 44731
+    },
+    "virtual-try-on-clothes": {
+      "name": "virtual-try-on-clothes",
+      "url": "https://photoai.com/ideas/virtual-try-on-clothes",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 40248
+    },
+    "wedding": {
+      "name": "wedding",
+      "url": "https://photoai.com/ideas/wedding",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 49130
+    },
+    "y2k-aesthetic": {
+      "name": "y2k-aesthetic",
+      "url": "https://photoai.com/ideas/y2k-aesthetic",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 57303
+    },
+    "youtube-thumbnail-reaction-face": {
+      "name": "youtube-thumbnail-reaction-face",
+      "url": "https://photoai.com/ideas/youtube-thumbnail-reaction-face",
+      "scraped": true,
+      "image_count": 20,
+      "content_length": 45174
+    }
+  }
+}

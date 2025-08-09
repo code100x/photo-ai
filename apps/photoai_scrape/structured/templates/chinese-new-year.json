@@ -1,0 +1,32 @@
+{
+  "category": "chinese-new-year",
+  "display_name": "Chinese New Year",
+  "type": "general",
+  "style": "casual",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "outfit",
+    "modern",
+    "year",
+    "background",
+    "photoshoot",
+    "pose",
+    "dress",
+    "new",
+    "stunning",
+    "photo",
+    "chinese",
+    "beautiful"
+  ],
+  "sample_descriptions": [
+    "stunning woman with an elegantly styled hair with traditional accessories , capturing the essence of Lunar Chinese New Year traditions in a room decorated with plum blossoms and paper-cut decorations",
+    "sharing mandarin oranges with guests, capturing the generous and family-oriented spirit of the Spring Festival",
+    "stunning woman celebrating Chinese New Year, sky full of traditional floating lanterns, wearing a beautiful qipao dress in red and gold",
+    "attractive woman during Chinese New Year evening celebrations, surrounded by glowing red lanterns, preparing for family reunion dinner with mandarin oranges and traditional foods on a beautifully decorated table",
+    "stunning woman surrounded by beautiful Chinese New Year flowers and plants , capturing the sense of renewal and family connection during the Spring Festival"
+  ],
+  "total_variations": 20,
+  "has_images": true,
+  "image_count": 20
+}

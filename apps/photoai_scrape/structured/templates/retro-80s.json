@@ -1,0 +1,30 @@
+{
+  "category": "retro-80s",
+  "display_name": "Retro 80S",
+  "type": "vintage",
+  "style": "retro",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "outfit",
+    "background",
+    "retro",
+    "photoshoot",
+    "vintage",
+    "80s",
+    "photo",
+    "fashion",
+    "style",
+    "lighting"
+  ],
+  "sample_descriptions": [
+    "the woman is dressed in 1980s fashion, wearing a neon windbreaker and high-waisted acid wash jeans, evoking a sense of nostalgia.",
+    "the woman is dressed in 1980s fashion, wearing a neon wind\",",
+    "Woman sitting cross-legged on shag carpet, wearing oversized blazer with massive shoulder pads and stirrup pants , organizing a collection of 45 RPM singles, portable radio with digital display nearby, inflatable furniture and holographic stickers decorating the room",
+    "Woman in a typical 80s arcade, wearing neon workout gear with sweatbands , playing Pac-Man or Donkey Kong, neon lights reflecting off arcade cabinets, quarters scattered on machine, retro carpet with wild patterns",
+    "Woman in an 80s living room, wearing aerobics outfit with headband and leg warmers , sitting next to a large boombox with equalizer display, collection of VHS tapes spread on a glass coffee table, wood-grain TV with rabbit ears antenna"
+  ],
+  "total_variations": 20,
+  "has_images": true,
+  "image_count": 20
+}

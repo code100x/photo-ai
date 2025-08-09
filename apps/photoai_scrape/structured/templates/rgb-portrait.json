@@ -1,0 +1,31 @@
+{
+  "category": "rgb-portrait",
+  "display_name": "Rgb Portrait",
+  "type": "professional",
+  "style": "formal",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "outfit",
+    "background",
+    "photoshoot",
+    "model",
+    "portrait",
+    "aesthetic",
+    "photo",
+    "fashion",
+    "beautiful",
+    "rgb",
+    "lighting"
+  ],
+  "sample_descriptions": [
+    "confident woman with arms raised above their head, wearing a white outfit.",
+    "of man looking to the left.",
+    "The man is wearing a dark jacket over a black shirt.",
+    "confident woman, looking over their shoulder.",
+    "mysterious man with intense green and red split lighting."
+  ],
+  "total_variations": 20,
+  "has_images": true,
+  "image_count": 20
+}

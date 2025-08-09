@@ -1,0 +1,34 @@
+{
+  "category": "silent-film",
+  "display_name": "Silent Film",
+  "type": "general",
+  "style": "casual",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "outfit",
+    "background",
+    "photoshoot",
+    "setting",
+    "pose",
+    "vintage",
+    "formal",
+    "dress",
+    "photo",
+    "aesthetic",
+    "silent",
+    "film",
+    "style",
+    "lighting"
+  ],
+  "sample_descriptions": [
+    "of woman as a 1920s silent film mermaid on rocky shore, wearing scaled costume with shell accessories, melancholic expression gazing at sea , theatrical waves, black and white with dreamy soft focus, fantasy ocean backdrop",
+    "of man as a 1920s silent film aviator wearing leather flight jacket and goggles, dramatic wind-blown scarf, triumphant expression, airplane propeller visible in frame, high-contrast black and white, cloudy sky backdrop",
+    "of woman as a 1920s silent film detective with magnifying glass, wearing a tailored suit with feminine details, exaggerated suspicious expression , dramatic shadows, black and white with film scratches, mysterious crime scene setting",
+    "of woman as a 1920s silent film society lady at a grand ball, wearing an elaborate beaded gown with feather headpiece, exaggerated haughty expression , theatrical pose, black and white with iris vignette effect, ballroom setting",
+    "of man as a 1920s silent film nobleman in distress, wearing a Victorian suit with cravat, reacting dramatically with hand to chest, theatrical staging, black and white with flickering film effect, opulent mansion interior"
+  ],
+  "total_variations": 20,
+  "has_images": true,
+  "image_count": 20
+}

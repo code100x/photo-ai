@@ -1,0 +1,23 @@
+{
+  "category": "passport-photos",
+  "display_name": "Passport Photos",
+  "type": "general",
+  "style": "casual",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "background",
+    "passport",
+    "photoshoot",
+    "photos",
+    "photo"
+  ],
+  "sample_descriptions": [
+    "Woman looking straight into camera with mouth closed and no emotion.",
+    "Man looking straight into camera with mouth closed and no emotion.",
+    "man looking straight into camera with mouth closed and no emotion."
+  ],
+  "total_variations": 3,
+  "has_images": true,
+  "image_count": 20
+}

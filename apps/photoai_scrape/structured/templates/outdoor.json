@@ -1,0 +1,25 @@
+{
+  "category": "outdoor",
+  "display_name": "Outdoor",
+  "type": "general",
+  "style": "casual",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "background",
+    "photoshoot",
+    "outdoor",
+    "stunning",
+    "photo"
+  ],
+  "sample_descriptions": [
+    "shot woman skydiving in the air",
+    "shot man skydiving in the air",
+    "shot woman skydiving in the air\",",
+    "shot man skydiving in the air\",",
+    "woman skydiving in the air"
+  ],
+  "total_variations": 20,
+  "has_images": true,
+  "image_count": 20
+}

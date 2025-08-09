@@ -43,7 +43,7 @@ export default function RootLayout({
         <Providers>
           <div className="relative flex min-h-screen flex-col">
             <Appbar />
-            <main className="flex-1">{children}</main>
+            <main className="flex-1 relative">{children}</main>
             <Footer />
           </div>
         </Providers>

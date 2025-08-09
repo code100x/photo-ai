@@ -1,0 +1,31 @@
+{
+  "category": "music-festival",
+  "display_name": "Music Festival",
+  "type": "general",
+  "style": "casual",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "outfit",
+    "background",
+    "photoshoot",
+    "festival",
+    "pose",
+    "dress",
+    "stunning",
+    "photo",
+    "fashion",
+    "chic",
+    "music"
+  ],
+  "sample_descriptions": [
+    "stunning man in a leather jacket and bandana, embodying the fusion of bohemian and rock n roll styles at the festival",
+    "stunning man surrounded by a crowd of fellow festival-goers, capturing the sense of community and celebration at the festival",
+    "stunning woman with flowing curly hair and flower accessories , capturing the essence of festival fashion and individuality",
+    "stunning man as a festival-goer, dancing and enjoying the music in a vibrant crowd, wearing a colorful graphic t-shirt and denim shorts",
+    "stunning woman in a tie-dye jumpsuit and statement accessories , capturing their eclectic and fashionable festival look"
+  ],
+  "total_variations": 20,
+  "has_images": true,
+  "image_count": 20
+}

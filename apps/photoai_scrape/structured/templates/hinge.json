@@ -1,0 +1,26 @@
+{
+  "category": "hinge",
+  "display_name": "Hinge",
+  "type": "general",
+  "style": "casual",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "background",
+    "setting",
+    "photoshoot",
+    "hinge",
+    "photo",
+    "casual"
+  ],
+  "sample_descriptions": [
+    "feminine woman posing near a peaceful lake or calm beach shore",
+    "masculine man cheering on a sports game at a cozy bar",
+    "feminine woman dressed in smart-casual attire, ready for a dinner date",
+    "masculine man lounging in casual clothes, sipping tea on a comfy couch",
+    "masculine man savoring street food at a local food truck event"
+  ],
+  "total_variations": 20,
+  "has_images": true,
+  "image_count": 20
+}

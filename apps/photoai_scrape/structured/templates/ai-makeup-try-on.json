@@ -1,0 +1,33 @@
+{
+  "category": "ai-makeup-try-on",
+  "display_name": "Ai Makeup Try On",
+  "type": "general",
+  "style": "casual",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "on",
+    "try",
+    "makeup",
+    "background",
+    "elegant",
+    "beauty",
+    "photoshoot",
+    "vintage",
+    "model",
+    "photo",
+    "ai",
+    "style",
+    "lighting"
+  ],
+  "sample_descriptions": [
+    "of woman featuring dewy skin, natural makeup look with nude lips and fluttery lashes.",
+    "of woman with heavy smokey eye makeup, fake big eyelashes with lash lift.",
+    "of woman with a bold red lipstick and smokey eye makeup.",
+    "of woman with glittery eye shadow and high-shine gloss, set against a soft, pastel background",
+    "of woman with glossy reflective skin with blush and 3d lipgloss."
+  ],
+  "total_variations": 20,
+  "has_images": true,
+  "image_count": 20
+}

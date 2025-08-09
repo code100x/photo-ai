@@ -1,0 +1,28 @@
+{
+  "category": "valentines-day",
+  "display_name": "Valentines Day",
+  "type": "general",
+  "style": "casual",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "background",
+    "photoshoot",
+    "setting",
+    "day",
+    "valentines",
+    "model",
+    "photo",
+    "lighting"
+  ],
+  "sample_descriptions": [
+    "playful man posing with giant heart decorations, surrounded by roses and festive Valentines lights.",
+    "playful woman posing with giant heart decorations, surrounded by roses and festive Valentines lights.",
+    "playful man posing with giant heart decorations, surrounded by roses and festive Valentines light\",",
+    "playful woman posing with giant heart decorations, surrounded by roses and festive Valentines lig\",",
+    "A woman wearing a cute, pink Valentines Day sweater, holding a heart-shaped balloon in a room filled with romantic decorations."
+  ],
+  "total_variations": 20,
+  "has_images": true,
+  "image_count": 20
+}

@@ -1,0 +1,39 @@
+{
+  "category": "luxury-lifestyle",
+  "display_name": "Luxury Lifestyle",
+  "type": "general",
+  "style": "casual",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "instagram",
+    "pose",
+    "model",
+    "photo",
+    "luxury",
+    "elegant",
+    "stunning",
+    "beautiful",
+    "lifestyle",
+    "bikini",
+    "sophisticated",
+    "lighting",
+    "outfit",
+    "modern",
+    "background",
+    "photoshoot",
+    "setting",
+    "dress",
+    "influencer"
+  ],
+  "sample_descriptions": [
+    "The woman is wearing a white robe with their hair styled in a ponytail , holding a coffee cup in one hand.",
+    "instagram man wearing elegant clothes sitting in private jet cabin, with leather interior, luxurious.",
+    "instagram woman wearing elegant clothes sitting in private jet cabin, with leather interior, luxurious.",
+    "The man is wearing a tailored white suit with sunglasses, polished dress shoes and a stylish suitcase.",
+    "of woman posing confidently, on a private yacht with the sunset in the background."
+  ],
+  "total_variations": 20,
+  "has_images": true,
+  "image_count": 20
+}

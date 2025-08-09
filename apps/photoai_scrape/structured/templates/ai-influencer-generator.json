@@ -1,0 +1,41 @@
+{
+  "category": "ai-influencer-generator",
+  "display_name": "Ai Influencer Generator",
+  "type": "social_media",
+  "style": "trendy",
+  "setting": "studio",
+  "target_audience": "social_media",
+  "keywords": [
+    "instagram",
+    "pose",
+    "model",
+    "photo",
+    "generator",
+    "ai",
+    "luxury",
+    "elegant",
+    "fashion",
+    "casual",
+    "bikini",
+    "chic",
+    "swimsuit",
+    "lighting",
+    "outfit",
+    "modern",
+    "background",
+    "photoshoot",
+    "setting",
+    "dress",
+    "influencer"
+  ],
+  "sample_descriptions": [
+    "Masculine man as a Tinder photo",
+    "Masculine man in solid color swim shorts on the beach, wet hair, swimsuit sports illustrated FHM maxim photos",
+    "Feminine woman as a Tinder photo",
+    "of woman wearing a gray crop top and matching shorts, leaning against a pink suv.",
+    "the woman looks to the right."
+  ],
+  "total_variations": 20,
+  "has_images": true,
+  "image_count": 20
+}

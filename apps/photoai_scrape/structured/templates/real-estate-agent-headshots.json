@@ -1,0 +1,29 @@
+{
+  "category": "real-estate-agent-headshots",
+  "display_name": "Real Estate Agent Headshots",
+  "type": "professional",
+  "style": "formal",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "real",
+    "background",
+    "photoshoot",
+    "estate",
+    "photo",
+    "headshots",
+    "agent",
+    "professional",
+    "lighting"
+  ],
+  "sample_descriptions": [
+    "confident woman, taken in a well-lit studio with a plain backdrop.",
+    "The woman is dressed in a tailored blazer with a crisp blouse and a welcoming smile .",
+    "the womans eyes and engaging smile, creating a perfect headshot for real estate listings and professional profiles.",
+    "confident man, taken in a well-lit studio with a plain backdrop.",
+    "The man is dressed in a sharp suit with a neat tie and a confident expression."
+  ],
+  "total_variations": 11,
+  "has_images": true,
+  "image_count": 20
+}

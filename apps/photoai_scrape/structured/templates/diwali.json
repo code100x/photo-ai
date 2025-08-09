@@ -1,0 +1,28 @@
+{
+  "category": "diwali",
+  "display_name": "Diwali",
+  "type": "general",
+  "style": "casual",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "outfit",
+    "background",
+    "photoshoot",
+    "setting",
+    "diwali",
+    "dress",
+    "photo",
+    "lighting"
+  ],
+  "sample_descriptions": [
+    "A man holding a thali plate with diyas, wearing ethnic attire, and smiling against a backdrop of decorative lights and marigold garlands.",
+    "A man lighting sparklers outdoors in a vibrant setting with Diwali decorations like string lights and lanterns.",
+    "A woman wearing a traditional Indian outfit like a sari or kurta, standing beside a rangoli made of colorful flowers and lit diyas, with a festive backdrop.",
+    "a man posing around a decorated puja area, with candles, diyas, and traditional Indian sweets on display.",
+    "A man wearing a traditional Indian outfit like a sari or kurta, standing beside a rangoli made of colorful flowers and lit diyas, with a festive backdrop."
+  ],
+  "total_variations": 20,
+  "has_images": true,
+  "image_count": 20
+}

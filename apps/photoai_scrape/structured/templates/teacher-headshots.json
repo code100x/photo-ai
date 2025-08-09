@@ -1,0 +1,27 @@
+{
+  "category": "teacher-headshots",
+  "display_name": "Teacher Headshots",
+  "type": "professional",
+  "style": "formal",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "background",
+    "photoshoot",
+    "photo",
+    "teacher",
+    "headshots",
+    "professional",
+    "lighting"
+  ],
+  "sample_descriptions": [
+    "friendly man, taken in a well-lit studio with a plain backdrop.",
+    "The man is dressed in a neat, collared shirt with a welcoming expression.",
+    "the mans eyes and genuine smile, creating a perfect headshot for school websites and professional profiles.",
+    "friendly woman, taken in a well-lit studio with a plain backdrop.",
+    "The woman is dressed in a smart, professional blouse with natural makeup and a warm smile ."
+  ],
+  "total_variations": 10,
+  "has_images": true,
+  "image_count": 20
+}

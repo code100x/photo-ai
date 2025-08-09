@@ -1,0 +1,29 @@
+{
+  "category": "retro-70s",
+  "display_name": "Retro 70S",
+  "type": "vintage",
+  "style": "retro",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "70s",
+    "background",
+    "retro",
+    "photoshoot",
+    "vintage",
+    "dress",
+    "photo",
+    "fashion",
+    "lighting"
+  ],
+  "sample_descriptions": [
+    "the woman is dressed in 1970s fashion, wearing a colorful psychedelic shirt and bell-bottom jeans, evoking a sense of groovy nostalgia.",
+    "the man is dressed in 1970s fashion, wearing a colorful psychedelic shirt and bell-bottom jeans, evoking a sense of groovy nostalgia.",
+    "the woman is dressed in 1970s fashion, wearing a colorful \",",
+    "the man is dressed in 1970s fashion, wearing a colorful psyc\",",
+    "Woman sitting at a 70s themed desk setup."
+  ],
+  "total_variations": 20,
+  "has_images": true,
+  "image_count": 20
+}

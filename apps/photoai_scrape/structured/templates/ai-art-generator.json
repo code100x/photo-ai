@@ -1,0 +1,39 @@
+{
+  "category": "ai-art-generator",
+  "display_name": "Ai Art Generator",
+  "type": "general",
+  "style": "casual",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "art",
+    "pose",
+    "model",
+    "photo",
+    "generator",
+    "ai",
+    "formal",
+    "elegant",
+    "aesthetic",
+    "style",
+    "lighting",
+    "outfit",
+    "modern",
+    "background",
+    "photoshoot",
+    "setting",
+    "dress",
+    "portrait",
+    "professional"
+  ],
+  "sample_descriptions": [
+    "of man as a contemporary art piece.",
+    "of woman as a cartoon.",
+    "of woman as a mixed media artwork.",
+    "of woman as a digital illustration.",
+    "of man as a digital painting."
+  ],
+  "total_variations": 20,
+  "has_images": true,
+  "image_count": 20
+}

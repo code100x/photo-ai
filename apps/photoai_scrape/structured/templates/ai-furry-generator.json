@@ -1,0 +1,33 @@
+{
+  "category": "ai-furry-generator",
+  "display_name": "Ai Furry Generator",
+  "type": "general",
+  "style": "casual",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "outfit",
+    "modern",
+    "background",
+    "elegant",
+    "photoshoot",
+    "furry",
+    "photo",
+    "trendy",
+    "generator",
+    "beautiful",
+    "ai",
+    "style",
+    "casual"
+  ],
+  "sample_descriptions": [
+    "of woman with graceful doe features, brown spotted fur, and gentle expression , wearing nature-inspired clothing, serene expression, detailed digital furry art style, earth tones",
+    "of man with strong husky features, thick fur markings, and alert ears, wearing cozy winter clothing, cheerful expression, detailed digital furry art style, cool colors",
+    "of man with handsome fox features, orange and white fur, and pointed fox ears, wearing trendy streetwear, playful expression, detailed digital furry art style",
+    "of man with handsome rabbit features, fluffy fur, and upright ears, wearing colorful casual wear, happy expression, detailed digital furry art style, pastel colors",
+    "of man with masculine features, rugged fur, and prominent wolf ears, wearing casual modern clothing, friendly expression, detailed digital furry art style, vibrant colors"
+  ],
+  "total_variations": 20,
+  "has_images": true,
+  "image_count": 20
+}

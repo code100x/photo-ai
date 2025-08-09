@@ -1,0 +1,37 @@
+{
+  "category": "celebrity",
+  "display_name": "Celebrity",
+  "type": "general",
+  "style": "casual",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "outfit",
+    "bikini",
+    "celebrity",
+    "luxury",
+    "background",
+    "elegant",
+    "photoshoot",
+    "setting",
+    "dress",
+    "stunning",
+    "photo",
+    "trendy",
+    "fashion",
+    "chic",
+    "influencer",
+    "casual",
+    "lighting"
+  ],
+  "sample_descriptions": [
+    "The woman is wearing an elegant high-end coat over a stylish dress with statement heels .",
+    "watching mans walk the runway.",
+    "The man is wearing a tailored blazer with high-end sunglasses.",
+    "The woman is wearing a sleek sports outfit with custom team branding .",
+    "The woman is dressed in a chic, tailored jumpsuit with elegant heels ."
+  ],
+  "total_variations": 20,
+  "has_images": true,
+  "image_count": 20
+}

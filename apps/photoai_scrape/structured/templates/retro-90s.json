@@ -1,0 +1,29 @@
+{
+  "category": "retro-90s",
+  "display_name": "Retro 90S",
+  "type": "vintage",
+  "style": "retro",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "90s",
+    "background",
+    "retro",
+    "photoshoot",
+    "vintage",
+    "dress",
+    "photo",
+    "fashion",
+    "lighting"
+  ],
+  "sample_descriptions": [
+    "the woman is dressed in 1990s fashion, wearing a colorful patterned sweater and high-waisted ripped blue jeans, evoking a sense of nostalgia.",
+    "the man is dressed in 1990s fashion, wearing a colorful patterned sweater and high-waisted ripped blue jeans, evoking a sense of nostalgia.",
+    "the woman is dressed in 1990s fashion, wearing a color\",",
+    "the man is dressed in 1990s fashion, wearing a colorful \",",
+    "Woman in a typical 90s rec room, wearing a denim jacket covered in patches with leather pants , playing with a Game Boy, boom box playing in background, milk crate full of vinyl records and CDs, retro arcade cabinet visible"
+  ],
+  "total_variations": 20,
+  "has_images": true,
+  "image_count": 20
+}

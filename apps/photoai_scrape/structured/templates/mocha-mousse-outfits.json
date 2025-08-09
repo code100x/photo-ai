@@ -1,0 +1,34 @@
+{
+  "category": "mocha-mousse-outfits",
+  "display_name": "Mocha Mousse Outfits",
+  "type": "general",
+  "style": "casual",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "luxury",
+    "background",
+    "elegant",
+    "photoshoot",
+    "mousse",
+    "dress",
+    "sophisticated",
+    "photo",
+    "outfits",
+    "aesthetic",
+    "mocha",
+    "professional",
+    "style",
+    "lighting"
+  ],
+  "sample_descriptions": [
+    "Woman in caramel cashmere sweater with brown silk skirt , premium materials, rich earth tone palette, elegant composition",
+    "Woman in brown leather boots, tan sweater, and chocolate accessories , layered earth tones, sophisticated autumn style",
+    "Woman wearing chocolate brown bodysuit with caramel blazer , monochromatic brown styling, luxurious textures, professional lighting",
+    "Woman wearing mocha brown knit set with gold jewelry , cozy luxury aesthetic, rich brown textures, warm studio lighting",
+    "Woman in flowing caramel midi dress with brown leather accessories , autumn-inspired palette, elegant earth tones, golden hour lighting"
+  ],
+  "total_variations": 20,
+  "has_images": true,
+  "image_count": 20
+}

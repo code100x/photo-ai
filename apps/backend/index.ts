@@ -29,6 +29,13 @@ import filesRoutes from "./routes/files.routes";
 import projectsRoutes from "./routes/projects.routes";
 import photopacksRoutes from "./routes/photopacks.routes";
 import videoRoutes from "./routes/video.routes";
+import textToVideoRoutes from "./routes/text-to-video.routes";
+import templatesRoutes from "./routes/templates.routes";
+import professionalRoutes from "./routes/professional.routes";
+import uploadRoutes from "./routes/upload.routes";
+
+// Import FAL AI Poller
+const { poller } = require("./fal-ai-poller.js");
 
 const IMAGE_GEN_CREDITS = 1;
 const TRAIN_MODEL_CREDITS = 20;
@@ -929,6 +936,10 @@ app.use("/api/files", filesRoutes);
 app.use("/api/projects", projectsRoutes);
 app.use("/api/photopacks", photopacksRoutes);
 app.use("/api/video", videoRoutes);
+app.use("/api/text-to-video", textToVideoRoutes);
+app.use("/api/templates", templatesRoutes);
+app.use("/api/professional", professionalRoutes);
+app.use("/api/upload", uploadRoutes);
 
 // Global error handler to prevent crashes
 process.on('uncaughtException', (error) => {
@@ -942,6 +953,37 @@ process.on('unhandledRejection', (reason, promise) => {
   // Don't crash the server, just log the error
 });
 
-app.listen(PORT, () => {
+// Graceful shutdown handling
+process.on('SIGINT', async () => {
+  console.log('\nReceived SIGINT. Gracefully shutting down...');
+  try {
+    await poller.stop();
+    console.log('FAL AI Poller stopped');
+  } catch (error) {
+    console.error('Error stopping FAL AI Poller:', error);
+  }
+  process.exit(0);
+});
+
+process.on('SIGTERM', async () => {
+  console.log('\nReceived SIGTERM. Gracefully shutting down...');
+  try {
+    await poller.stop();
+    console.log('FAL AI Poller stopped');
+  } catch (error) {
+    console.error('Error stopping FAL AI Poller:', error);
+  }
+  process.exit(0);
+});
+
+app.listen(PORT, async () => {
   console.log(`Server is running on port ${PORT}`);
+  
+  // Start FAL AI Poller
+  try {
+    await poller.start();
+    console.log('FAL AI Poller started successfully');
+  } catch (error) {
+    console.error('Failed to start FAL AI Poller:', error);
+  }
 });

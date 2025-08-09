@@ -1,0 +1,30 @@
+{
+  "category": "dubai-ecom-bro",
+  "display_name": "Dubai Ecom Bro",
+  "type": "general",
+  "style": "casual",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "bikini",
+    "dubai",
+    "luxury",
+    "background",
+    "photoshoot",
+    "bro",
+    "ecom",
+    "photo",
+    "beautiful",
+    "casual"
+  ],
+  "sample_descriptions": [
+    "muscular man doing a presentation showing a chart of money going up",
+    "muscular man sitting by an infinity pool at night in Dubai, smoking a cigar, city skyline behind him",
+    "muscular man on a private jet sipping whiskey, showing off a luxury watch and looking serious",
+    "muscular man wearing gold chains and sunglasses walking past luxury cars in slow motion",
+    "muscular man with a tight fitting white open shirt in a luxury rooftop bar in Dubai at night drinking whiskey and smoking cigars with beautiful women in black leather Bikini and heels"
+  ],
+  "total_variations": 20,
+  "has_images": true,
+  "image_count": 20
+}

@@ -1,0 +1,30 @@
+{
+  "category": "virtual-try-on-clothes",
+  "display_name": "Virtual Try On Clothes",
+  "type": "general",
+  "style": "casual",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "outfit",
+    "virtual",
+    "on",
+    "try",
+    "background",
+    "photoshoot",
+    "dress",
+    "photo",
+    "fashion",
+    "clothes"
+  ],
+  "sample_descriptions": [
+    "Woman wearing white cropped blouse and denim jeans in try on fashion shoot for Zara Shein HM",
+    "Woman wearing crop top and denim shorts in try on fashion shoot for Zara Shein HM",
+    "Woman wearing cropped cream hoodie in try on fashion shoot for Zara Shein HM",
+    "Woman wearing navy colopink pants suit in try on fashion shoot for Zara Shein HM",
+    "Woman wearing crop top and short pleated skirt in try on fashion shoot for Zara Shein HM"
+  ],
+  "total_variations": 20,
+  "has_images": true,
+  "image_count": 20
+}

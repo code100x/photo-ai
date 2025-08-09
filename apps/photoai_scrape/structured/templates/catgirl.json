@@ -1,0 +1,32 @@
+{
+  "category": "catgirl",
+  "display_name": "Catgirl",
+  "type": "general",
+  "style": "casual",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "outfit",
+    "background",
+    "elegant",
+    "photoshoot",
+    "pose",
+    "catgirl",
+    "model",
+    "portrait",
+    "photo",
+    "fashion",
+    "aesthetic",
+    "lighting"
+  ],
+  "sample_descriptions": [
+    "Catgirl woman editorial shoot.",
+    "The person appears to be sticking out their tongue in a playful or edgy expression.",
+    "of woman as a Catgirl with soft makeup.",
+    "woman editorial shoot.",
+    "Woman with long hair, styled in a dramatic and voluminous way."
+  ],
+  "total_variations": 8,
+  "has_images": true,
+  "image_count": 20
+}

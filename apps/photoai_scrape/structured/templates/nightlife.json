@@ -1,0 +1,28 @@
+{
+  "category": "nightlife",
+  "display_name": "Nightlife",
+  "type": "general",
+  "style": "casual",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "nightlife",
+    "luxury",
+    "background",
+    "instagram",
+    "photoshoot",
+    "dress",
+    "photo",
+    "casual"
+  ],
+  "sample_descriptions": [
+    "A woman wearing silk floral skin tight bodycon dress in night club, instagram photo, instagram, hourglass figure,",
+    "A man wearing silk floral swim shorts in night club, instagram photo, instagram, , fit body",
+    "A woman wearing silk floral skin tight bodycon dress in night club, instagram photo, instagram, hou\",",
+    "A woman wearing silk floral skin tight bodycon dress in night club, instagram photo, instagram, hourglass figure,\",",
+    "A man wearing silk floral swim shorts in night club, instagram photo, instagram, , fit body\","
+  ],
+  "total_variations": 20,
+  "has_images": true,
+  "image_count": 20
+}

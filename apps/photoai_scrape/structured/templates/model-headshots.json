@@ -1,0 +1,28 @@
+{
+  "category": "model-headshots",
+  "display_name": "Model Headshots",
+  "type": "professional",
+  "style": "formal",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "background",
+    "photoshoot",
+    "model",
+    "photo",
+    "headshots",
+    "fashion",
+    "professional",
+    "lighting"
+  ],
+  "sample_descriptions": [
+    "photography woman headshot of a confident woman, taken in a well-lit studio with a clean, neutral backdrop.",
+    "The woman is dressed in a sleek, minimal black tank top with natural makeup and loose, effortless waves , ensuring a polished yet natural look.",
+    "the woman’s bone structure, skin texture, and striking features.",
+    "the woman\\s eyes and subtle expression, creating the perfect headshot for agency submissions, portfolio updates, and professional branding in fashion and commercial womaning.",
+    "photography man headshot of a confident man, taken in a well-lit studio with a clean, neutral backdrop."
+  ],
+  "total_variations": 19,
+  "has_images": true,
+  "image_count": 20
+}

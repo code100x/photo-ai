@@ -1,0 +1,34 @@
+{
+  "category": "santorini-summer",
+  "display_name": "Santorini Summer",
+  "type": "general",
+  "style": "casual",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "outfit",
+    "santorini",
+    "luxury",
+    "background",
+    "summer",
+    "elegant",
+    "photoshoot",
+    "dress",
+    "sophisticated",
+    "photo",
+    "trendy",
+    "chic",
+    "casual",
+    "lighting"
+  ],
+  "sample_descriptions": [
+    "Woman in front of blue-domed churches in Oia, wearing a flowing white maxi dress with blue accessories , brilliant sunshine and Aegean Sea in background",
+    "Woman dining at a cliffside restaurant, wearing an elegant white evening dress with gold jewelry , candlelit tables with caldera views",
+    "Woman at Perissa Black Beach, wearing a trendy beach outfit with colorful accessories , black volcanic sand and beach umbrellas",
+    "Woman walking down the white steps of Fira, wearing a breezy summer dress with sandals , whitewashed buildings and blue sea views",
+    "Woman at a boutique hotel terrace, wearing a chic resort outfit with designer sunglasses , private jacuzzi and caldera panorama"
+  ],
+  "total_variations": 20,
+  "has_images": true,
+  "image_count": 20
+}

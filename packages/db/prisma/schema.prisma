@@ -156,19 +156,58 @@ model UserProject {
   @@index([userId])
 }
 
+model UserTemplate {
+  id           String   @id @default(uuid())
+  userId       String
+  title        String
+  templateData Json
+  layers       Json
+  thumbnail    String?  // Base64 encoded thumbnail image
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  @@index([userId])
+}
+
 model VideoJob {
-  id        String         @id
-  userId    String
-  requestId String         @unique
-  prompt    String
-  duration  Int
-  style     String
-  quality   String
-  status    VideoJobStatus @default(pending)
-  videoUrl  String?
-  error     String?
-  createdAt DateTime       @default(now())
-  updatedAt DateTime
+  id               String         @id
+  userId           String
+  requestId        String         @unique
+  image_url        String         @default("")
+  motion_bucket_id Int            @default(127)
+  cond_aug         Float          @default(0.02)
+  fps              Int            @default(25)
+  seed             Int?
+  prompt           String?        // Keep old field for backwards compatibility
+  duration         Int?           // Keep old field for backwards compatibility
+  style            String?        // Keep old field for backwards compatibility
+  quality          String?        // Keep old field for backwards compatibility
+  status           VideoJobStatus @default(pending)
+  videoUrl         String?
+  error            String?
+  createdAt        DateTime       @default(now())
+  updatedAt        DateTime
+
+  @@index([requestId])
+  @@index([userId])
+}
+
+model TextToVideoJob {
+  id               String         @id
+  userId           String
+  requestId        String         @unique
+  prompt           String
+  negative_prompt  String?
+  num_frames       Int            @default(81)
+  frames_per_second Int           @default(16)
+  resolution       String         @default("720p")
+  aspect_ratio     String         @default("16:9")
+  seed             Int?
+  status           VideoJobStatus @default(pending)
+  videoUrl         String?
+  error            String?
+  createdAt        DateTime       @default(now())
+  updatedAt        DateTime
 
   @@index([requestId])
   @@index([userId])
@@ -227,6 +266,7 @@ enum ProjectType {
   photo_pack
   video_generation
   canvas_edit
+  template_creation
 }
 
 enum VideoJobStatus {
@@ -234,4 +274,171 @@ enum VideoJobStatus {
   processing
   completed
   failed
+}
+
+enum ProfessionalGenerationStatus {
+  pending
+  processing
+  completed
+  failed
+}
+
+model UserProfessionalProfile {
+  id                    String   @id @default(uuid())
+  userId                String   @unique
+  
+  // Personal Details
+  name                  String
+  email                 String
+  age                   String
+  gender                String
+  height                String
+  
+  // Physical Characteristics
+  eyeColor              String
+  hairColor             String
+  skinTone              String
+  bodyType              String
+  ethnicity             String
+  
+  // Professional Details
+  industry              String
+  jobTitle              String
+  experienceLevel       String
+  dresscode             String
+  
+  // Photo Preferences
+  photoStyle            String
+  backgroundPreference  String
+  lightingPreference    String
+  posePreference        String
+  
+  // Accessories & Style
+  glasses               Boolean
+  facialHair            String
+  accessories           String[]  @default([])
+  clothingStyle         String[]  @default([])
+  
+  // Additional Options
+  hijab                 Boolean?  @default(false)
+  tattoos               Boolean?  @default(false)
+  piercings             Boolean?  @default(false)
+  
+  // Special Requirements
+  specialRequirements   String?
+  brandColors           String[]  @default([])
+  logoPlacement         String?
+  
+  createdAt             DateTime @default(now())
+  updatedAt             DateTime @updatedAt
+  
+  @@index([userId])
+}
+
+model ProfessionalGenerationJob {
+  id               String                      @id @default(uuid())
+  userId           String
+  templateId       String
+  profileData      Json
+  numberOfImages   Int
+  quality          String
+  uploadedPhotos   String[]  @default([])
+  status           ProfessionalGenerationStatus @default(pending)
+  progress         Int       @default(0)
+  generatedImages  String[]  @default([])
+  error            String?
+  createdAt        DateTime  @default(now())
+  completedAt      DateTime?
+  
+  @@index([userId])
+  @@index([status])
+}
+
+model IdeaSubmission {
+  id          String     @id @default(uuid())
+  userId      String?    // Optional - allow anonymous submissions
+  userName    String?    // For anonymous submissions
+  userEmail   String?    // Contact info for anonymous submissions
+  title       String
+  description String
+  category    String?
+  status      IdeaStatus @default(PENDING)
+  priority    Int        @default(0)
+  tags        String[]   @default([])
+  adminNotes  String?    // Admin internal notes
+  upvotes     Int        @default(0)
+  downvotes   Int        @default(0)
+  createdAt   DateTime   @default(now())
+  updatedAt   DateTime   @updatedAt
+  
+  // Relations
+  comments    IdeaComment[]
+  votes       IdeaVote[]
+  
+  @@index([status])
+  @@index([category])
+  @@index([createdAt])
+  @@index([priority])
+  @@index([userId])
+}
+
+model IdeaComment {
+  id               String         @id @default(uuid())
+  ideaId           String
+  userId           String?
+  userName         String?        // For anonymous comments
+  content          String
+  isAdminComment   Boolean        @default(false)
+  createdAt        DateTime       @default(now())
+  updatedAt        DateTime       @updatedAt
+  
+  // Relations
+  idea             IdeaSubmission @relation(fields: [ideaId], references: [id], onDelete: Cascade)
+  
+  @@index([ideaId])
+  @@index([userId])
+  @@index([createdAt])
+}
+
+model IdeaVote {
+  id        String         @id @default(uuid())
+  ideaId    String
+  userId    String
+  voteType  VoteType
+  createdAt DateTime       @default(now())
+  
+  // Relations
+  idea      IdeaSubmission @relation(fields: [ideaId], references: [id], onDelete: Cascade)
+  
+  @@unique([ideaId, userId]) // One vote per user per idea
+  @@index([ideaId])
+  @@index([userId])
+}
+
+model IdeaCategory {
+  id          String   @id @default(uuid())
+  name        String   @unique
+  description String?
+  color       String?  // Hex color for UI
+  icon        String?  // Icon name or URL
+  isActive    Boolean  @default(true)
+  sortOrder   Int      @default(0)
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+  
+  @@index([isActive])
+  @@index([sortOrder])
+}
+
+enum IdeaStatus {
+  PENDING
+  APPROVED
+  REJECTED
+  IMPLEMENTED
+  ARCHIVED
+}
+
+enum VoteType {
+  UPVOTE
+  DOWNVOTE
 }

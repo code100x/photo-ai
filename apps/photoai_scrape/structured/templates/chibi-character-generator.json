@@ -1,0 +1,33 @@
+{
+  "category": "chibi-character-generator",
+  "display_name": "Chibi Character Generator",
+  "type": "general",
+  "style": "casual",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "chibi",
+    "outfit",
+    "background",
+    "photoshoot",
+    "setting",
+    "pose",
+    "character",
+    "dress",
+    "photo",
+    "trendy",
+    "generator",
+    "style",
+    "casual"
+  ],
+  "sample_descriptions": [
+    "The woman as a chibi samurai, holding a tiny katana, wearing a colorful kimono with floral patterns and a big bow .",
+    "The woman as a chibi streetwear character, wearing an oversized hoodie, sneakers, and a cute cap .",
+    "The woman as a chibi elf with pointy ears and glowing tattoos, dressed in a leafy dress with flower crown .",
+    "The woman as a chibi fantasy warrior, dressed in a magical sorceress robe with floating orbs .",
+    "The woman as a chibi character standing on a peaceful Japanese street during cherry blossom season, wearing a pastel school uniform with a big bow and wavy hair ."
+  ],
+  "total_variations": 20,
+  "has_images": true,
+  "image_count": 20
+}

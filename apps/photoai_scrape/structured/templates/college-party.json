@@ -1,0 +1,28 @@
+{
+  "category": "college-party",
+  "display_name": "College Party",
+  "type": "general",
+  "style": "casual",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "party",
+    "background",
+    "photoshoot",
+    "pose",
+    "vintage",
+    "college",
+    "dress",
+    "photo"
+  ],
+  "sample_descriptions": [
+    "woman in a crowded kitchen, people talking and laughing around.",
+    "woman sprawled on a couch with snacks and empty bottles.",
+    "woman sitting on the floor with friends, snacks and drinks around.",
+    "woman in a kitchen with friends making midnight snacks.",
+    "woman in a hallway with party streamers and balloons."
+  ],
+  "total_variations": 20,
+  "has_images": true,
+  "image_count": 20
+}

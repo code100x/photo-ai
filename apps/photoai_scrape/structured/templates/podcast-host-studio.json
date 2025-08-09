@@ -1,0 +1,34 @@
+{
+  "category": "podcast-host-studio",
+  "display_name": "Podcast Host Studio",
+  "type": "general",
+  "style": "casual",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "outfit",
+    "studio",
+    "modern",
+    "host",
+    "background",
+    "elegant",
+    "photoshoot",
+    "podcast",
+    "photo",
+    "trendy",
+    "aesthetic",
+    "professional",
+    "casual",
+    "lighting"
+  ],
+  "sample_descriptions": [
+    "Woman recording podcast, wearing comfortable sweater , large microphone in front, soundproofing panels in background, professional studio setup, engaging expression",
+    "Woman as podcast interviewer, wearing professional blouse , leaning toward microphone, notepad visible, intimate conversation setup, warm lighting",
+    "Woman recording solo podcast, wearing trendy top , dynamic arm microphone, laptop and notes visible, energetic expression, modern studio environment",
+    "Woman as podcast co-host, wearing smart casual outfit , sharing microphone space, collaborative setup, warm studio atmosphere, friendly interaction",
+    "Woman doing video podcast, wearing camera-ready outfit , ring light and camera visible, dual setup for audio and video, modern creator space"
+  ],
+  "total_variations": 20,
+  "has_images": true,
+  "image_count": 20
+}

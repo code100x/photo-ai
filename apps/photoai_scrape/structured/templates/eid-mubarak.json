@@ -1,0 +1,33 @@
+{
+  "category": "eid-mubarak",
+  "display_name": "Eid Mubarak",
+  "type": "general",
+  "style": "casual",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "outfit",
+    "mubarak",
+    "modern",
+    "background",
+    "photoshoot",
+    "formal",
+    "pose",
+    "eid",
+    "stunning",
+    "photo",
+    "fashion",
+    "beautiful",
+    "lighting"
+  ],
+  "sample_descriptions": [
+    "stunning man in contemporary modest fashion with traditional touches, capturing their festive look against a backdrop of Islamic geometric patterns and Eid decorations",
+    "stunning man in traditional Eid attire, embodying the joy and gratitude of the holiday",
+    "stunning woman in a modern modest outfit with traditional elements , capturing their festive look against a backdrop of Islamic geometric patterns and Eid decorations",
+    "stunning woman surrounded by beautiful Eid decorations and candles , capturing the sense of joy and family connection during the holiday",
+    "stunning woman in a festive modest outfit for Eid celebrations , embodying the joy and gratitude of the holiday"
+  ],
+  "total_variations": 20,
+  "has_images": true,
+  "image_count": 20
+}

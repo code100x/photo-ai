@@ -1,0 +1,30 @@
+{
+  "category": "boudoir",
+  "display_name": "Boudoir",
+  "type": "general",
+  "style": "casual",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "outfit",
+    "luxury",
+    "background",
+    "beauty",
+    "photoshoot",
+    "dress",
+    "photo",
+    "fashion",
+    "beautiful",
+    "boudoir"
+  ],
+  "sample_descriptions": [
+    "sexy woman photo, goddess, woman body, maxim magazine cover, full body maxim set, attractive feminine, female beauty , boudoir photography",
+    "sexy woman photo, woman body, maxim magazine cover, full body maxim set, sfw, laica chrose, one blonde, attractive feminine curves, female beauty, lingerie shoot",
+    "sexy woman in a captivating bra and panty set with a garter, posed in front of a fireplace",
+    "sexy woman wearing a silk robe and matching lingerie set, posing elegantly on a chaise lounge",
+    "fashion woman body, pvc latex lingerie woman, in lingerie, by Jerry Weiss, shiny plastic lingerie"
+  ],
+  "total_variations": 20,
+  "has_images": true,
+  "image_count": 20
+}

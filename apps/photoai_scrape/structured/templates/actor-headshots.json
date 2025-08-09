@@ -1,0 +1,28 @@
+{
+  "category": "actor-headshots",
+  "display_name": "Actor Headshots",
+  "type": "professional",
+  "style": "formal",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "background",
+    "actor",
+    "elegant",
+    "photoshoot",
+    "photo",
+    "headshots",
+    "professional",
+    "lighting"
+  ],
+  "sample_descriptions": [
+    "confident man, taken in a well-lit studio with a plain backdrop.",
+    "The man is dressed in a fitted dark-colored shirt with neatly styled hair.",
+    "the mans eyes and subtle smile, creating a perfect headshot for auditions and casting calls.",
+    "confident woman, taken in a well-lit studio with a plain backdrop.",
+    "The woman is dressed in a simple, elegant black top with natural makeup and soft curls ."
+  ],
+  "total_variations": 10,
+  "has_images": true,
+  "image_count": 20
+}

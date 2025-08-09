@@ -1,0 +1,28 @@
+{
+  "category": "life-coach-headshots",
+  "display_name": "Life Coach Headshots",
+  "type": "professional",
+  "style": "formal",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "coach",
+    "background",
+    "photoshoot",
+    "photo",
+    "headshots",
+    "professional",
+    "life",
+    "lighting"
+  ],
+  "sample_descriptions": [
+    "inspiring woman, taken in a well-lit studio with a plain backdrop.",
+    "The woman is dressed in a soft, professional blouse with natural makeup and a confident smile .",
+    "the womans eyes and uplifting smile, creating a perfect headshot for coaching practices and professional profiles.",
+    "inspiring man, taken in a well-lit studio with a plain backdrop.",
+    "The man is dressed in a neat, light-colored shirt with a motivational expression."
+  ],
+  "total_variations": 11,
+  "has_images": true,
+  "image_count": 20
+}

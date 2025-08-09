@@ -1,0 +1,36 @@
+{
+  "category": "born-in-the-usa",
+  "display_name": "Born In The Usa",
+  "type": "general",
+  "style": "casual",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "born",
+    "outfit",
+    "bikini",
+    "modern",
+    "background",
+    "photoshoot",
+    "pose",
+    "vintage",
+    "dress",
+    "usa",
+    "photo",
+    "in",
+    "beautiful",
+    "the",
+    "casual",
+    "lighting"
+  ],
+  "sample_descriptions": [
+    "Woman on a beautiful beach in Hawaii, wearing a stars and stripes bikini with sequins , with a lei of red, white and blue flowers around her neck, American flag planted proudly in the sand, crystal blue waters in the background",
+    "Woman in Washington DC during cherry blossom season, wearing a flowing white dress with bold red and blue star accessories , holding a small American flag, the Washington Monument and Capitol building creating a picturesque patriotic backdrop",
+    "Woman on a mechanical bull wearing a stars and stripes bikini and red cowboy boots.",
+    "Woman in Times Square at night, surrounded by the iconic neon lights, wearing a glamorous sequined dress in bold red, white, and blue with star patterns , waving a large American flag, the bustling energy of New York City creating an electric patriotic atmosphere",
+    "Woman in a rustic barn in Americas heartland, wearing a stars and stripes dress with cowboy boots , standing beneath hanging American flags, golden wheat fields visible through the open doors, embodying rural American pride"
+  ],
+  "total_variations": 20,
+  "has_images": true,
+  "image_count": 20
+}

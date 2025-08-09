@@ -1,0 +1,30 @@
+{
+  "category": "instagram",
+  "display_name": "Instagram",
+  "type": "social_media",
+  "style": "trendy",
+  "setting": "studio",
+  "target_audience": "social_media",
+  "keywords": [
+    "outfit",
+    "bikini",
+    "luxury",
+    "background",
+    "instagram",
+    "photoshoot",
+    "dress",
+    "photo",
+    "trendy",
+    "beautiful"
+  ],
+  "sample_descriptions": [
+    "very man, in front of luxury villa, black shorts, sexy, beautiful, man",
+    "very woman, in front of luxury villa, black yoga shorts , sexy, beautiful, woman",
+    "very man, in front of luxury villa, black shorts, sexy, beautiful, man\",",
+    "very woman, in front of luxury villa, black yoga shorts , sexy, beautiful, woman\",",
+    "A man wearing shirt and shorts in luxury villa living room, instagram photo, instagram, fit body"
+  ],
+  "total_variations": 20,
+  "has_images": true,
+  "image_count": 20
+}

@@ -1,0 +1,29 @@
+{
+  "category": "comedian-headshots",
+  "display_name": "Comedian Headshots",
+  "type": "professional",
+  "style": "formal",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "comedian",
+    "modern",
+    "background",
+    "photoshoot",
+    "photo",
+    "headshots",
+    "professional",
+    "casual",
+    "lighting"
+  ],
+  "sample_descriptions": [
+    "The man is dressed in a fitted button-up shirt or a casual jacket with neatly styled hair, ensuring a polished yet approachable look.",
+    "the man’s expressive face, charisma, and subtle comedic charm.",
+    "The woman is dressed in a stylish yet playful fitted top with natural makeup and a confident smile , ensuring a polished yet approachable look.",
+    "the woman’s expressive face, charisma, and subtle comedic charm.",
+    "The man is dressed in a modern fitted casual jacket or blazer, styled effortlessly for a relatable yet polished look."
+  ],
+  "total_variations": 12,
+  "has_images": true,
+  "image_count": 20
+}

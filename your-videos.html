@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Generated Videos - Ready to Download</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+        }
+        
+        .header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+        
+        .header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+        
+        .videos-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
+            gap: 30px;
+            padding: 40px;
+        }
+        
+        .video-card {
+            border: 1px solid #e1e5e9;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .video-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+        }
+        
+        .video-header {
+            padding: 20px;
+            background: #f8f9fa;
+            border-bottom: 1px solid #e1e5e9;
+        }
+        
+        .status-badge {
+            display: inline-block;
+            padding: 4px 12px;
+            background: #28a745;
+            color: white;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+        
+        .video-title {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: #333;
+            line-height: 1.4;
+        }
+        
+        .video-content {
+            padding: 20px;
+        }
+        
+        .video-player {
+            width: 100%;
+            border-radius: 10px;
+            margin-bottom: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        .video-info {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 15px;
+            font-size: 0.9rem;
+            color: #666;
+        }
+        
+        .download-btn {
+            width: 100%;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 8px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: opacity 0.3s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+        }
+        
+        .download-btn:hover {
+            opacity: 0.9;
+        }
+        
+        .direct-link {
+            margin-top: 10px;
+            font-size: 0.8rem;
+            color: #666;
+            word-break: break-all;
+        }
+        
+        .direct-link a {
+            color: #667eea;
+            text-decoration: none;
+        }
+        
+        .direct-link a:hover {
+            text-decoration: underline;
+        }
+        
+        .footer {
+            text-align: center;
+            padding: 30px 20px;
+            background: #f8f9fa;
+            color: #666;
+        }
+        
+        .footer a {
+            color: #667eea;
+            text-decoration: none;
+        }
+        
+        .footer a:hover {
+            text-decoration: underline;
+        }
+        
+        .error-message {
+            background: #fff3cd;
+            border: 1px solid #ffeaa7;
+            color: #856404;
+            padding: 10px;
+            border-radius: 8px;
+            margin-top: 10px;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🎬 Your Generated Videos</h1>
+            <p>View and download your completed AI video generations</p>
+        </div>
+        
+        <div class="videos-grid">
+            <!-- Video 1: Text-to-Video -->
+            <div class="video-card">
+                <div class="video-header">
+                    <div class="status-badge">✅ Completed</div>
+                    <div class="video-title">Energetic Concrete Dreams (Remix) - Danceable Afropop</div>
+                </div>
+                <div class="video-content">
+                    <video 
+                        class="video-player" 
+                        controls 
+                        poster=""
+                        preload="metadata"
+                        onError="handleVideoError(this)"
+                    >
+                        <source src="https://v3.fal.media/files/zebra/LcHQK0kI0E7708T8q7BJI_output.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                    
+                    <div class="video-info">
+                        <span>📐 480p • 1:1</span>
+                        <span>⏱️ 5.1s (81 frames @ 16fps)</span>
+                    </div>
+                    
+                    <button class="download-btn" onclick="downloadVideo('https://v3.fal.media/files/zebra/LcHQK0kI0E7708T8q7BJI_output.mp4', 'Energetic_Concrete_Dreams_Remix')">
+                        ⬇️ Download Video
+                    </button>
+                    
+                    <div class="direct-link">
+                        Direct URL: <a href="https://v3.fal.media/files/zebra/LcHQK0kI0E7708T8q7BJI_output.mp4" target="_blank">https://v3.fal.media/files/zebra/LcHQK0kI0E7708T8q7BJI_output.mp4</a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Video 2: Image-to-Video -->
+            <div class="video-card">
+                <div class="video-header">
+                    <div class="status-badge">✅ Completed</div>
+                    <div class="video-title">Fashion Model with Piercing Green Eyes - Image to Video</div>
+                </div>
+                <div class="video-content">
+                    <video 
+                        class="video-player" 
+                        controls 
+                        poster="https://v3.fal.media/files/lion/GHY5KRMGds03_wJdZsMRv_Flux_Dev_A_stunning_25yearold_fashion_model_with_piercing_gree_0.jpg"
+                        preload="metadata"
+                        onError="handleVideoError(this)"
+                    >
+                        <source src="https://storage.googleapis.com/isolate-dev-hot-rooster_toolkit_public_bucket/github_110602490/a8736beec69946fab518dba050a5ef99_b5124369-55be-4b75-801e-fd05605d8159.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                    
+                    <div class="video-info">
+                        <span>📐 From uploaded image</span>
+                        <span>⏱️ 1.0s (25 frames @ 25fps)</span>
+                    </div>
+                    
+                    <button class="download-btn" onclick="downloadVideo('https://storage.googleapis.com/isolate-dev-hot-rooster_toolkit_public_bucket/github_110602490/a8736beec69946fab518dba050a5ef99_b5124369-55be-4b75-801e-fd05605d8159.mp4', 'Fashion_Model_Image_to_Video')">
+                        ⬇️ Download Video
+                    </button>
+                    
+                    <div class="direct-link">
+                        Source Image: <a href="https://v3.fal.media/files/lion/GHY5KRMGds03_wJdZsMRv_Flux_Dev_A_stunning_25yearold_fashion_model_with_piercing_gree_0.jpg" target="_blank">View Source Image</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <p>
+                🔗 Access your videos through the app: 
+                <a href="http://localhost:3000/videos">http://localhost:3000/videos</a> | 
+                <a href="http://localhost:3000/gallery">Gallery</a> | 
+                <a href="http://localhost:3000/text-to-video">Text to Video</a>
+            </p>
+            <p style="margin-top: 10px; font-size: 0.9rem;">
+                💡 Tip: If videos don't load, the FAL.media URLs might have expired. Try generating new videos.
+            </p>
+        </div>
+    </div>
+
+    <script>
+        function downloadVideo(url, filename) {
+            console.log('Attempting to download video:', url);
+            
+            const link = document.createElement('a');
+            link.href = url;
+            link.download = filename + '.mp4';
+            link.target = '_blank';
+            
+            // Trigger download
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+            
+            // Also try direct fetch if CORS allows it
+            fetch(url)
+                .then(response => {
+                    if (!response.ok) throw new Error('Network response was not ok');
+                    return response.blob();
+                })
+                .then(blob => {
+                    const blobUrl = window.URL.createObjectURL(blob);
+                    const a = document.createElement('a');
+                    a.href = blobUrl;
+                    a.download = filename + '.mp4';
+                    document.body.appendChild(a);
+                    a.click();
+                    document.body.removeChild(a);
+                    window.URL.revokeObjectURL(blobUrl);
+                    console.log('Download completed via fetch');
+                })
+                .catch(error => {
+                    console.error('Fetch download failed:', error);
+                    alert('Download may have started in a new tab. If it failed, the video URL might have expired.');
+                });
+        }
+        
+        function handleVideoError(videoElement) {
+            console.error('Video failed to load:', videoElement.querySelector('source').src);
+            videoElement.style.display = 'none';
+            
+            const errorDiv = document.createElement('div');
+            errorDiv.className = 'error-message';
+            errorDiv.innerHTML = '⚠️ Video failed to load. The FAL.media URL may have expired. Try generating a new video.';
+            
+            videoElement.parentNode.insertBefore(errorDiv, videoElement.nextSibling);
+        }
+        
+        // Check video availability on load
+        window.addEventListener('load', function() {
+            console.log('Page loaded - checking video availability...');
+            const videos = document.querySelectorAll('video source');
+            videos.forEach(source => {
+                if (source.src && source.src !== '#') {
+                    console.log('Video URL found:', source.src);
+                }
+            });
+        });
+    </script>
+</body>
+</html>

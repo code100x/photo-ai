@@ -1,0 +1,28 @@
+{
+  "category": "traditional-clothes",
+  "display_name": "Traditional Clothes",
+  "type": "general",
+  "style": "casual",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "background",
+    "photoshoot",
+    "dress",
+    "sophisticated",
+    "stunning",
+    "photo",
+    "clothes",
+    "traditional"
+  ],
+  "sample_descriptions": [
+    "striking woman in Athens wearing a traditional Evzone uniform/Amalia dress, Parthenon in the background",
+    "traditional man in Buenos Aires wearing a tango dress/gaucho attire, colorful houses of La Boca neighborhood in the background",
+    "cultural man in Mexico City wearing a traditional charro suit/china poblana, Frida Kahlo Museum in the background",
+    "sophisticated woman in Paris wearing a traditional Breton shirt and beret, Eiffel Tower in the background",
+    "traditional man in Athens wearing a traditional Evzone uniform/Amalia dress, Parthenon in the background"
+  ],
+  "total_variations": 20,
+  "has_images": true,
+  "image_count": 20
+}

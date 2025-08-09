@@ -1,0 +1,25 @@
+{
+  "category": "chernobyl-tour",
+  "display_name": "Chernobyl Tour",
+  "type": "general",
+  "style": "casual",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "background",
+    "photoshoot",
+    "chernobyl",
+    "photo",
+    "tour"
+  ],
+  "sample_descriptions": [
+    "Woman holding a handheld small yellow geiger counter in desolate abandoned rusty building with overgrown nature.",
+    "Woman posing in front of abandoned derelict Soviet era Russian block of 1950s flats.",
+    "Woman stands in a decayed Soviet living room, worn furniture, peeling wallpaper, wearing a dusty coat, sunlight filtering through cracked windows.",
+    "Woman in the overgrown Pripyat forest, trees towering over crumbling buildings and abandoned playgrounds in the background.",
+    "Woman inside the chernobyl nuclear reactor control room, standing among broken panels, shattered screens switched off."
+  ],
+  "total_variations": 20,
+  "has_images": true,
+  "image_count": 20
+}

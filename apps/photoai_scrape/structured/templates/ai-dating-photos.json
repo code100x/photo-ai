@@ -1,0 +1,34 @@
+{
+  "category": "ai-dating-photos",
+  "display_name": "Ai Dating Photos",
+  "type": "general",
+  "style": "casual",
+  "setting": "studio",
+  "target_audience": "dating",
+  "keywords": [
+    "modern",
+    "background",
+    "dating",
+    "elegant",
+    "photoshoot",
+    "setting",
+    "formal",
+    "photo",
+    "photos",
+    "fashion",
+    "ai",
+    "casual",
+    "swimsuit",
+    "lighting"
+  ],
+  "sample_descriptions": [
+    "feminine woman dressed in stylish attire",
+    "masculine man dressed in elegant evening wear",
+    "Feminine woman laughing and hanging out with friends",
+    "feminine woman attending a formal event",
+    "feminine woman enjoying a leisurely bike ride along a scenic path"
+  ],
+  "total_variations": 20,
+  "has_images": true,
+  "image_count": 20
+}

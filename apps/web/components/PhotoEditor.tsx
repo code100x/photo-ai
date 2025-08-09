@@ -477,7 +477,7 @@ export const PhotoEditor = ({ initialImage, onSave }: PhotoEditorProps) => {
     <div className="container mx-auto px-4 py-8">
       <div className="max-w-7xl mx-auto">
         <div className="text-center mb-8">
-          <h1 className="text-4xl md:text-5xl font-bold bg-gradient-to-r from-purple-600 to-blue-600 bg-clip-text text-transparent mb-4">
+          <h1 className="text-4xl md:text-5xl font-bold bg-gradient-primary bg-clip-text text-transparent mb-4">
             Photo Editor
           </h1>
           <p className="text-xl text-muted-foreground">

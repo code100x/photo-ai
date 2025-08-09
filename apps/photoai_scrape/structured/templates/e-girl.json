@@ -1,0 +1,34 @@
+{
+  "category": "e-girl",
+  "display_name": "E Girl",
+  "type": "general",
+  "style": "casual",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "outfit",
+    "background",
+    "instagram",
+    "photoshoot",
+    "pose",
+    "girl",
+    "model",
+    "portrait",
+    "photo",
+    "fashion",
+    "aesthetic",
+    "e",
+    "style",
+    "lighting"
+  ],
+  "sample_descriptions": [
+    "of woman as an E-Girl portrait with soft goth makeup.",
+    "girl woman editorial shoot.",
+    "Girl woman editorial shoot.",
+    "of woman as an e-girl portrait with soft goth makeup.",
+    "Woman as a cyberpunk e-girl transformation."
+  ],
+  "total_variations": 15,
+  "has_images": true,
+  "image_count": 20
+}

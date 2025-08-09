@@ -1,0 +1,28 @@
+{
+  "category": "ai-yearbook",
+  "display_name": "Ai Yearbook",
+  "type": "general",
+  "style": "casual",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "background",
+    "photoshoot",
+    "portrait",
+    "yearbook",
+    "photo",
+    "fashion",
+    "ai",
+    "style"
+  ],
+  "sample_descriptions": [
+    "woman in 1990s style, nineties style, 90s, 1990s fashion, 1990s hair, school, woman is sitting and posing for a yearbook picture, blue yearbook background, official school yearbook photo, woman sitting looking straight into camera, school shoot, inside, blue yearbook background",
+    "woman in 1990s style, nineties style, 90s, 1990s fa\",",
+    "woman in 1990s style, nineties style, 90s, 1990s fashion, 1990s hair, school, woman is sitting and posing for a yearbook picture, blue yearbook background, official school yearbook photo, woman sitting looking straight into camera, school shoot, inside, blue yearbook background\",",
+    "man in 1990s style, nineties style, 90s, 1990s fashion, 1990s hair, school, woman is sitting and posing for a yearbook picture, blue yearbook background, official school yearbook photo, woman sitting looking straight into camera, school shoot, inside, blue yearbook background",
+    "man in 1990s style, nineties style, 90s, 1990s fashion, 1990s hair, school, man is sitting and posing for a yearbook picture, blue yearbook background, official school yearbook photo, man sitting looking straight into camera, school shoot, inside, blue yearbook background"
+  ],
+  "total_variations": 9,
+  "has_images": true,
+  "image_count": 20
+}

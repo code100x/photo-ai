@@ -1,0 +1,35 @@
+{
+  "category": "met-gala",
+  "display_name": "Met Gala",
+  "type": "general",
+  "style": "casual",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "outfit",
+    "met",
+    "modern",
+    "luxury",
+    "background",
+    "elegant",
+    "photoshoot",
+    "formal",
+    "dress",
+    "sophisticated",
+    "photo",
+    "gala",
+    "fashion",
+    "professional",
+    "lighting"
+  ],
+  "sample_descriptions": [
+    "Woman ascending the grand staircase of the Met decorated with thousands of flowers, wearing a statement couture piece with historical references , ornate museum architecture enhanced with gala lighting",
+    "Woman posing for social media content at the Met Gala step-and-repeat, wearing a viral-worthy designer masterpiece with internet-breaking details , iconic Met backdrop with event branding and sponsors",
+    "Woman being interviewed by fashion reporters at the Met Gala media wall, wearing an ethereal designer creation with celestial details , press and media backdrop with Met Gala logo and sponsors",
+    "Woman on the Met Gala red carpet at the Metropolitan Museum of Art, wearing an avant-garde couture gown with dramatic silhouette , camera flashes and celebrity attendees in background, elaborate Met Gala decorations visible",
+    "Woman mingling with A-list celebrities inside the Met Gala main hall, wearing a sculptural couture masterpiece with intricate beadwork , lavish Met Gala decorations and themed installations visible"
+  ],
+  "total_variations": 20,
+  "has_images": true,
+  "image_count": 20
+}

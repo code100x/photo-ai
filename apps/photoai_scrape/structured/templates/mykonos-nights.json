@@ -1,0 +1,35 @@
+{
+  "category": "mykonos-nights",
+  "display_name": "Mykonos Nights",
+  "type": "general",
+  "style": "casual",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "outfit",
+    "luxury",
+    "background",
+    "elegant",
+    "photoshoot",
+    "nights",
+    "dress",
+    "sophisticated",
+    "stunning",
+    "photo",
+    "mykonos",
+    "chic",
+    "casual",
+    "swimsuit",
+    "lighting"
+  ],
+  "sample_descriptions": [
+    "Woman on a private terrace overlooking Mykonos Town, wearing a glamorous white evening gown , twinkling city lights below",
+    "Woman at Cavo Paradiso nightclub, wearing a stunning white party dress with metallic details , colorful lights and dancing atmosphere",
+    "Woman strolling through narrow Mykonos streets, wearing a white off-shoulder top with flowing skirt , warm lantern lights illuminating the path",
+    "Woman walking along Ornos Beach at twilight, wearing a white beach dress with silver accessories , warm evening atmosphere",
+    "Woman dining at a seaside taverna, wearing an elegant white evening dress with turquoise accessories , candlelit tables and ocean view"
+  ],
+  "total_variations": 20,
+  "has_images": true,
+  "image_count": 20
+}

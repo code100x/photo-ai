@@ -1,0 +1,35 @@
+{
+  "category": "hair-scarves",
+  "display_name": "Hair Scarves",
+  "type": "general",
+  "style": "casual",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "scarves",
+    "modern",
+    "luxury",
+    "background",
+    "elegant",
+    "photoshoot",
+    "setting",
+    "vintage",
+    "sophisticated",
+    "hair",
+    "photo",
+    "trendy",
+    "style",
+    "location",
+    "lighting"
+  ],
+  "sample_descriptions": [
+    "Woman with a floral silk scarf wrapped around the head covering all hair, with natural-looking makeup , in a botanical garden setting",
+    "Woman with a patterned silk scarf tied in a complete turban style covering all hair, with statement earrings , against a neutral urban background",
+    "Woman wearing a delicate lace-trimmed head scarf covering all hair, with romantic makeup , in a charming garden setting",
+    "Woman wearing a paisley print head scarf in a full coverage style, with winged eyeliner , at an outdoor market",
+    "Woman with an abstract print silk scarf wrapped completely around the head, with bold lipstick , against a sunset skyline"
+  ],
+  "total_variations": 20,
+  "has_images": true,
+  "image_count": 20
+}

@@ -17,7 +17,7 @@ export function Appbar() {
         initial={{ y: -20, opacity: 0 }}
         animate={{ y: 0, opacity: 1 }}
         transition={{ duration: 0.5, ease: "easeOut" }}
-        className="fixed top-0 z-50 w-full p-2"
+        className="fixed top-0 z-[100] w-full p-2"
       >
         <motion.div
           initial={{ opacity: 0, scale: 0.95 }}
@@ -74,28 +74,77 @@ export function Appbar() {
                         Features <ChevronDown className="h-4 w-4 ml-1" />
                       </Button>
                     </DropdownMenuTrigger>
-                    <DropdownMenuContent align="end" className="w-48">
-                      <DropdownMenuItem asChild>
-                        <Link href="/editor">Photo Editor</Link>
+                    <DropdownMenuContent 
+                      align="end" 
+                      className="w-56 bg-white dark:bg-gray-900 border-2 border-gray-200 dark:border-gray-700 shadow-xl rounded-xl p-2"
+                      sideOffset={8}
+                    >
+                      <DropdownMenuItem asChild className="rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors duration-200 p-3">
+                        <Link href="/editor" className="flex items-center gap-3 font-medium">
+                          <span className="w-2 h-2 bg-blue-500 rounded-full"></span>
+                          Photo Editor
+                        </Link>
                       </DropdownMenuItem>
-                      <DropdownMenuItem asChild>
-                        <Link href="/video">Video Generator</Link>
+                      <DropdownMenuItem asChild className="rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors duration-200 p-3">
+                        <Link href="/video" className="flex items-center gap-3 font-medium">
+                          <span className="w-2 h-2 bg-purple-500 rounded-full"></span>
+                          Image to Video
+                        </Link>
                       </DropdownMenuItem>
-                      <DropdownMenuItem asChild>
-                        <Link href="/files">File Manager</Link>
+                      <DropdownMenuItem asChild className="rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors duration-200 p-3">
+                        <Link href="/text-to-video" className="flex items-center gap-3 font-medium">
+                          <span className="w-2 h-2 bg-indigo-500 rounded-full"></span>
+                          Text to Video
+                        </Link>
                       </DropdownMenuItem>
-                      <DropdownMenuItem asChild>
-                        <Link href="/gallery">Gallery</Link>
+                      <DropdownMenuItem asChild className="rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors duration-200 p-3">
+                        <Link href="/videos" className="flex items-center gap-3 font-medium">
+                          <span className="w-2 h-2 bg-red-500 rounded-full"></span>
+                          My Videos
+                        </Link>
                       </DropdownMenuItem>
-                      <DropdownMenuSeparator />
-                      <DropdownMenuItem asChild>
-                        <Link href="/analytics">Analytics</Link>
+                      <DropdownMenuItem asChild className="rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors duration-200 p-3">
+                        <Link href="/gallery" className="flex items-center gap-3 font-medium">
+                          <span className="w-2 h-2 bg-violet-500 rounded-full"></span>
+                          Video History
+                        </Link>
                       </DropdownMenuItem>
-                      <DropdownMenuItem asChild>
-                        <Link href="/billing">Billing</Link>
+                      <DropdownMenuItem asChild className="rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors duration-200 p-3">
+                        <Link href="/templates" className="flex items-center gap-3 font-medium">
+                          <span className="w-2 h-2 bg-green-500 rounded-full"></span>
+                          Templates
+                        </Link>
                       </DropdownMenuItem>
-                      <DropdownMenuItem asChild>
-                        <Link href="/admin">Admin</Link>
+                      <DropdownMenuItem asChild className="rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors duration-200 p-3">
+                        <Link href="/files" className="flex items-center gap-3 font-medium">
+                          <span className="w-2 h-2 bg-yellow-500 rounded-full"></span>
+                          File Manager
+                        </Link>
+                      </DropdownMenuItem>
+                      <DropdownMenuItem asChild className="rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors duration-200 p-3">
+                        <Link href="/ideas" className="flex items-center gap-3 font-medium">
+                          <span className="w-2 h-2 bg-cyan-500 rounded-full"></span>
+                          Photo Ideas
+                        </Link>
+                      </DropdownMenuItem>
+                      <DropdownMenuSeparator className="my-2 bg-gray-200 dark:bg-gray-700" />
+                      <DropdownMenuItem asChild className="rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors duration-200 p-3">
+                        <Link href="/analytics" className="flex items-center gap-3 font-medium">
+                          <span className="w-2 h-2 bg-indigo-500 rounded-full"></span>
+                          Analytics
+                        </Link>
+                      </DropdownMenuItem>
+                      <DropdownMenuItem asChild className="rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors duration-200 p-3">
+                        <Link href="/billing" className="flex items-center gap-3 font-medium">
+                          <span className="w-2 h-2 bg-orange-500 rounded-full"></span>
+                          Billing
+                        </Link>
+                      </DropdownMenuItem>
+                      <DropdownMenuItem asChild className="rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors duration-200 p-3">
+                        <Link href="/admin" className="flex items-center gap-3 font-medium">
+                          <span className="w-2 h-2 bg-red-500 rounded-full"></span>
+                          Admin
+                        </Link>
                       </DropdownMenuItem>
                     </DropdownMenuContent>
                   </DropdownMenu>
@@ -122,9 +171,13 @@ export function Appbar() {
                       <div className="flex flex-col gap-4 mt-8">
                         <Link href="/dashboard" className="text-lg font-medium">Dashboard</Link>
                         <Link href="/editor" className="text-sm text-muted-foreground hover:text-foreground">Photo Editor</Link>
-                        <Link href="/video" className="text-sm text-muted-foreground hover:text-foreground">Video Generator</Link>
+                        <Link href="/video" className="text-sm text-muted-foreground hover:text-foreground">Image to Video</Link>
+                        <Link href="/text-to-video" className="text-sm text-muted-foreground hover:text-foreground">Text to Video</Link>
+                        <Link href="/videos" className="text-sm text-muted-foreground hover:text-foreground">My Videos</Link>
+                        <Link href="/templates" className="text-sm text-muted-foreground hover:text-foreground">Templates</Link>
                         <Link href="/files" className="text-sm text-muted-foreground hover:text-foreground">File Manager</Link>
                         <Link href="/gallery" className="text-sm text-muted-foreground hover:text-foreground">Gallery</Link>
+                        <Link href="/ideas" className="text-sm text-muted-foreground hover:text-foreground">Photo Ideas</Link>
                         <Link href="/analytics" className="text-sm text-muted-foreground hover:text-foreground">Analytics</Link>
                         <Link href="/billing" className="text-sm text-muted-foreground hover:text-foreground">Billing</Link>
                         <Link href="/admin" className="text-sm text-muted-foreground hover:text-foreground">Admin</Link>

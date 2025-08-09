@@ -1,0 +1,27 @@
+{
+  "category": "author-headshots",
+  "display_name": "Author Headshots",
+  "type": "professional",
+  "style": "formal",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "background",
+    "photoshoot",
+    "photo",
+    "headshots",
+    "professional",
+    "author",
+    "lighting"
+  ],
+  "sample_descriptions": [
+    "thoughtful woman, taken in a well-lit studio with a plain backdrop.",
+    "The woman is dressed in a stylish, professional blouse with natural makeup and a contemplative smile .",
+    "the womans eyes and thoughtful smile, creating a perfect headshot for book covers and professional profiles.",
+    "thoughtful man, taken in a well-lit studio with a plain backdrop.",
+    "The man is dressed in a neat, light-colored shirt with a reflective expression."
+  ],
+  "total_variations": 11,
+  "has_images": true,
+  "image_count": 20
+}

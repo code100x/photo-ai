@@ -1,0 +1,25 @@
+{
+  "category": "puffer-jacket",
+  "display_name": "Puffer Jacket",
+  "type": "general",
+  "style": "casual",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "background",
+    "puffer",
+    "jacket",
+    "photoshoot",
+    "photo"
+  ],
+  "sample_descriptions": [
+    "Woman in a super big round white puffer closed coat with an exaggerated, voluminous design with oversized hood and thick, many quilted sections that contribute to its inflated appearance.",
+    "Woman in a super big round white puffer closed coat with an exaggerated, voluminous design with over\",",
+    "Man in a super big round white puffer closed coat with an exaggerated, voluminous design with oversized hood and thick, many quilted sections that contribute to its inflated appearance.",
+    "man in a super big round white puffer closed coat with an exaggerated, voluminous design with oversized hood and thick, many quilted sections that contribute to its inflated appearance.",
+    "Man in a super big round white puffer closed coat with an exaggerated, voluminous design with oversi\","
+  ],
+  "total_variations": 6,
+  "has_images": true,
+  "image_count": 20
+}

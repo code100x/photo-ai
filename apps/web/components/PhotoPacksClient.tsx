@@ -150,7 +150,7 @@ export const PhotoPacksClient = ({ packs, categories }: { packs: PhotoPack[], ca
     <div className="container mx-auto px-4 py-8">
       <div className="max-w-6xl mx-auto">
         <div className="text-center mb-8">
-          <h1 className="text-4xl md:text-5xl font-bold bg-gradient-to-r from-purple-600 to-blue-600 bg-clip-text text-transparent mb-4">
+          <h1 className="text-4xl md:text-5xl font-bold bg-gradient-primary bg-clip-text text-transparent mb-4">
             Photo Style Packs
           </h1>
           <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
@@ -162,7 +162,7 @@ export const PhotoPacksClient = ({ packs, categories }: { packs: PhotoPack[], ca
         <div className="max-w-md mx-auto mb-8">
           <Card className="p-6">
             <h3 className="text-lg font-semibold mb-4 flex items-center gap-2">
-              <Camera className="w-5 h-5 text-purple-600" />
+              <Camera className="w-5 h-5 text-primary" />
               Upload Your Photo
             </h3>
             {!uploadedImage ? (

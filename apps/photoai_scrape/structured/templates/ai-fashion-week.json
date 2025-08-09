@@ -1,0 +1,28 @@
+{
+  "category": "ai-fashion-week",
+  "display_name": "Ai Fashion Week",
+  "type": "general",
+  "style": "casual",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "outfit",
+    "bikini",
+    "background",
+    "week",
+    "photoshoot",
+    "photo",
+    "fashion",
+    "ai"
+  ],
+  "sample_descriptions": [
+    "of woman striding confidently down a fashion runway, surrounded by flashing camera lights.",
+    "of woman walking on a fashion runway in an industrial space, captured mid-twirl, showcasing a futuristic outfit with sharp lines",
+    "of woman striding confidently down a fashion runway in bikini, surrounded by flashing camera lights.",
+    "of woman striding confidently down a fashion runway in bikini, captured mid-twirl, surrounded by flashing camera lights.",
+    "of woman walking on a fashion runway in an industrial space, showcasing a futuristic outfit with sharp lines"
+  ],
+  "total_variations": 20,
+  "has_images": true,
+  "image_count": 20
+}

@@ -1,0 +1,30 @@
+{
+  "category": "beach-bikini",
+  "display_name": "Beach Bikini",
+  "type": "swimwear",
+  "style": "casual",
+  "setting": "outdoor",
+  "target_audience": "general",
+  "keywords": [
+    "bikini",
+    "background",
+    "photoshoot",
+    "setting",
+    "aesthetic",
+    "photo",
+    "beach",
+    "beautiful",
+    "style",
+    "lighting"
+  ],
+  "sample_descriptions": [
+    "of woman in a vibrant, barely-there bikini top, water droplets glistening on her skin, looking over her shoulder at the camera with a seductive smile, sandy beach and ocean blur in the background, sexy and alluring.",
+    "of woman in a revealing micro bikini, lying provocatively on the white sand by the azure ocean, sultry gaze towards the camera, colorful beach towel, sexy summer aesthetic, emphasizing curves.",
+    "of woman in a vibrant, barely-there bikini top, water droplets glistening on her skin,\",",
+    "of woman in a revealing micro bikini, lying provocatively on the white sand by the a\",",
+    "Woman in a soaking wet bikini, emerging sensually from the ocean waves, water glistening on her body, intense and direct eye contact with the camera, embodying sexy summer heat."
+  ],
+  "total_variations": 20,
+  "has_images": true,
+  "image_count": 20
+}

@@ -17,13 +17,16 @@ import {
   Sparkles,
   Clock,
   Zap,
-  Settings
+  Settings,
+  Upload,
+  X
 } from "lucide-react";
 import { useAuth } from "../hooks/useAuth";
 import { BACKEND_URL } from "@/app/config";
 
 interface VideoGenerationResult {
   videoUrl?: string;
+  jobId?: string;
   status: 'idle' | 'generating' | 'completed' | 'error';
   progress?: number;
   error?: string;
@@ -33,30 +36,80 @@ export const VideoGenerator = () => {
   const { toast } = useToast();
   const { user, getToken } = useAuth();
   
-  const [prompt, setPrompt] = useState("");
-  const [duration, setDuration] = useState("5");
-  const [style, setStyle] = useState("realistic");
-  const [quality, setQuality] = useState("standard");
+  const [uploadedImage, setUploadedImage] = useState<File | null>(null);
+  const [imagePreview, setImagePreview] = useState<string>("");
+  const [motionBucketId, setMotionBucketId] = useState(127);
+  const [condAug, setCondAug] = useState(0.02);
+  const [fps, setFps] = useState(25);
+  const [seed, setSeed] = useState<number | undefined>(undefined);
+  const [isUploading, setIsUploading] = useState(false);
   const [result, setResult] = useState<VideoGenerationResult>({ status: 'idle' });
   
-  const videoStyles = [
-    { value: "realistic", label: "Realistic", description: "Photorealistic video generation" },
-    { value: "animated", label: "Animated", description: "Cartoon/animated style" },
-    { value: "cinematic", label: "Cinematic", description: "Movie-like quality" },
-    { value: "abstract", label: "Abstract", description: "Artistic and abstract" },
+  const motionLevels = [
+    { value: 50, label: "Minimal", description: "Subtle movement" },
+    { value: 127, label: "Normal", description: "Balanced motion" },
+    { value: 180, label: "High", description: "More dynamic movement" },
+    { value: 255, label: "Maximum", description: "Very dynamic motion" },
   ];
 
-  const qualityOptions = [
-    { value: "standard", label: "Standard (720p)", credits: 2 },
-    { value: "hd", label: "HD (1080p)", credits: 4 },
-    { value: "4k", label: "4K (2160p)", credits: 8 },
+  const fpsOptions = [
+    { value: 12, label: "12 FPS", description: "Cinematic look" },
+    { value: 24, label: "24 FPS", description: "Standard film" },
+    { value: 25, label: "25 FPS", description: "PAL standard" },
+    { value: 30, label: "30 FPS", description: "Smooth motion" },
   ];
+
+  const handleImageUpload = (event: React.ChangeEvent<HTMLInputElement>) => {
+    const file = event.target.files?.[0];
+    if (file) {
+      // Validate file type
+      if (!file.type.startsWith('image/')) {
+        toast({
+          title: "Invalid file type",
+          description: "Please upload an image file (JPG, PNG, WebP, etc.)",
+          variant: "destructive",
+        });
+        return;
+      }
+
+      // Validate file size (max 10MB)
+      if (file.size > 10 * 1024 * 1024) {
+        toast({
+          title: "File too large",
+          description: "Please upload an image smaller than 10MB",
+          variant: "destructive",
+        });
+        return;
+      }
+
+      setUploadedImage(file);
+      
+      // Create preview
+      const reader = new FileReader();
+      reader.onload = (e) => {
+        if (e.target?.result) {
+          setImagePreview(e.target.result as string);
+        }
+      };
+      reader.readAsDataURL(file);
+
+      toast({
+        title: "Image uploaded",
+        description: "Ready to generate video from your image",
+      });
+    }
+  };
+
+  const removeImage = () => {
+    setUploadedImage(null);
+    setImagePreview("");
+  };
 
   const generateVideo = async () => {
-    if (!prompt.trim()) {
+    if (!uploadedImage) {
       toast({
-        title: "Prompt required",
-        description: "Please enter a prompt for video generation",
+        title: "Image required",
+        description: "Please upload an image for video generation",
         variant: "destructive",
       });
       return;
@@ -72,8 +125,32 @@ export const VideoGenerator = () => {
     }
 
     setResult({ status: 'generating', progress: 0 });
+    setIsUploading(true);
 
     try {
+      // First, upload the image to get a URL
+      const formData = new FormData();
+      formData.append('image', uploadedImage);
+      
+      const uploadResponse = await fetch(`${BACKEND_URL}/api/upload/image`, {
+        method: 'POST',
+        headers: {
+          'Authorization': `Bearer ${await getToken()}`,
+        },
+        body: formData
+      });
+
+      if (!uploadResponse.ok) {
+        const uploadError = await uploadResponse.json();
+        throw new Error(uploadError.error || 'Failed to upload image');
+      }
+
+      const uploadData = await uploadResponse.json();
+      const imageUrl = uploadData.url;
+
+      setIsUploading(false);
+
+      // Now generate the video with the uploaded image URL
       const response = await fetch(`${BACKEND_URL}/api/video/generate`, {
         method: 'POST',
         headers: {
@@ -81,10 +158,11 @@ export const VideoGenerator = () => {
           'Authorization': `Bearer ${await getToken()}`,
         },
         body: JSON.stringify({
-          prompt: prompt.trim(),
-          duration: parseInt(duration),
-          style,
-          quality,
+          image_url: imageUrl,
+          motion_bucket_id: motionBucketId,
+          cond_aug: condAug,
+          fps: fps,
+          ...(seed !== undefined && { seed })
         })
       });
 
@@ -112,6 +190,7 @@ export const VideoGenerator = () => {
 
     } catch (error) {
       console.error('Video generation error:', error);
+      setIsUploading(false);
       setResult({
         status: 'error',
         error: error instanceof Error ? error.message : 'Failed to generate video'
@@ -156,6 +235,7 @@ export const VideoGenerator = () => {
             setResult({
               status: 'completed',
               videoUrl: presignedUrlData.downloadUrl,
+              jobId: jobId,
               progress: 100
             });
             toast({
@@ -194,23 +274,71 @@ export const VideoGenerator = () => {
     poll();
   };
 
-  const downloadVideo = () => {
-    if (!result.videoUrl) return;
+  const downloadVideo = async () => {
+    if (!result.jobId) {
+      toast({
+        title: "Download not available",
+        description: "Video download is not ready yet",
+        variant: "destructive",
+      });
+      return;
+    }
     
-    const link = document.createElement('a');
-    link.href = result.videoUrl;
-    link.download = 'ai-generated-video.mp4';
-    link.click();
-    
-    toast({
-      title: "Download started",
-      description: "Your video is being downloaded",
-    });
+    try {
+      // Use the backend proxy endpoint for download
+      const response = await fetch(`${BACKEND_URL}/api/video/download/${result.jobId}`, {
+        headers: {
+          'Authorization': `Bearer ${await getToken()}`,
+        },
+      });
+      
+      if (!response.ok) {
+        // Try to get the error message from the response
+        let errorMessage = 'Failed to download video';
+        try {
+          const errorData = await response.json();
+          errorMessage = errorData.error || errorMessage;
+        } catch {
+          // If we can't parse JSON, use the status text
+          errorMessage = response.statusText || errorMessage;
+        }
+        throw new Error(errorMessage);
+      }
+      
+      const blob = await response.blob();
+      const url = window.URL.createObjectURL(blob);
+      
+      const link = document.createElement('a');
+      link.href = url;
+      link.download = 'ai-generated-video.mp4';
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+      
+      // Clean up the blob URL
+      window.URL.revokeObjectURL(url);
+      
+      toast({
+        title: "Download started",
+        description: "Your video is being downloaded",
+      });
+    } catch (error) {
+      console.error('Download error:', error);
+      const errorMessage = error instanceof Error ? error.message : 'Unknown error occurred';
+      
+      toast({
+        title: "Download failed",
+        description: errorMessage,
+        variant: "destructive",
+      });
+    }
   };
 
   const resetGenerator = () => {
     setResult({ status: 'idle' });
-    setPrompt("");
+    setUploadedImage(null);
+    setImagePreview("");
+    setSeed(undefined);
   };
 
   return (
@@ -218,10 +346,13 @@ export const VideoGenerator = () => {
       <div className="max-w-4xl mx-auto">
         <div className="text-center mb-8">
           <h2 className="text-4xl md:text-5xl font-bold bg-gradient-to-r from-purple-600 to-blue-600 bg-clip-text text-transparent mb-4">
-            AI Video Generator
+            Image to Video AI
           </h2>
           <p className="text-xl text-gray-600 dark:text-gray-300">
-            Transform your ideas into stunning videos with artificial intelligence
+            Transform your images into dynamic videos with Stable Video Diffusion
+          </p>
+          <p className="text-sm text-gray-500 dark:text-gray-400 mt-2">
+            Looking for text-to-video? Check out our <a href="/text-to-video" className="text-purple-600 hover:underline">Text to Video generator</a>
           </p>
         </div>
 
@@ -236,83 +367,150 @@ export const VideoGenerator = () => {
             </CardHeader>
             <CardContent className="space-y-6">
               <div>
-                <Label htmlFor="prompt" className="text-sm font-medium mb-2 block">
-                  Video Prompt
+                <Label className="text-sm font-medium mb-2 block">
+                  Upload Image
                 </Label>
-                <Textarea
-                  id="prompt"
-                  value={prompt}
-                  onChange={(e) => setPrompt(e.target.value)}
-                  placeholder="Describe the video you want to create... (e.g., 'A serene sunset over a calm ocean with gentle waves')"
-                  className="min-h-[100px] resize-none"
-                  disabled={result.status === 'generating'}
-                />
+                
+                {!imagePreview ? (
+                  <div className="border-2 border-dashed border-gray-300 dark:border-gray-600 rounded-lg p-6 text-center hover:border-purple-400 transition-colors duration-200 cursor-pointer">
+                    <label htmlFor="image-upload" className="cursor-pointer">
+                      <input
+                        id="image-upload"
+                        type="file"
+                        accept="image/*"
+                        onChange={handleImageUpload}
+                        className="hidden"
+                        disabled={result.status === 'generating'}
+                      />
+                      <div className="flex flex-col items-center gap-3">
+                        <div className="w-12 h-12 bg-purple-100 dark:bg-purple-900/20 rounded-full flex items-center justify-center">
+                          <Upload className="w-6 h-6 text-purple-600" />
+                        </div>
+                        <div className="text-center">
+                          <p className="text-sm font-medium text-gray-900 dark:text-gray-100">
+                            Click to upload image
+                          </p>
+                          <p className="text-xs text-gray-500 mt-1">
+                            JPG, PNG, WebP up to 10MB
+                          </p>
+                        </div>
+                      </div>
+                    </label>
+                  </div>
+                ) : (
+                  <div className="relative">
+                    <img
+                      src={imagePreview}
+                      alt="Uploaded image"
+                      className="w-full max-h-48 object-cover rounded-lg border border-gray-300 dark:border-gray-600"
+                    />
+                    <button
+                      onClick={removeImage}
+                      className="absolute top-2 right-2 w-8 h-8 bg-red-600 text-white rounded-full flex items-center justify-center hover:bg-red-700 transition-colors duration-200"
+                      disabled={result.status === 'generating'}
+                    >
+                      <X className="w-4 h-4" />
+                    </button>
+                    <div className="absolute bottom-2 left-2 bg-black/80 text-white text-xs px-2 py-1 rounded">
+                      {uploadedImage?.name}
+                    </div>
+                  </div>
+                )}
+                
                 <p className="text-xs text-gray-500 mt-1">
-                  Be descriptive for better results
+                  Upload an image to animate. Best results with clear, well-lit photos.
                 </p>
               </div>
 
               <div className="grid grid-cols-2 gap-4">
                 <div>
-                  <Label htmlFor="duration" className="text-sm font-medium mb-2 block">
-                    Duration (seconds)
+                  <Label htmlFor="fps" className="text-sm font-medium mb-2 block">
+                    Frame Rate (FPS)
                   </Label>
-                  <Select value={duration} onValueChange={setDuration} disabled={result.status === 'generating'}>
-                    <SelectTrigger>
+                  <Select value={fps.toString()} onValueChange={(value) => setFps(parseInt(value))} disabled={result.status === 'generating'}>
+                    <SelectTrigger className="border-2 border-gray-300 dark:border-gray-600 hover:border-purple-400 transition-colors duration-200 h-12 font-medium">
                       <SelectValue />
                     </SelectTrigger>
                     <SelectContent>
-                      <SelectItem value="3">3 seconds</SelectItem>
-                      <SelectItem value="5">5 seconds</SelectItem>
-                      <SelectItem value="10">10 seconds</SelectItem>
-                      <SelectItem value="15">15 seconds</SelectItem>
-                    </SelectContent>
-                  </Select>
-                </div>
-
-                <div>
-                  <Label htmlFor="quality" className="text-sm font-medium mb-2 block">
-                    Quality
-                  </Label>
-                  <Select value={quality} onValueChange={setQuality} disabled={result.status === 'generating'}>
-                    <SelectTrigger>
-                      <SelectValue />
-                    </SelectTrigger>
-                    <SelectContent>
-                      {qualityOptions.map((option) => (
-                        <SelectItem key={option.value} value={option.value}>
-                          <div className="flex items-center justify-between w-full">
+                      {fpsOptions.map((option) => (
+                        <SelectItem key={option.value} value={option.value.toString()}>
+                          <div className="flex flex-col">
                             <span>{option.label}</span>
-                            <Badge variant="secondary" className="ml-2">
-                              {option.credits} credits
-                            </Badge>
+                            <span className="text-xs text-gray-500">{option.description}</span>
                           </div>
                         </SelectItem>
                       ))}
                     </SelectContent>
                   </Select>
                 </div>
+
+                <div>
+                  <Label htmlFor="seed" className="text-sm font-medium mb-2 block">
+                    Seed (Optional)
+                  </Label>
+                  <input
+                    type="number"
+                    id="seed"
+                    value={seed || ""}
+                    onChange={(e) => setSeed(e.target.value ? parseInt(e.target.value) : undefined)}
+                    placeholder="Random seed"
+                    className="border-2 border-gray-300 dark:border-gray-600 hover:border-purple-400 transition-colors duration-200 h-12 font-medium w-full px-3 rounded-md"
+                    disabled={result.status === 'generating'}
+                  />
+                  <p className="text-xs text-gray-500 mt-1">
+                    For reproducible results
+                  </p>
+                </div>
               </div>
 
               <div>
-                <Label className="text-sm font-medium mb-2 block">Style</Label>
+                <Label className="text-sm font-medium mb-2 block">Motion Level</Label>
                 <div className="grid grid-cols-2 gap-2">
-                  {videoStyles.map((styleOption) => (
+                  {motionLevels.map((motionOption) => (
                     <Button
-                      key={styleOption.value}
-                      variant={style === styleOption.value ? "default" : "outline"}
+                      key={motionOption.value}
+                      variant={motionBucketId === motionOption.value ? "default" : "outline"}
                       size="sm"
-                      onClick={() => setStyle(styleOption.value)}
+                      onClick={() => setMotionBucketId(motionOption.value)}
                       disabled={result.status === 'generating'}
-                      className="flex flex-col items-start p-3 h-auto"
+                      className={`flex flex-col items-start p-4 h-auto transition-all duration-200 hover:scale-105 ${
+                        motionBucketId === motionOption.value 
+                          ? 'bg-gradient-to-r from-purple-600 to-blue-600 text-white shadow-lg border-2 border-purple-500' 
+                          : 'border-2 border-gray-300 dark:border-gray-600 hover:border-purple-400 hover:shadow-md'
+                      }`}
                     >
-                      <span className="font-medium">{styleOption.label}</span>
-                      <span className="text-xs text-gray-500">
-                        {styleOption.description}
+                      <span className="font-bold text-sm">{motionOption.label}</span>
+                      <span className={`text-xs mt-1 ${
+                        motionBucketId === motionOption.value ? 'text-purple-100' : 'text-gray-500 dark:text-gray-400'
+                      }`}>
+                        {motionOption.description}
                       </span>
                     </Button>
                   ))}
                 </div>
+                <p className="text-xs text-gray-500 mt-2">
+                  Higher values create more dynamic motion in the video
+                </p>
+              </div>
+              
+              <div>
+                <Label htmlFor="condAug" className="text-sm font-medium mb-2 block">
+                  Conditioning Augmentation: {condAug}
+                </Label>
+                <input
+                  type="range"
+                  id="condAug"
+                  min="0"
+                  max="0.3"
+                  step="0.01"
+                  value={condAug}
+                  onChange={(e) => setCondAug(parseFloat(e.target.value))}
+                  disabled={result.status === 'generating'}
+                  className="w-full"
+                />
+                <p className="text-xs text-gray-500 mt-1">
+                  Higher values add more variation but reduce similarity to input image
+                </p>
               </div>
 
               {result.status === 'generating' && (
@@ -330,19 +528,24 @@ export const VideoGenerator = () => {
 
               <Button
                 onClick={generateVideo}
-                disabled={!prompt.trim() || result.status === 'generating' || !user}
-                className="w-full bg-gradient-to-r from-purple-600 to-blue-600 hover:opacity-90"
+                disabled={!uploadedImage || result.status === 'generating' || isUploading || !user}
+                className="w-full bg-gradient-to-r from-purple-600 to-blue-600 hover:from-purple-700 hover:to-blue-700 text-white font-bold text-lg py-4 px-6 shadow-lg hover:shadow-xl transition-all duration-200 transform hover:scale-[1.02] disabled:opacity-50 disabled:transform-none"
                 size="lg"
               >
-                {result.status === 'generating' ? (
+                {isUploading ? (
                   <>
-                    <Loader2 className="w-4 h-4 mr-2 animate-spin" />
-                    Generating...
+                    <Loader2 className="w-5 h-5 mr-3 animate-spin" />
+                    Uploading Image...
+                  </>
+                ) : result.status === 'generating' ? (
+                  <>
+                    <Loader2 className="w-5 h-5 mr-3 animate-spin" />
+                    Generating Video...
                   </>
                 ) : (
                   <>
-                    <Sparkles className="w-4 h-4 mr-2" />
-                    Generate Video
+                    <Sparkles className="w-5 h-5 mr-3" />
+                    Animate Image
                   </>
                 )}
               </Button>
@@ -350,7 +553,7 @@ export const VideoGenerator = () => {
               {!user && (
                 <div className="bg-yellow-50 dark:bg-yellow-900/20 border border-yellow-200 dark:border-yellow-800 rounded-lg p-3">
                   <p className="text-sm text-yellow-800 dark:text-yellow-200">
-                    Please sign in to generate videos
+                    Please sign in to animate images
                   </p>
                 </div>
               )}
@@ -396,9 +599,25 @@ export const VideoGenerator = () => {
                     controls
                     className="w-full rounded-lg shadow-lg"
                     poster="/placeholder.svg"
+                    onError={(e) => {
+                      console.error('Video playback error:', result.videoUrl);
+                      e.currentTarget.style.display = 'none';
+                      const errorDiv = e.currentTarget.nextElementSibling as HTMLElement;
+                      if (errorDiv && errorDiv.classList.contains('video-error')) {
+                        errorDiv.style.display = 'block';
+                      }
+                    }}
                   >
                     Your browser does not support the video tag.
                   </video>
+                  
+                  <div className="video-error hidden bg-muted rounded-lg aspect-video flex items-center justify-center text-muted-foreground">
+                    <div className="text-center">
+                      <Video className="w-8 h-8 mx-auto mb-2" />
+                      <p className="text-sm">Video unavailable or expired</p>
+                      <p className="text-xs">Try generating a new video</p>
+                    </div>
+                  </div>
                   <div className="flex gap-2">
                     <Button
                       onClick={downloadVideo}
@@ -434,25 +653,25 @@ export const VideoGenerator = () => {
         <div className="mt-12 grid grid-cols-1 md:grid-cols-3 gap-6">
           <Card className="text-center p-6">
             <Zap className="w-8 h-8 text-purple-600 mx-auto mb-3" />
-            <h3 className="font-semibold mb-2">Fast Generation</h3>
+            <h3 className="font-semibold mb-2">Stable Video Diffusion</h3>
             <p className="text-sm text-gray-600 dark:text-gray-400">
-              Videos generated in minutes with cutting-edge AI
+              Powered by state-of-the-art image-to-video AI technology
             </p>
           </Card>
           
           <Card className="text-center p-6">
             <Settings className="w-8 h-8 text-purple-600 mx-auto mb-3" />
-            <h3 className="font-semibold mb-2">Customizable</h3>
+            <h3 className="font-semibold mb-2">Fine-Tuned Control</h3>
             <p className="text-sm text-gray-600 dark:text-gray-400">
-              Multiple styles, qualities, and duration options
+              Adjust motion levels, frame rates, and conditioning parameters
             </p>
           </Card>
           
           <Card className="text-center p-6">
             <Clock className="w-8 h-8 text-purple-600 mx-auto mb-3" />
-            <h3 className="font-semibold mb-2">Various Lengths</h3>
+            <h3 className="font-semibold mb-2">High Quality Output</h3>
             <p className="text-sm text-gray-600 dark:text-gray-400">
-              From quick 3-second clips to longer 15-second videos
+              Generate smooth, high-resolution videos from your images
             </p>
           </Card>
         </div>

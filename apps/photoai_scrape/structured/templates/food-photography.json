@@ -1,0 +1,19 @@
+{
+  "category": "food-photography",
+  "display_name": "Food Photography",
+  "type": "general",
+  "style": "casual",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "background",
+    "photography",
+    "photoshoot",
+    "food",
+    "photo"
+  ],
+  "sample_descriptions": [],
+  "total_variations": 0,
+  "has_images": true,
+  "image_count": 20
+}

@@ -1,0 +1,32 @@
+{
+  "category": "ai-tarot-card-generator",
+  "display_name": "Ai Tarot Card Generator",
+  "type": "general",
+  "style": "casual",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "background",
+    "beauty",
+    "photoshoot",
+    "pose",
+    "setting",
+    "dress",
+    "card",
+    "photo",
+    "generator",
+    "ai",
+    "tarot",
+    "style"
+  ],
+  "sample_descriptions": [
+    "featuring man wearing celestial robes with star amulets and cosmic headpiece, kneeling by water, pouring water from two jugs, seven stars in night sky above, one large star prominent, hopeful serene expression, mystical landscape",
+    "featuring woman wearing flowing cosmic dress with laurel wreath crown , dancing pose within oval wreath of flowers, four corners showing angel, eagle, lion, and bull symbols, cosmic background with stars, expression of completion and fulfillment",
+    "featuring woman wearing regal armor-inspired dress with golden crown and royal scepter , seated on stone throne with ram head carvings, red robes, mountain landscape background, authoritative powerful expression, symbols of leadership",
+    "featuring man wearing ornate armor with golden crown and royal scepter, seated on stone throne with ram head carvings, red robes, mountain landscape background, authoritative powerful expression, symbols of leadership",
+    "featuring man wearing medieval tunic with feathered cap and colorful sash, stepping forward with one foot off a cliff edge, carrying a small bag, white rose in hand, bright mountain landscape background, carefree expression, tarot card illustration style"
+  ],
+  "total_variations": 20,
+  "has_images": true,
+  "image_count": 20
+}

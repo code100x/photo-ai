@@ -38,7 +38,6 @@ export function HeroHeader() {
       </div>
 
       <h1 className="text-4xl sm:text-5xl md:text-6xl text-primary lg:text-7xl font-bold tracking-tight max-w-4xl mx-auto leading-tight">
-        Transform Your Photos with{" "}
         <span className="bg-gradient-to-r from-purple-400 via-pink-500 to-red-500 bg-clip-text text-transparent">
           AI Magic
         </span>
@@ -48,7 +47,9 @@ export function HeroHeader() {
         <SignedOut>
           <Button
             asChild
-            className="group relative px-8 py-6 text-lg bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-700 hover:to-pink-700 text-white rounded-full transition-all duration-300 shadow-lg hover:shadow-xl hover:-translate-y-1"
+            variant="hero"
+            size="lg"
+            className="px-8 py-6 text-lg rounded-full"
           >
             <SignInButton mode="modal">
               <span className="flex items-center">
@@ -61,7 +62,9 @@ export function HeroHeader() {
         <SignedIn>
           <Button
             onClick={() => router.push("/dashboard")}
-            className="group relative px-8 py-6 text-lg bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-700 hover:to-pink-700 text-white rounded-full transition-all duration-300 shadow-lg hover:shadow-xl hover:-translate-y-1"
+            variant="hero"
+            size="lg"
+            className="px-8 py-6 text-lg rounded-full"
           >
             Go to Dashboard
             <ArrowRight className="ml-2 group-hover:translate-x-1 transition-transform" />

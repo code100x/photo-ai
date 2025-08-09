@@ -1,0 +1,26 @@
+{
+  "category": "ai-selfies",
+  "display_name": "Ai Selfies",
+  "type": "general",
+  "style": "casual",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "background",
+    "photoshoot",
+    "selfies",
+    "photo",
+    "beautiful",
+    "ai"
+  ],
+  "sample_descriptions": [
+    "Beautiful woman taking a selfie in bedroom mirror",
+    "Beautiful man taking a selfie in bedroom mirror",
+    "Beautiful man taking a selfie in bathroom mirror",
+    "Beautiful woman taking a selfie in bathroom mirror",
+    "Beautiful woman taking a selfie in bedroom mirror\","
+  ],
+  "total_variations": 16,
+  "has_images": true,
+  "image_count": 20
+}

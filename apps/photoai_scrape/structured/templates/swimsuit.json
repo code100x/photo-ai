@@ -1,0 +1,28 @@
+{
+  "category": "swimsuit",
+  "display_name": "Swimsuit",
+  "type": "swimwear",
+  "style": "casual",
+  "setting": "outdoor",
+  "target_audience": "general",
+  "keywords": [
+    "bikini",
+    "luxury",
+    "background",
+    "instagram",
+    "photoshoot",
+    "portrait",
+    "photo",
+    "swimsuit"
+  ],
+  "sample_descriptions": [
+    "a man wearing black silk swim shorts in luxury villa living room, instagram photo, fit body futuristic bikini",
+    "A man wearing silk floral swim shorts in night club, instagram photo, instagram, , fit body",
+    "A woman wearing silk floral skin tight bikini in night club, instagram photo, instagram, hourglass figure,",
+    "a woman wearing black silk bikini in luxury villa living room, instagram photo, hourglass figure futuristic bikini",
+    "a man wearing black silk swim shorts in luxury villa living room, instagram ph\","
+  ],
+  "total_variations": 20,
+  "has_images": true,
+  "image_count": 20
+}

@@ -1,0 +1,25 @@
+{
+  "category": "christmas",
+  "display_name": "Christmas",
+  "type": "general",
+  "style": "casual",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "background",
+    "christmas",
+    "setting",
+    "photoshoot",
+    "photo"
+  ],
+  "sample_descriptions": [
+    "A man wearing a cozy Christmas sweater, standing by the fireplace with stockings and holiday decorations.",
+    "A woman dressed in a classic Santa costume, standing in a room filled with holiday decorations, presents, and a Christmas tree.",
+    "A woman posing for a christmas card photo, standing in front of a fireplace with stockings, garland, and holiday decorations.",
+    "A man posing for a Christmas card photo, standing in front of a fireplace with stockings, garland, and holiday decorations.",
+    "A woman posing in front of a Christmas tree, holding presents, with snowflakes and festive lights in the background."
+  ],
+  "total_variations": 20,
+  "has_images": true,
+  "image_count": 20
+}

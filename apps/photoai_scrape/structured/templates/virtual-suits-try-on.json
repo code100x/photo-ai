@@ -1,0 +1,31 @@
+{
+  "category": "virtual-suits-try-on",
+  "display_name": "Virtual Suits Try On",
+  "type": "general",
+  "style": "casual",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "virtual",
+    "modern",
+    "try",
+    "on",
+    "background",
+    "photoshoot",
+    "suits",
+    "dress",
+    "sophisticated",
+    "photo",
+    "trendy"
+  ],
+  "sample_descriptions": [
+    "stylish man wearing a trendy tweed suit with a patterned bow tie and a contrasting vest",
+    "stylish man showcasing a modern slim-fit charcoal with a light blue dress shirt and a contrasting pocket square",
+    "stylish man showcasing a unique windowpane check suit in a navy blue color with a patterned shirt and a contrasting bow tie",
+    "stylish man showcasing a dappersuit in a bold plaid pattern with a solid-colored shirt and a knitted tie",
+    "stylish man wearing a classic navy herringbone suit with a light pink dress shirt and a polka dot tie"
+  ],
+  "total_variations": 20,
+  "has_images": true,
+  "image_count": 20
+}

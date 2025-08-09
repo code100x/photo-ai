@@ -1,0 +1,30 @@
+{
+  "category": "life-on-mars",
+  "display_name": "Life On Mars",
+  "type": "general",
+  "style": "casual",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "life",
+    "on",
+    "modern",
+    "background",
+    "elegant",
+    "photoshoot",
+    "dress",
+    "photo",
+    "mars",
+    "casual"
+  ],
+  "sample_descriptions": [
+    "Woman in a futuristic gym on Mars with large windows.",
+    "woman wears athletic wear: sports bra and high-waisted leggings.",
+    "Woman working on a laptop indoor a co-working space on Mars at night.",
+    "woman wears a casual blouse and black leggings.",
+    "Woman in a futuristic coktail bar on Mars."
+  ],
+  "total_variations": 20,
+  "has_images": true,
+  "image_count": 20
+}

@@ -1,0 +1,30 @@
+{
+  "category": "ceo-headshots",
+  "display_name": "Ceo Headshots",
+  "type": "professional",
+  "style": "formal",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "ceo",
+    "luxury",
+    "background",
+    "photoshoot",
+    "setting",
+    "pose",
+    "photo",
+    "headshots",
+    "professional",
+    "lighting"
+  ],
+  "sample_descriptions": [
+    "of man as executive leader, crisp details, luxury office backdrop, premium tailored attire, authoritative pose, decisive expression, high-definition, boardroom environment, sharp focus, professional lighting, executive presence, skyscraper view",
+    "of woman as executive leader, crisp details, luxury office backdrop, premium tailored attire, authoritative pose, decisive expression, high-definition, boardroom environment, sharp focus, professional lighting, executive presence, skyscraper view",
+    "of man as CEO, crisp details, premium studio backdrop, executive business attire, commanding posture, confident expression, high-definition, corner office setting, sharp focus, dramatic lighting, power suit, cityscape view",
+    "of woman as CEO, crisp details, premium studio backdrop, executive business attire, commanding posture, confident expression, high-definition, corner office setting, sharp focus, dramatic lighting, power suit, cityscape view",
+    "of man as executive leader, crisp details, luxury office backdrop, premium \","
+  ],
+  "total_variations": 20,
+  "has_images": true,
+  "image_count": 20
+}

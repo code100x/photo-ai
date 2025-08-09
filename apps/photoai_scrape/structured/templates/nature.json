@@ -1,0 +1,24 @@
+{
+  "category": "nature",
+  "display_name": "Nature",
+  "type": "general",
+  "style": "casual",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "background",
+    "photoshoot",
+    "photo",
+    "nature"
+  ],
+  "sample_descriptions": [
+    "Woman outside in nature in forest or jungle or a field of wheat enjoying the natural world",
+    "Woman outside in nature in forest or jungle or a field of wheat enjoying the natural world\",",
+    "Man outside in nature in forest or jungle or a field of wheat enjoying the natural world",
+    "man outside in nature in forest or jungle or a field of wheat enjoying the natural world",
+    "Man outside in nature in forest or jungle or a field of wheat enjoying the natural world\","
+  ],
+  "total_variations": 6,
+  "has_images": true,
+  "image_count": 20
+}

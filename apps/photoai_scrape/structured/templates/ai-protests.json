@@ -1,0 +1,28 @@
+{
+  "category": "ai-protests",
+  "display_name": "Ai Protests",
+  "type": "general",
+  "style": "casual",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "modern",
+    "background",
+    "protests",
+    "photoshoot",
+    "photo",
+    "ai",
+    "style",
+    "casual",
+    "formal"
+  ],
+  "sample_descriptions": [
+    "ai manipulation and human art over machines.",
+    "man art over machines.",
+    "man actors entirely! the tech industry rep defends ai, saying it enhances creativity, not replaces it.",
+    "man creators matter, and real content, real people."
+  ],
+  "total_variations": 4,
+  "has_images": true,
+  "image_count": 20
+}

@@ -1,21 +1,28 @@
 /**
- * 100xPhotos Design System
+ * PhotoAI Design System
  * 
  * This file contains the design tokens and utilities for maintaining 
- * consistent UI across the application.
+ * consistent UI across the application. Updated to match artful-pix design.
  */
 
-// Color Palette
+// Color Palette - PhotoAI.com inspired
 export const colors = {
-  primary: 'hsl(316 73% 52%)', // Pink/Magenta
-  secondary: 'hsl(270 90% 60%)', // Purple accent
+  primary: '#f47353', // Coral/orange accent from photoai.com
+  secondary: 'hsl(280 100% 70%)', // Purple/magenta for gradients
+  accent: '#f47353', // Orange accent matching photoai.com
+  gradient: {
+    primary: 'linear-gradient(135deg, #f47353 0%, #ff6b9d 50%, #c471f5 100%)',
+    secondary: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+    dark: 'linear-gradient(135deg, #0c0c0c 0%, #1a1a1a 100%)'
+  },
   background: {
     light: 'hsl(0 0% 100%)',
-    dark: 'hsl(0 0% 3.9%)'
+    dark: 'hsl(0 0% 3%)', // Deeper black like photoai.com
+    card: 'hsl(0 0% 6%)' // Dark card background
   },
-  card: {
-    light: 'hsl(0 0% 100%)',
-    dark: 'hsl(0 0% 6%)'
+  border: {
+    light: 'hsl(0 0% 90%)',
+    dark: 'hsl(0 0% 15%)'
   }
 } as const;
 
@@ -58,13 +65,13 @@ export const spacing = {
   24: '6rem'
 } as const;
 
-// Border Radius
+// Border Radius - PhotoAI.com style (12px)
 export const borderRadius = {
   none: '0',
-  sm: 'calc(var(--radius) - 4px)',
-  brand: 'var(--radius)', // 0.75rem
-  lg: 'var(--radius)',
-  xl: 'calc(var(--radius) + 4px)',
+  sm: '8px',
+  brand: '12px', // PhotoAI.com standard
+  lg: '16px',
+  xl: '20px',
   full: '9999px'
 } as const;
 
@@ -88,23 +95,25 @@ export const transitions = {
 export const componentStyles = {
   button: {
     sizes: {
-      sm: 'h-8 px-4 text-xs',
-      default: 'h-10 px-6 py-2',
-      lg: 'h-12 px-8 text-base'
+      sm: 'h-9 px-3 text-sm',
+      default: 'h-10 px-4 py-2',
+      lg: 'h-11 px-8 text-base'
     },
     variants: {
-      default: 'gradient-brand text-primary-foreground shadow-brand hover:shadow-glow',
-      outline: 'border border-input bg-background hover:bg-accent',
+      default: 'bg-primary text-primary-foreground shadow-glow hover:bg-primary/90',
+      gradient: 'bg-gradient-primary text-white hover:scale-105 hover:shadow-glow font-bold',
+      hero: 'bg-accent text-accent-foreground hover:bg-accent/90 hover:scale-105 font-bold text-lg shadow-glow',
+      outline: 'border border-input bg-background hover:bg-accent hover:text-accent-foreground',
       ghost: 'hover:bg-accent hover:text-accent-foreground',
       secondary: 'bg-secondary text-secondary-foreground hover:bg-secondary/80'
     }
   },
   card: {
-    default: 'rounded-brand border bg-card text-card-foreground shadow-sm hover-lift'
+    default: 'rounded-lg border bg-card text-card-foreground shadow-sm'
   }
 } as const;
 
-// Animation presets
+// Animation presets - PhotoAI.com style
 export const animations = {
   fadeIn: {
     initial: { opacity: 0 },
@@ -120,6 +129,15 @@ export const animations = {
     initial: { opacity: 0, scale: 0.95 },
     animate: { opacity: 1, scale: 1 },
     transition: { duration: 0.3 }
+  },
+  rotateIn: {
+    initial: { opacity: 0, rotate: -10 },
+    animate: { opacity: 1, rotate: 0 },
+    transition: { duration: 0.6 }
+  },
+  hoverScale: {
+    whileHover: { scale: 1.05 },
+    transition: { type: 'spring', stiffness: 300, damping: 30 }
   }
 } as const;
 

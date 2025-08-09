@@ -1,0 +1,40 @@
+{
+  "category": "ai-nude-outfits",
+  "display_name": "Ai Nude Outfits",
+  "type": "general",
+  "style": "casual",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "pose",
+    "photo",
+    "ai",
+    "outfits",
+    "luxury",
+    "elegant",
+    "fashion",
+    "aesthetic",
+    "beautiful",
+    "chic",
+    "style",
+    "lighting",
+    "outfit",
+    "modern",
+    "background",
+    "photoshoot",
+    "setting",
+    "nude",
+    "dress",
+    "professional"
+  ],
+  "sample_descriptions": [
+    "fashion woman in nude-toned monochromatic outfit, including overcoat and handbag, urban setting, professional lighting and soft shadows, luxury editorial photo",
+    "Chic woman wearing a nude-toned sweater dress with a belt, standing near autumn trees, soft golden hour lighting, cozy and elegant look, urban backdrop",
+    "Fashionable woman in a nude-colored midi dress and matching coat, soft pastel background, luxury street style photography",
+    "Elegant woman wearing a nude-colored belted pantsuit with high heels, posing on city steps, fashion photography, soft light and minimal background",
+    "Beautiful woman wearing nude-colored silk blouse and matching trousers, posing indoors with soft indirect light, minimalist luxury fashion look"
+  ],
+  "total_variations": 20,
+  "has_images": true,
+  "image_count": 20
+}

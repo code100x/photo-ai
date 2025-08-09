@@ -1,0 +1,31 @@
+{
+  "category": "new-years-eve",
+  "display_name": "New Years Eve",
+  "type": "general",
+  "style": "casual",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "background",
+    "years",
+    "elegant",
+    "photoshoot",
+    "setting",
+    "dress",
+    "model",
+    "new",
+    "photo",
+    "eve",
+    "lighting"
+  ],
+  "sample_descriptions": [
+    "of woman standing amidst a cascade of confetti.",
+    "The woman wears a sexy red cocktail dress with shimmering heels .",
+    "of man standing amidst a cascade of confetti.",
+    "The man wears a stylish navy suit with a festive tie.",
+    "of woman in a shimmering silver gown with intricate sequins ."
+  ],
+  "total_variations": 20,
+  "has_images": true,
+  "image_count": 20
+}

@@ -1,0 +1,31 @@
+{
+  "category": "dubai-influencer",
+  "display_name": "Dubai Influencer",
+  "type": "social_media",
+  "style": "trendy",
+  "setting": "studio",
+  "target_audience": "social_media",
+  "keywords": [
+    "outfit",
+    "bikini",
+    "dubai",
+    "luxury",
+    "background",
+    "photoshoot",
+    "dress",
+    "photo",
+    "beautiful",
+    "influencer",
+    "casual"
+  ],
+  "sample_descriptions": [
+    "muscular man trading crypto on a laptop in a skyscraper office overlooking Dubai, wearing designer casual",
+    "Beautiful woman woman trading crypto on a laptop in a skyscraper office overlooking Dubai, wearing smart casual outfit",
+    "Beautiful woman woman counting stacks of cash on a penthouse balcony overlooking Dubai skyline at sunset",
+    "muscular man doing a presentation showing a chart of money going up",
+    "Beautiful woman woman in black leather Bikini and heels in a luxury rooftop bar in Dubai at night drinking champagne with super muscular man smoking cigars"
+  ],
+  "total_variations": 20,
+  "has_images": true,
+  "image_count": 20
+}

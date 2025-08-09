@@ -1,0 +1,41 @@
+{
+  "category": "ai-model-agency",
+  "display_name": "Ai Model Agency",
+  "type": "general",
+  "style": "casual",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "pose",
+    "model",
+    "photo",
+    "ai",
+    "luxury",
+    "elegant",
+    "fashion",
+    "beautiful",
+    "casual",
+    "beauty",
+    "sophisticated",
+    "agency",
+    "style",
+    "lighting",
+    "outfit",
+    "modern",
+    "background",
+    "photoshoot",
+    "setting",
+    "professional",
+    "location"
+  ],
+  "sample_descriptions": [
+    "beautiful woman on location shoot.",
+    "beautiful woman with freckles in a commercial lifestyle shoot.",
+    "beautiful woman in a streetwear campaign.",
+    "beautiful woman with freckles in a luxury brand campaign.",
+    "beautiful man in a high-end jewelry campaign."
+  ],
+  "total_variations": 20,
+  "has_images": true,
+  "image_count": 20
+}

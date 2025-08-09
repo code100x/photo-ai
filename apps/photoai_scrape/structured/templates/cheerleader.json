@@ -1,0 +1,27 @@
+{
+  "category": "cheerleader",
+  "display_name": "Cheerleader",
+  "type": "general",
+  "style": "casual",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "outfit",
+    "background",
+    "cheerleader",
+    "photoshoot",
+    "pose",
+    "photo",
+    "lighting"
+  ],
+  "sample_descriptions": [
+    "of woman smiling directly at camera.",
+    "The woman wears a blue cheerleading outfit featuring a crop top matching blue and white pleated skirt.",
+    "the woman wears a red cheerleading outfit featuring a crop top matching blue and white pleated skirt.",
+    "the woman wears a green cheerleading outfit featuring a crop top matching blue and white pleated skirt.",
+    "the woman wears a yellow cheerleading outfit featuring a crop top matching blue and white pleated skirt."
+  ],
+  "total_variations": 20,
+  "has_images": true,
+  "image_count": 20
+}

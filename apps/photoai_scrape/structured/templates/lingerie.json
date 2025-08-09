@@ -1,0 +1,31 @@
+{
+  "category": "lingerie",
+  "display_name": "Lingerie",
+  "type": "general",
+  "style": "casual",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "outfit",
+    "luxury",
+    "background",
+    "lingerie",
+    "beauty",
+    "photoshoot",
+    "dress",
+    "photo",
+    "fashion",
+    "beautiful",
+    "lighting"
+  ],
+  "sample_descriptions": [
+    "Kneeling woman as woman, pink latex, thigh high boots night club, neon lights, platinum blonde",
+    "Lingerie woman pvc latex masterpiece, best quality, photorealism, reflections, lingerie, extremely detailed, extremely detailed CG unity 8k wallpaper, cinematic lighting, detailed background, lingerie, 1girl, solo, medium hair, pink hair, shirt, skirt, detailed clothes, blue skirt, blue shirt, detached sleeves, white shirt, bangs, blue eyes, detailed eyes, choker, ribbon earrings, detached sleeves, lookng at the viewer, from below,, wait, bedroom",
+    "sexy woman photo, woman body, maxim magazine cover, full body maxim set, sfw, laica chrose, one blonde, attractive feminine curves, female beauty, lingerie shoot",
+    "sexy woman wearing a silk robe and matching lingerie set, posing elegantly on a chaise lounge",
+    "sexy woman in a captivating bra and panty set with a garter, posed in front of a fireplace"
+  ],
+  "total_variations": 20,
+  "has_images": true,
+  "image_count": 20
+}

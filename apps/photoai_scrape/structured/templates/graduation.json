@@ -1,0 +1,24 @@
+{
+  "category": "graduation",
+  "display_name": "Graduation",
+  "type": "general",
+  "style": "casual",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "background",
+    "graduation",
+    "photoshoot",
+    "photo"
+  ],
+  "sample_descriptions": [
+    "graduate man in their academic gown",
+    "graduate woman surrounded by books and a laptop in unversity",
+    "graduate woman in their academic regalia",
+    "graduate woman in their academic gown",
+    "graduate woman wearing their academic regalia"
+  ],
+  "total_variations": 20,
+  "has_images": true,
+  "image_count": 20
+}

@@ -1,0 +1,25 @@
+{
+  "category": "travel",
+  "display_name": "Travel",
+  "type": "general",
+  "style": "casual",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "luxury",
+    "background",
+    "travel",
+    "photoshoot",
+    "photo"
+  ],
+  "sample_descriptions": [
+    "with Manhattan in background",
+    "with Manhattan in background\",",
+    "Woman in Cape Town with the Table Mountain in the background",
+    "Woman in Barcelona center",
+    "Woman in Moscow with the Kremlin in the background"
+  ],
+  "total_variations": 20,
+  "has_images": true,
+  "image_count": 20
+}

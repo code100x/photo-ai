@@ -1,0 +1,29 @@
+{
+  "category": "linkedin-headshots",
+  "display_name": "Linkedin Headshots",
+  "type": "professional",
+  "style": "formal",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "background",
+    "elegant",
+    "photoshoot",
+    "setting",
+    "linkedin",
+    "photo",
+    "headshots",
+    "professional",
+    "lighting"
+  ],
+  "sample_descriptions": [
+    "of man, sitting at a desk, at a office, shirt and tie and suit pants",
+    "of man, crisp details, studio backdrop, executive attire, confident posture, neutral expression, high-definition, corporate setting, sharp focus, ambient lighting, business professional, cityscape view",
+    "of woman, crisp details, studio backdrop, executive attire, confident posture, neutral expression, high-definition, corporate setting, sharp focus, ambient lighting, business professional, cityscape view",
+    "of woman, sitting at a desk, at a office, BREAK elegant blouse, pencil skirt, makeup",
+    "of man, sitting at a desk, at a office, shirt and tie and suit pants\","
+  ],
+  "total_variations": 10,
+  "has_images": true,
+  "image_count": 20
+}

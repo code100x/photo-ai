@@ -1,0 +1,36 @@
+{
+  "category": "las-vegas",
+  "display_name": "Las Vegas",
+  "type": "general",
+  "style": "casual",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "outfit",
+    "bikini",
+    "vegas",
+    "background",
+    "elegant",
+    "photoshoot",
+    "setting",
+    "las",
+    "dress",
+    "sophisticated",
+    "photo",
+    "trendy",
+    "chic",
+    "casual",
+    "style",
+    "swimsuit"
+  ],
+  "sample_descriptions": [
+    "the woman sports a bold and fashionable club outfit, like a metallic dress or sleek jumpsuit.",
+    "the woman wears a chic and edgy outfit, such as a sequined top and leather pants.",
+    "the man wears a stylish and edgy outfit, such as a leather jacket and dark jeans, capturing the high-energy nightlife.",
+    "the woman wears a stylish cocktail dress and elegant accessories.",
+    "the man wears a refined outfit, like a classic tuxedo or well-fitted suit, reflecting the opulence of the casino."
+  ],
+  "total_variations": 20,
+  "has_images": true,
+  "image_count": 20
+}

@@ -1,0 +1,25 @@
+{
+  "category": "maternity",
+  "display_name": "Maternity",
+  "type": "general",
+  "style": "casual",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "maternity",
+    "background",
+    "photoshoot",
+    "photo",
+    "beautiful"
+  ],
+  "sample_descriptions": [
+    "pregnant woman in maternity photographs, beautiful pregnant woman, maternity photography in beautiful home.",
+    "pregnant woman in maternity photographs, beautiful pregnant woman, maternity photography in field of wheat.",
+    "pregnant woman in maternity photographs, beautiful pregnant woman, maternity photography in \",",
+    "woman in maternity photographs, beautiful pregnant woman, maternity photography in beautiful home.",
+    "woman in maternity photographs, beautiful pregnant woman, maternity photography in field of wheat."
+  ],
+  "total_variations": 9,
+  "has_images": true,
+  "image_count": 20
+}

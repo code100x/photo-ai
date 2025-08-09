@@ -1,0 +1,28 @@
+{
+  "category": "cosplay",
+  "display_name": "Cosplay",
+  "type": "general",
+  "style": "casual",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "outfit",
+    "cosplay",
+    "background",
+    "photoshoot",
+    "setting",
+    "pose",
+    "photo",
+    "lighting"
+  ],
+  "sample_descriptions": [
+    "Cosplayer man in a dynamic action pose, wearing a samurai armor with intricate details, studio lights and dramatic backdrop",
+    "Cosplayer man as cosplay convention, outdoors at expo building",
+    "Cosplayer woman in a dynamic action pose, wearing a ninja outfit with a katana and flowing sash , studio lights and dramatic backdrop",
+    "Cosplayer man in a fantasy forest setting, wearing a ranger outfit with a bow and quiver, surrounded by magical effects and greenery",
+    "Cosplayer woman in a Halloween-themed cosplay, haunted house backdrop, wearing a gothic witch outfit with a spellbook , spooky lighting and props"
+  ],
+  "total_variations": 20,
+  "has_images": true,
+  "image_count": 20
+}

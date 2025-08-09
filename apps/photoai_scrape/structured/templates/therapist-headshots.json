@@ -1,0 +1,27 @@
+{
+  "category": "therapist-headshots",
+  "display_name": "Therapist Headshots",
+  "type": "professional",
+  "style": "formal",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "therapist",
+    "background",
+    "photoshoot",
+    "photo",
+    "headshots",
+    "professional",
+    "lighting"
+  ],
+  "sample_descriptions": [
+    "compassionate woman, taken in a well-lit studio with a plain backdrop.",
+    "The woman is dressed in a soft, professional blouse with natural makeup and a gentle smile .",
+    "the womans eyes and reassuring smile, creating a perfect headshot for therapy practices and professional profiles.",
+    "compassionate man, taken in a well-lit studio with a plain backdrop.",
+    "The man is dressed in a neat, light-colored shirt with a friendly expression."
+  ],
+  "total_variations": 11,
+  "has_images": true,
+  "image_count": 20
+}

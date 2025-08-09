@@ -1,0 +1,33 @@
+{
+  "category": "ai-action-figure",
+  "display_name": "Ai Action Figure",
+  "type": "general",
+  "style": "casual",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "outfit",
+    "figure",
+    "background",
+    "elegant",
+    "photoshoot",
+    "pose",
+    "model",
+    "photo",
+    "action",
+    "fashion",
+    "ai",
+    "professional",
+    "casual"
+  ],
+  "sample_descriptions": [
+    "Use man as a reference for the face.",
+    "Use woman as a reference for the face.",
+    "flight manual, and man airplane.",
+    "flight manual, and woman airplane.",
+    "Use man as a reference for the \","
+  ],
+  "total_variations": 20,
+  "has_images": true,
+  "image_count": 20
+}

@@ -1,0 +1,26 @@
+{
+  "category": "ai-feet-generator",
+  "display_name": "Ai Feet Generator",
+  "type": "general",
+  "style": "casual",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "background",
+    "photoshoot",
+    "photo",
+    "generator",
+    "ai",
+    "feet",
+    "lighting"
+  ],
+  "sample_descriptions": [
+    "of womans feet resting on a plush carpet, also showing the bottom of feet, with soft natural light streaming through a nearby window, creating a warm and inviting atmosphere.",
+    "of mans feet resting on a plush carpet, also showing the bottom of feet, with soft natural light streaming through a nearby window, creating a warm and inviting atmosphere.",
+    "of womans feet resting on a plush carpet, also showing the bottom of feet, with soft natur\",",
+    "of mans feet resting on a plush carpet, also showing the bottom of feet, with soft natural\","
+  ],
+  "total_variations": 4,
+  "has_images": true,
+  "image_count": 20
+}

@@ -9,7 +9,7 @@ class CreditsManager {
   private credits: number = 0;
   private loading: boolean = true;
   private fetchPromise: Promise<void> | null = null;
-  private intervalId: NodeJS.Timeout | null = null;
+  private intervalId: any | null = null;
   private eventListenerAdded: boolean = false;
 
   subscribe(callback: (credits: number, loading: boolean) => void) {

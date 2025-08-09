@@ -1,0 +1,27 @@
+{
+  "category": "youtube-thumbnail-reaction-face",
+  "display_name": "Youtube Thumbnail Reaction Face",
+  "type": "general",
+  "style": "casual",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "reaction",
+    "background",
+    "photoshoot",
+    "youtube",
+    "photo",
+    "face",
+    "thumbnail"
+  ],
+  "sample_descriptions": [
+    "sorrow man, plain background",
+    "sorrow man, blank background",
+    "closed woman, blank background",
+    "horrified woman, plain background",
+    "sorrow woman, blank background"
+  ],
+  "total_variations": 20,
+  "has_images": true,
+  "image_count": 20
+}

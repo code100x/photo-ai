@@ -1,0 +1,25 @@
+{
+  "category": "instant-camera",
+  "display_name": "Instant Camera",
+  "type": "general",
+  "style": "casual",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "background",
+    "photoshoot",
+    "photo",
+    "camera",
+    "instant"
+  ],
+  "sample_descriptions": [
+    "Woman in polaroid classic photograph posing for photo indoors",
+    "Woman in polaroid classic photograph posing for photo outside",
+    "Woman in polaroid classic photograph posing for photo indoors\",",
+    "Woman in polaroid classic photograph posing for photo outside\",",
+    "Man in polaroid classic photograph posing for photo indoors"
+  ],
+  "total_variations": 12,
+  "has_images": true,
+  "image_count": 20
+}

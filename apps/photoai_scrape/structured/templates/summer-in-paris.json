@@ -1,0 +1,35 @@
+{
+  "category": "summer-in-paris",
+  "display_name": "Summer In Paris",
+  "type": "general",
+  "style": "casual",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "outfit",
+    "modern",
+    "background",
+    "summer",
+    "elegant",
+    "photoshoot",
+    "dress",
+    "photo",
+    "trendy",
+    "fashion",
+    "in",
+    "chic",
+    "paris",
+    "casual",
+    "lighting"
+  ],
+  "sample_descriptions": [
+    "Woman at Montmartre art district, wearing bohemian-inspired fashion with beret , surrounded by street artists",
+    "Woman at Tuileries Garden picnic, wearing a bohemian sundress with sandals , sitting on picnic blanket",
+    "Woman on Pont Alexandre III at night, wearing a glamorous evening outfit , Seine River and city lights in background",
+    "Woman shopping in Galeries Lafayette, wearing a chic summer jumpsuit with designer sunglasses , carrying shopping bags",
+    "Woman at a Parisian bistro, wearing smart casual evening wear , enjoying French cuisine"
+  ],
+  "total_variations": 20,
+  "has_images": true,
+  "image_count": 20
+}

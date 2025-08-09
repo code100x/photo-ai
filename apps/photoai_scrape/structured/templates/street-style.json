@@ -1,0 +1,32 @@
+{
+  "category": "street-style",
+  "display_name": "Street Style",
+  "type": "general",
+  "style": "casual",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "outfit",
+    "modern",
+    "background",
+    "photoshoot",
+    "street",
+    "dress",
+    "photo",
+    "trendy",
+    "fashion",
+    "chic",
+    "style",
+    "swimsuit"
+  ],
+  "sample_descriptions": [
+    "chic woman in Paris, wearing a beret and striped top, Eiffel Tower in the background",
+    "chic woman in Buenos Aires wearing a tango-inspired dress/suit, colorful houses of La Boca neighborhood in the background",
+    "chic woman in Sydney wearing a summer dress/shorts and t-shirt, Bondi Beach in the background",
+    "chic woman in New York City wearing an oversized sweatshirt and high top sneakers, Brooklyn Bridge in the background",
+    "chic woman in Moscow wearing a faux fur coat, Kremlin in the background"
+  ],
+  "total_variations": 20,
+  "has_images": true,
+  "image_count": 20
+}

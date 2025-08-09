@@ -1,0 +1,24 @@
+{
+  "category": "halloween",
+  "display_name": "Halloween",
+  "type": "general",
+  "style": "casual",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "background",
+    "photoshoot",
+    "photo",
+    "halloween"
+  ],
+  "sample_descriptions": [
+    "A woman dressed as an angel, wearing a white robe with wings and a halo, posing against a Halloween backdrop with carved pumpkins and bats.",
+    "A man dressed as a friendly witch, wearing a pointed hat and holding a broomstick, surrounded by Halloween decorations like spider webs and glowing pumpkins.",
+    "A woman wearing a classic red devil costume with devil horns, a red cape, and holding a trident.",
+    "A man wearing a pumpkin-themed costume, standing beside a decorated Halloween tree and festive lanterns.",
+    "A woman dressed as a friendly witch, wearing a pointed hat and holding a broomstick, surrounded by Halloween decorations like spider webs and glowing pumpkins."
+  ],
+  "total_variations": 20,
+  "has_images": true,
+  "image_count": 20
+}

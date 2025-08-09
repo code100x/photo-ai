@@ -1,0 +1,29 @@
+{
+  "category": "easter",
+  "display_name": "Easter",
+  "type": "general",
+  "style": "casual",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "outfit",
+    "background",
+    "photoshoot",
+    "setting",
+    "model",
+    "photo",
+    "beautiful",
+    "easter",
+    "casual"
+  ],
+  "sample_descriptions": [
+    "A man wearing bunny ears and posing together with their Easter baskets in front of a festive backdrop filled with spring flowers and pastel decorations.",
+    "A woman posing with an Easter bunny mascot in a garden full of flowers and decorated eggs.",
+    "A woman having a fun Easter picnic, with decorated eggs, baskets, and spring flowers in the background.",
+    "A woman dressed in a casual spring outfit, surrounded by pastel Easter decorations like eggs, flowers, and bunnies.",
+    "A man posing with an Easter bunny mascot in a garden full of flowers and decorated eggs."
+  ],
+  "total_variations": 20,
+  "has_images": true,
+  "image_count": 20
+}

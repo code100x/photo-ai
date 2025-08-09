@@ -1,0 +1,33 @@
+{
+  "category": "tinder",
+  "display_name": "Tinder",
+  "type": "general",
+  "style": "casual",
+  "setting": "studio",
+  "target_audience": "dating",
+  "keywords": [
+    "bikini",
+    "modern",
+    "background",
+    "elegant",
+    "photoshoot",
+    "setting",
+    "formal",
+    "photo",
+    "fashion",
+    "casual",
+    "tinder",
+    "swimsuit",
+    "lighting"
+  ],
+  "sample_descriptions": [
+    "Feminine woman cooking or baking in a modern kitchen",
+    "masculine man engaging in a fitness routine",
+    "Masculine man as a Tinder photo",
+    "feminine woman engaging in a fitness routine",
+    "Feminine woman in going hiking outdoors in mountains"
+  ],
+  "total_variations": 20,
+  "has_images": true,
+  "image_count": 20
+}

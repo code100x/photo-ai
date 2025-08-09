@@ -1,0 +1,25 @@
+{
+  "category": "keynote-speaker",
+  "display_name": "Keynote Speaker",
+  "type": "general",
+  "style": "casual",
+  "setting": "studio",
+  "target_audience": "general",
+  "keywords": [
+    "background",
+    "speaker",
+    "photoshoot",
+    "photo",
+    "keynote"
+  ],
+  "sample_descriptions": [
+    "speaker woman holding microphone with lanyard around his neck",
+    "speaker man holding microphone with lanyard around his neck",
+    "speaker woman holding microphone with lanyard around his neck\",",
+    "speaker man holding microphone with lanyard around his neck\",",
+    "woman holding microphone with lanyard around his neck"
+  ],
+  "total_variations": 14,
+  "has_images": true,
+  "image_count": 20
+}
