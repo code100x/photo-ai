@@ -12,6 +12,10 @@ const nextConfig = {
       },
       {
         protocol: "https",
+        hostname: "photoaigenerator.app",
+      },
+      {
+        protocol: "https",
         hostname: "i0.wp.com",
       },
       {

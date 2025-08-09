@@ -33,13 +33,13 @@ export function HeroHeader() {
           className="px-4 py-2 rounded-full dark:bg-pink-500/10 dark:text-pink-300 text-sm font-medium flex items-center gap-2 border dark:border-pink-600/20 bg-pink-600/10 text-pink-500 border-pink-700/20"
         >
           <Zap className="w-4 h-4" />
-          Powered by 100xDevs
+          Photo AI Generator Platform
         </motion.span>
       </div>
 
       <h1 className="text-4xl sm:text-5xl md:text-6xl text-primary lg:text-7xl font-bold tracking-tight max-w-4xl mx-auto leading-tight">
         <span className="bg-gradient-to-r from-purple-400 via-pink-500 to-red-500 bg-clip-text text-transparent">
-          AI Magic
+          Photo AI Generator
         </span>
       </h1>
 

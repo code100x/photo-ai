@@ -118,7 +118,16 @@ export const TextToVideoGenerator = () => {
 
   const updateLora = (index: number, field: 'path' | 'scale', value: string | number) => {
     const updated = [...loras];
-    updated[index] = { ...updated[index], [field]: value };
+    const currentLora = updated[index];
+    
+    // Ensure the lora at this index exists
+    if (!currentLora) return;
+    
+    if (field === 'path') {
+      updated[index] = { path: value as string, scale: currentLora.scale };
+    } else {
+      updated[index] = { path: currentLora.path, scale: value as number };
+    }
     setLoras(updated);
   };
 

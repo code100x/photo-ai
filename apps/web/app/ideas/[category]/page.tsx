@@ -9,9 +9,9 @@ import { photoIdeas } from "../../../data/photo-ideas-complete";
 import { getCategoryImages } from "../../../data/category-images";
 
 interface CategoryPageProps {
-  params: {
+  params: Promise<{
     category: string;
-  };
+  }>;
 }
 
 // Generate static params for all categories
@@ -34,7 +34,7 @@ export async function generateMetadata({ params }: CategoryPageProps) {
   }
 
   return {
-    title: `${categoryData.title} - Photo Ideas | 100xPhotos`,
+    title: `${categoryData.title} - Photo Ideas | Photo AI Generator`,
     description: categoryData.description,
     openGraph: {
       title: `${categoryData.title} Photo Ideas`,
@@ -185,7 +185,7 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
               {categoryData.variations.slice(0, 8).map((variation, index) => {
                 // Get category-specific images for this variation
                 const categorySpecificImages = getCategoryImages(categoryData.id, 8);
-                const exampleImage = categorySpecificImages[index % categorySpecificImages.length];
+                const exampleImage = categorySpecificImages[index % categorySpecificImages.length] || '/placeholder-image.jpg';
                 
                 return (
                   <div

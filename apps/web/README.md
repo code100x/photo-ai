@@ -1,6 +1,6 @@
-# PhotoAI Web Frontend
+# Photo AI Generator Web Frontend
 
-The Next.js frontend application for PhotoAI - an AI-powered image generation platform.
+The Next.js frontend application for Photo AI Generator - an AI-powered image generation platform.
 
 ## Features
 

@@ -1,6 +1,6 @@
-# PhotoAI Backend Service
+# Photo AI Generator Backend Service
 
-The Node.js backend service for PhotoAI - an AI-powered image generation platform.
+The Node.js backend service for Photo AI Generator - an AI-powered image generation platform.
 
 ## Features
 

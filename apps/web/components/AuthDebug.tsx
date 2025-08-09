@@ -29,7 +29,7 @@ export const AuthDebug = () => {
         // Try to decode token (just for debugging - don't do this in production)
         if (token.includes('.')) {
           const parts = token.split('.');
-          if (parts.length === 3) {
+          if (parts.length === 3 && parts[1]) {
             try {
               const payload = JSON.parse(atob(parts[1]));
               setTokenInfo(payload);

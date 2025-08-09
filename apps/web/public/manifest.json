@@ -1,0 +1,24 @@
+{
+  "name": "Photo AI Generator",
+  "short_name": "PhotoAI",
+  "description": "Transform your photos with AI-powered enhancement and editing tools. Create stunning professional photos, headshots, and AI-generated images in minutes.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#ff6b35",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "categories": ["photography", "ai", "tools", "productivity"],
+  "lang": "en"
+}

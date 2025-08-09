@@ -67,7 +67,7 @@ const Hero = () => {
 
           {/* Main Headline */}
           <h1 className="text-[52px] leading-tight mb-6 mt-4 text-white font-black animate-fade-in-up" style={{animationDelay: '0.4s', opacity: 0, animationFillMode: 'forwards'}}>
-            Professional application photos
+            AI-Generated Professional Photos
           </h1>
           
           <h2 className="text-[28px] font-semibold mt-0 mb-6 pr-[56px] text-white">
@@ -78,7 +78,7 @@ const Hero = () => {
           </h2>
           
           <h3 className="text-[18px] font-medium mt-0 mb-6 pr-[56px] text-white/90">
-            Create professional business photos in minutes. AI-generated, studio-quality profile pictures. Developed in Germany.
+            Create professional business photos in minutes. AI-generated, studio-quality profile pictures using cutting-edge AI technology.
           </h3>
 
           {/* Benefits List */}
@@ -248,7 +248,7 @@ const Hero = () => {
                 }}
               >
                 <Camera className="w-5 h-5 mr-2" />
-                Create application photos now →
+                Generate AI Photos Now →
               </Button>
               
               {/* Features List */}

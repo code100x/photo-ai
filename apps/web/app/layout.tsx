@@ -17,9 +17,26 @@ const geistMono = localFont({
 });
 
 export const metadata: Metadata = {
-  title: "100xPhoto - AI-Powered Photo Enhancement",
+  title: "Photo AI Generator - AI-Powered Photo Enhancement",
   description:
-    "Transform your photos with AI-powered enhancement and editing tools.",
+    "Transform your photos with AI-powered enhancement and editing tools. Create stunning professional photos, headshots, and AI-generated images in minutes.",
+  keywords: "AI photo generator, photo enhancement, AI headshots, professional photos, AI photography, image generation",
+  openGraph: {
+    title: "Photo AI Generator - AI-Powered Photo Enhancement",
+    description: "Transform your photos with AI-powered enhancement and editing tools. Create stunning professional photos, headshots, and AI-generated images in minutes.",
+    url: "https://photoaigenerator.app",
+    siteName: "Photo AI Generator",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Photo AI Generator - AI-Powered Photo Enhancement",
+    description: "Transform your photos with AI-powered enhancement and editing tools. Create stunning professional photos, headshots, and AI-generated images in minutes.",
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
 };
 
 export default function RootLayout({
@@ -35,6 +52,12 @@ export default function RootLayout({
           src="https://checkout.razorpay.com/v1/checkout.js"
           strategy="beforeInteractive"
         />
+        <link rel="manifest" href="/manifest.json" />
+        <meta name="theme-color" content="#ff6b35" />
+        <meta name="apple-mobile-web-app-capable" content="yes" />
+        <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+        <meta name="apple-mobile-web-app-title" content="Photo AI Generator" />
+        <link rel="apple-touch-icon" href="/icon-192x192.png" />
       </head>
       <body
         className={`${geistSans.variable} ${geistMono.variable} min-h-screen bg-background font-sans antialiased`}

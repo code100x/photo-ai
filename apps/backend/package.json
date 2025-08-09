@@ -1,5 +1,5 @@
 {
-  "name": "backend",
+  "name": "photo-ai-generator-backend",
   "module": "index.ts",
   "type": "module",
   "scripts": {

@@ -1,5 +1,5 @@
 {
-  "name": "image-generation-platform",
+  "name": "photo-ai-generator",
   "private": true,
   "scripts": {
     "build": "turbo build",
