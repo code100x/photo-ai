@@ -38,7 +38,18 @@
 NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY=your_publishable_key
 CLERK_SECRET_KEY=your_secret_key
 NEXT_PUBLIC_BACKEND_URL=http://localhost:8080
+
+# apps/backend/.env
+DATABASE_URL=your_database_url
+SIGNING_SECRET=your_clerk_signing_secret
+FAL_WEBHOOK_SECRET=your_fal_webhook_secret
+WEBHOOK_BASE_URL=http://localhost:8080
 ```
+
+> **Note on Webhook Security**: 
+> - `SIGNING_SECRET` is used to verify Clerk webhooks using Svix signatures
+> - `FAL_WEBHOOK_SECRET` is used to verify Fal.AI webhooks using HMAC-SHA256 signatures
+> - Both secrets should be kept secure and never committed to version control
 
 
 ### Local Development
